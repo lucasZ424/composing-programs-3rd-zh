@@ -1,0 +1,1 @@
+> Editor’s note. Python’s primitive `threading.Lock` has no thread owner. Any thread can release a locked primitive lock. A `threading.RLock` can be acquired repeatedly by its owning thread, and only that thread can release it. [Python threading reference](https://docs.python.org/3/library/threading.html#lock-objects)

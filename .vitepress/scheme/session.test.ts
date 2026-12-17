@@ -41,6 +41,16 @@ afterEach(() => {
 })
 
 describe('SchemeSessionRegistry', () => {
+  it('replays only explicitly linked source blocks for imported demos', async () => {
+    const { session, calls } = createFakeSession()
+    const registry = new SchemeSessionRegistry(() => session)
+    registry.register('/en/3/5', { ...createBlock(0, 'definition'), prerequisiteIndices: [] })
+    registry.register('/en/3/5', { ...createBlock(1, 'unrelated'), prerequisiteIndices: [] })
+    registry.register('/en/3/5', { ...createBlock(2, 'example'), prerequisiteIndices: [0] })
+    await registry.rerun('/en/3/5')
+    expect(calls.runs).toEqual(['definition', 'unrelated', 'definition', 'example'])
+  })
+
   it('replays blocks in index order, not registration order', async () => {
     const { session, calls } = createFakeSession()
     const registry = new SchemeSessionRegistry(() => session)

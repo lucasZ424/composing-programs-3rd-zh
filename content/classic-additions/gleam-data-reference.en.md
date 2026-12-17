@@ -1,0 +1,1 @@
+For lists, records, and custom types, use the Third Edition’s [Gleam Data Types](https://composingprograms.com/3ed/gleam-lists-and-data/) and the official tour’s [Custom Types](https://tour.gleam.run/data-types/custom-types/).

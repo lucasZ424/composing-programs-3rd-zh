@@ -1,5 +1,4 @@
-import { useData, useRoute, type Theme } from 'vitepress'
-import giscusTalk from 'vitepress-plugin-comment-with-giscus'
+import type { Theme } from 'vitepress'
 import DefaultTheme from 'vitepress/theme-without-fonts'
 import { h } from 'vue'
 import '@fontsource-variable/jetbrains-mono'
@@ -8,16 +7,19 @@ import './fonts/alimama-fangyuanti/result.css'
 import './styles.css'
 import './scheme.css'
 import './pytutor.css'
+import './classic.css'
 import NavActions from './components/NavActions.vue'
 import PythonTutorBlock from './components/PythonTutorBlock.vue'
 import SchemeRunBlock from './components/SchemeRunBlock.vue'
 import SourceLink from './components/SourceLink.vue'
+import ClassicLanguageSwitch from './components/ClassicLanguageSwitch.vue'
+import ClassicVideo from './components/ClassicVideo.vue'
 
 const theme: Theme = {
   extends: DefaultTheme,
   Layout: () => {
     return h(DefaultTheme.Layout, null, {
-      'doc-before': () => h(SourceLink),
+      'doc-before': () => [h(ClassicLanguageSwitch), h(SourceLink)],
       'nav-bar-content-after': () => h(NavActions),
     })
   },
@@ -25,26 +27,7 @@ const theme: Theme = {
     DefaultTheme.enhanceApp?.(ctx)
     ctx.app.component('PythonTutorBlock', PythonTutorBlock)
     ctx.app.component('SchemeRunBlock', SchemeRunBlock)
-  },
-  setup() {
-    const { frontmatter } = useData()
-    const route = useRoute()
-    giscusTalk(
-      {
-        repo: 'csfive/composing-programs-zh',
-        repoId: 'R_kgDOI7ryQw',
-        category: 'Announcements',
-        categoryId: 'DIC_kwDOI7ryQ84CWSPL',
-        mapping: 'title',
-        strict: '1',
-        lightTheme: 'https://composingprograms.csfive.org/giscus-light.css',
-        darkTheme: 'https://composingprograms.csfive.org/giscus-dark.css',
-      },
-      {
-        frontmatter,
-        route,
-      },
-    )
+    ctx.app.component('ClassicVideo', ClassicVideo)
   },
 }
 

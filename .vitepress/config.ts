@@ -3,6 +3,8 @@ import footnotePlugin from 'markdown-it-footnote'
 import { defineConfig, type DefaultTheme } from 'vitepress'
 import { pytutorFencePlugin } from './markdown/pytutor-fence'
 import { schemeFencePlugin } from './markdown/scheme-fence'
+import { classicSourcePlugin } from './markdown/classic'
+import classicChapters from './data/classic-bilingual.json'
 
 const HOST = 'https://composingprograms.csfive.org'
 
@@ -10,10 +12,21 @@ export default defineConfig({
   title: 'CS Five',
   titleTemplate: ':title',
   lang: 'zh-Hans',
-  description: 'UCB CS61A 教材 Composing Programs 中文翻译，含经典版与面向 AI 时代的第三版',
+  description: 'Composing Programs 经典版双语个人学习版，含已审核的第三版增补',
   lastUpdated: true,
   cleanUrls: true,
   srcDir: './docs',
+  locales: {
+    root: { label: '', lang: 'zh-Hans' },
+    en: {
+      label: '',
+      lang: 'en',
+      themeConfig: {
+        docFooter: { prev: 'Previous page', next: 'Next page' },
+        outline: { label: 'On this page', level: [2, 3] },
+      },
+    },
+  },
   rewrites: {
     'classic/:chapter/:page.md': ':chapter/:page.md',
     '3ed/:section/:page.md': '3ed/:page.md',
@@ -21,14 +34,6 @@ export default defineConfig({
 
   head: [
     ['link', { rel: 'icon', href: '/logo.svg' }],
-    [
-      'script',
-      {
-        defer: '',
-        src: 'https://a.mancuoj.me/script.js',
-        'data-website-id': 'e0195d42-7171-4c22-a03e-4a6534773318',
-      },
-    ],
     [
       'meta',
       {
@@ -43,7 +48,7 @@ export default defineConfig({
       'meta',
       {
         property: 'og:description',
-        content: 'UCB CS61A 教材 Composing Programs 中文翻译，含经典版与面向 AI 时代的第三版',
+        content: 'Composing Programs 经典版双语个人学习版，含已审核的第三版增补',
       },
     ],
     ['meta', { property: 'og:image', content: `${HOST}/og-image.png` }],
@@ -79,6 +84,7 @@ export default defineConfig({
       md.use(footnotePlugin)
       pytutorFencePlugin(md)
       schemeFencePlugin(md)
+      classicSourcePlugin(md)
     },
   },
 
@@ -108,6 +114,7 @@ export default defineConfig({
       { text: '第三版 3ed', link: '/3ed/', activeMatch: '^/3ed(?:/|$)' },
     ],
     sidebar: {
+      '/en/': sidebarClassicEnglish(),
       '/3ed/': sidebar3ed(),
       '/': sidebarClassic(),
     },
@@ -229,6 +236,20 @@ function sidebarClassic(): DefaultTheme.SidebarItem[] {
       ],
     },
   ]
+}
+
+function sidebarClassicEnglish(): DefaultTheme.SidebarItem[] {
+  return [
+    'Building Abstractions with Functions',
+    'Building Abstractions with Data',
+    'Interpreting Computer Programs',
+    'Data Processing',
+  ].map((text, index) => ({
+    text: `Chapter ${index + 1}: ${text}`,
+    items: classicChapters
+      .filter(({ id }) => id.startsWith(`${index + 1}.`))
+      .map(({ title, en }) => ({ text: title, link: en })),
+  }))
 }
 
 function sidebar3ed(): DefaultTheme.SidebarItem[] {

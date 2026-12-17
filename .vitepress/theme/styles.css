@@ -189,20 +189,6 @@
 
 .cp-nav-github {
   padding: 0 9px;
-  gap: 6px;
-}
-
-.cp-nav-stars {
-  font-size: 12px;
-  font-weight: 500;
-  font-variant-numeric: tabular-nums;
-  line-height: 1;
-  color: var(--vp-c-text-2);
-  transition: color 0.15s ease;
-}
-
-.cp-nav-btn:hover .cp-nav-stars {
-  color: var(--vp-c-brand-1);
 }
 
 .cp-nav-theme {
@@ -218,10 +204,6 @@
   .cp-nav-github {
     width: 32px;
     padding: 0;
-  }
-
-  .cp-nav-stars {
-    display: none;
   }
 }
 

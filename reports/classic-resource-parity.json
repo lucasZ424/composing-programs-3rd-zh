@@ -1,0 +1,2444 @@
+{
+  "schema_version": 1,
+  "preserved_differences": [
+    {
+      "path": "docs/classic/2/2.md",
+      "issue": "Chinese uses math.gcd; English preserves fractions.gcd."
+    }
+  ],
+  "pages": [
+    {
+      "id": "1.1",
+      "english_source": "https://www.composingprograms.com/pages/11-getting-started.html",
+      "chinese_path": "docs/classic/1/1.md",
+      "english_path": "docs/en/1/1.md",
+      "images": [],
+      "videos": [],
+      "original_video_links": [
+        {
+          "video_id": "54-wuFsPi0w",
+          "source_html_line": 215,
+          "url": "https://www.youtube.com/watch?v=54-wuFsPi0w"
+        },
+        {
+          "video_id": "smHuBHxJdK8",
+          "source_html_line": 216,
+          "url": "https://www.youtube.com/watch?v=smHuBHxJdK8"
+        }
+      ],
+      "source_interactions": [],
+      "source_code_blocks": 5,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 5,
+      "chinese_interactive_blocks_phase0": 0
+    },
+    {
+      "id": "1.2",
+      "english_source": "https://www.composingprograms.com/pages/12-elements-of-programming.html",
+      "chinese_path": "docs/classic/1/2.md",
+      "english_path": "docs/en/1/2.md",
+      "images": [
+        {
+          "source_url": "https://composingprograms.com/img/call_expression.png",
+          "source_html_line": 214,
+          "local_path": "docs/public/img/call_expression.png",
+          "english_src": "/img/call_expression.png",
+          "chinese_lines_phase0": [51],
+          "section": "1.2.2",
+          "status": "reuse"
+        },
+        {
+          "source_url": "https://composingprograms.com/img/expression_tree.png",
+          "source_html_line": 427,
+          "local_path": "docs/public/img/expression_tree.png",
+          "english_src": "/img/expression_tree.png",
+          "chinese_lines_phase0": [232],
+          "section": "1.2.5",
+          "status": "reuse"
+        },
+        {
+          "source_url": "https://composingprograms.com/img/function_abs.png",
+          "source_html_line": 491,
+          "local_path": "docs/public/img/function_abs.png",
+          "english_src": "/img/function_abs.png",
+          "chinese_lines_phase0": [274],
+          "section": "1.2.6",
+          "status": "reuse"
+        },
+        {
+          "source_url": "https://composingprograms.com/img/function_print.png",
+          "source_html_line": 511,
+          "local_path": "docs/public/img/function_print.png",
+          "english_src": "/img/function_print.png",
+          "chinese_lines_phase0": [287],
+          "section": "1.2.6",
+          "status": "reuse"
+        }
+      ],
+      "videos": [
+        {
+          "path": "docs/classic/1/2.md",
+          "video_id": "vguCdBIHQmI",
+          "source_url": "http://www.youtube.com/embed/vguCdBIHQmI",
+          "source_section": "1.2.1 Expressions",
+          "source_ordinal": 6,
+          "source_html_line": 167,
+          "english_section": "1.2.1",
+          "watch_url": "https://www.youtube.com/watch?v=vguCdBIHQmI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/vguCdBIHQmI",
+          "chinese_position": {
+            "line": 20,
+            "section": "1.2.1"
+          }
+        },
+        {
+          "path": "docs/classic/1/2.md",
+          "video_id": "2SopsFYlGr4",
+          "source_url": "http://www.youtube.com/embed/2SopsFYlGr4",
+          "source_section": "1.2.2 Call Expressions",
+          "source_ordinal": 16,
+          "source_html_line": 197,
+          "english_section": "1.2.2",
+          "watch_url": "https://www.youtube.com/watch?v=2SopsFYlGr4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/2SopsFYlGr4",
+          "chinese_position": {
+            "line": 44,
+            "section": "1.2.2"
+          }
+        },
+        {
+          "path": "docs/classic/1/2.md",
+          "video_id": "JinchX1Vn-I",
+          "source_url": "http://www.youtube.com/embed/JinchX1Vn-I",
+          "source_section": "1.2.4 Names and the Environment",
+          "source_ordinal": 44,
+          "source_html_line": 295,
+          "english_section": "1.2.4",
+          "watch_url": "https://www.youtube.com/watch?v=JinchX1Vn-I",
+          "embed_url": "https://www.youtube-nocookie.com/embed/JinchX1Vn-I",
+          "chinese_position": {
+            "line": 116,
+            "section": "1.2.4"
+          }
+        },
+        {
+          "path": "docs/classic/1/2.md",
+          "video_id": "jNYc5Gdwo3c",
+          "source_url": "http://www.youtube.com/embed/jNYc5Gdwo3c",
+          "source_section": "1.2.6 The Non-Pure Print Function",
+          "source_ordinal": 90,
+          "source_html_line": 479,
+          "english_section": "1.2.6",
+          "watch_url": "https://www.youtube.com/watch?v=jNYc5Gdwo3c",
+          "embed_url": "https://www.youtube-nocookie.com/embed/jNYc5Gdwo3c",
+          "chinese_position": {
+            "line": 269,
+            "section": "1.2.6"
+          }
+        }
+      ],
+      "original_video_links": [],
+      "source_interactions": [],
+      "source_code_blocks": 25,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 25,
+      "chinese_interactive_blocks_phase0": 0
+    },
+    {
+      "id": "1.3",
+      "english_source": "https://www.composingprograms.com/pages/13-defining-new-functions.html",
+      "chinese_path": "docs/classic/1/3.md",
+      "english_path": "docs/en/1/3.md",
+      "images": [],
+      "videos": [
+        {
+          "path": "docs/classic/1/3.md",
+          "video_id": "j3uTRrPBrKk",
+          "source_url": "http://www.youtube.com/embed/j3uTRrPBrKk",
+          "source_section": "1.3 Defining New Functions",
+          "source_ordinal": 2,
+          "source_html_line": 143,
+          "english_section": "1.3",
+          "watch_url": "https://www.youtube.com/watch?v=j3uTRrPBrKk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/j3uTRrPBrKk",
+          "chinese_position": {
+            "line": 8,
+            "section": "1.3"
+          }
+        },
+        {
+          "path": "docs/classic/1/3.md",
+          "video_id": "gyk0Qutui1s",
+          "source_url": "http://www.youtube.com/embed/gyk0Qutui1s",
+          "source_section": "1.3.1 Environments",
+          "source_ordinal": 22,
+          "source_html_line": 224,
+          "english_section": "1.3.1",
+          "watch_url": "https://www.youtube.com/watch?v=gyk0Qutui1s",
+          "embed_url": "https://www.youtube-nocookie.com/embed/gyk0Qutui1s",
+          "chinese_position": {
+            "line": 79,
+            "section": "1.3.1"
+          }
+        },
+        {
+          "path": "docs/classic/1/3.md",
+          "video_id": "gDsdcF1bpBs",
+          "source_url": "http://www.youtube.com/embed/gDsdcF1bpBs",
+          "source_section": "1.3.7 Operators",
+          "source_ordinal": 84,
+          "source_html_line": 568,
+          "english_section": "1.3.7",
+          "watch_url": "https://www.youtube.com/watch?v=gDsdcF1bpBs",
+          "embed_url": "https://www.youtube-nocookie.com/embed/gDsdcF1bpBs",
+          "chinese_position": {
+            "line": 321,
+            "section": "1.3.7"
+          }
+        }
+      ],
+      "original_video_links": [],
+      "source_interactions": [
+        {
+          "id": "example_20",
+          "kind": "python_tutor",
+          "source_line": 236,
+          "section": "1.3.1",
+          "source_step": -1,
+          "initial_step": 2,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 3,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "a0a6fe0d8099196ad5b64641a1d3cfeb51f7e2b4c1672b83d6dab6b0945d1a5d"
+        },
+        {
+          "id": "example_21",
+          "kind": "python_tutor",
+          "source_line": 254,
+          "section": "1.3.1",
+          "source_step": -1,
+          "initial_step": 2,
+          "show_output": false,
+          "show_all_frame_labels": false,
+          "trace_steps": 3,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "4fbee8f8c5b9bea543f4c35960a5087517939e73b969d78c69f788259af4e21a"
+        },
+        {
+          "id": "example_22",
+          "kind": "python_tutor",
+          "source_line": 272,
+          "section": "1.3.1",
+          "source_step": 2,
+          "initial_step": 2,
+          "show_output": false,
+          "show_all_frame_labels": false,
+          "trace_steps": 5,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "ad80782dbe04983958cf9884d5fe761d1a903daa5a8369076e9d692449720fbb"
+        },
+        {
+          "id": "example_23",
+          "kind": "python_tutor",
+          "source_line": 315,
+          "section": "1.3.2",
+          "source_step": 1,
+          "initial_step": 1,
+          "show_output": false,
+          "show_all_frame_labels": false,
+          "trace_steps": 7,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "8ad51dddb9f469af6261f072fa618f1d93287f81195aaa079b95a0d89ad3b69e"
+        },
+        {
+          "id": "example_24",
+          "kind": "python_tutor",
+          "source_line": 326,
+          "section": "1.3.2",
+          "source_step": 2,
+          "initial_step": 2,
+          "show_output": false,
+          "show_all_frame_labels": false,
+          "trace_steps": 7,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "8ad51dddb9f469af6261f072fa618f1d93287f81195aaa079b95a0d89ad3b69e"
+        },
+        {
+          "id": "example_25",
+          "kind": "python_tutor",
+          "source_line": 335,
+          "section": "1.3.2",
+          "source_step": 3,
+          "initial_step": 3,
+          "show_output": false,
+          "show_all_frame_labels": false,
+          "trace_steps": 7,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "8ad51dddb9f469af6261f072fa618f1d93287f81195aaa079b95a0d89ad3b69e"
+        },
+        {
+          "id": "example_26",
+          "kind": "python_tutor",
+          "source_line": 345,
+          "section": "1.3.2",
+          "source_step": 4,
+          "initial_step": 4,
+          "show_output": false,
+          "show_all_frame_labels": false,
+          "trace_steps": 7,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "8ad51dddb9f469af6261f072fa618f1d93287f81195aaa079b95a0d89ad3b69e"
+        },
+        {
+          "id": "example_27",
+          "kind": "python_tutor",
+          "source_line": 376,
+          "section": "1.3.3",
+          "source_step": 3,
+          "initial_step": 3,
+          "show_output": false,
+          "show_all_frame_labels": false,
+          "trace_steps": 14,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "b3af6d78390f1d574ef270925444a5fa5b3e4f6c647ffa3949a3a2959c0d1524"
+        },
+        {
+          "id": "example_28",
+          "kind": "python_tutor",
+          "source_line": 392,
+          "section": "1.3.3",
+          "source_step": 4,
+          "initial_step": 4,
+          "show_output": false,
+          "show_all_frame_labels": false,
+          "trace_steps": 14,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "b3af6d78390f1d574ef270925444a5fa5b3e4f6c647ffa3949a3a2959c0d1524"
+        },
+        {
+          "id": "example_29",
+          "kind": "python_tutor",
+          "source_line": 418,
+          "section": "1.3.3",
+          "source_step": 5,
+          "initial_step": 5,
+          "show_output": false,
+          "show_all_frame_labels": false,
+          "trace_steps": 14,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "b3af6d78390f1d574ef270925444a5fa5b3e4f6c647ffa3949a3a2959c0d1524"
+        },
+        {
+          "id": "example_30",
+          "kind": "python_tutor",
+          "source_line": 434,
+          "section": "1.3.3",
+          "source_step": 8,
+          "initial_step": 8,
+          "show_output": false,
+          "show_all_frame_labels": false,
+          "trace_steps": 14,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "b3af6d78390f1d574ef270925444a5fa5b3e4f6c647ffa3949a3a2959c0d1524"
+        },
+        {
+          "id": "example_31",
+          "kind": "python_tutor",
+          "source_line": 447,
+          "section": "1.3.3",
+          "source_step": -1,
+          "initial_step": 13,
+          "show_output": false,
+          "show_all_frame_labels": false,
+          "trace_steps": 14,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "b3af6d78390f1d574ef270925444a5fa5b3e4f6c647ffa3949a3a2959c0d1524"
+        }
+      ],
+      "source_code_blocks": 18,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 30,
+      "chinese_interactive_blocks_phase0": 12
+    },
+    {
+      "id": "1.4",
+      "english_source": "https://www.composingprograms.com/pages/14-designing-functions.html",
+      "chinese_path": "docs/classic/1/4.md",
+      "english_path": "docs/en/1/4.md",
+      "images": [],
+      "videos": [
+        {
+          "path": "docs/classic/1/4.md",
+          "video_id": "FzbVzGnVBB4",
+          "source_url": "http://www.youtube.com/embed/FzbVzGnVBB4",
+          "source_section": "1.4 Designing Functions",
+          "source_ordinal": 2,
+          "source_html_line": 143,
+          "english_section": "1.4",
+          "watch_url": "https://www.youtube.com/watch?v=FzbVzGnVBB4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/FzbVzGnVBB4",
+          "chinese_position": {
+            "line": 8,
+            "section": "1.4"
+          }
+        }
+      ],
+      "original_video_links": [],
+      "source_interactions": [],
+      "source_code_blocks": 4,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 4,
+      "chinese_interactive_blocks_phase0": 0
+    },
+    {
+      "id": "1.5",
+      "english_source": "https://www.composingprograms.com/pages/15-control.html",
+      "chinese_path": "docs/classic/1/5.md",
+      "english_path": "docs/en/1/5.md",
+      "images": [],
+      "videos": [
+        {
+          "path": "docs/classic/1/5.md",
+          "video_id": "dijoBZH44kU",
+          "source_url": "http://www.youtube.com/embed/dijoBZH44kU",
+          "source_section": "1.5.4 Conditional Statements",
+          "source_ordinal": 33,
+          "source_html_line": 283,
+          "english_section": "1.5.4",
+          "watch_url": "https://www.youtube.com/watch?v=dijoBZH44kU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/dijoBZH44kU",
+          "chinese_position": {
+            "line": 106,
+            "section": "1.5.4"
+          }
+        },
+        {
+          "path": "docs/classic/1/5.md",
+          "video_id": "x23Rw591l-s",
+          "source_url": "http://www.youtube.com/embed/x23Rw591l-s",
+          "source_section": "1.5.5 Iteration",
+          "source_ordinal": 58,
+          "source_html_line": 395,
+          "english_section": "1.5.5",
+          "watch_url": "https://www.youtube.com/watch?v=x23Rw591l-s",
+          "embed_url": "https://www.youtube-nocookie.com/embed/x23Rw591l-s",
+          "chinese_position": {
+            "line": 203,
+            "section": "1.5.5"
+          }
+        }
+      ],
+      "original_video_links": [],
+      "source_interactions": [
+        {
+          "id": "example_32",
+          "kind": "python_tutor",
+          "source_line": 254,
+          "section": "1.5.3",
+          "source_step": -1,
+          "initial_step": 6,
+          "show_output": false,
+          "show_all_frame_labels": false,
+          "trace_steps": 7,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "09ec3ee2397722096ba6e465f5da34334c2901a04f1f8d9c2ddfbd29b98672ce"
+        },
+        {
+          "id": "example_33",
+          "kind": "python_tutor",
+          "source_line": 296,
+          "section": "1.5.4",
+          "source_step": -1,
+          "initial_step": 7,
+          "show_output": false,
+          "show_all_frame_labels": false,
+          "trace_steps": 8,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "ab01ae11aa06133bd61f9b5a707da1a59413422bd65b1fe2bd17d3b90c162723"
+        },
+        {
+          "id": "example_34",
+          "kind": "python_tutor",
+          "source_line": 417,
+          "section": "1.5.5",
+          "source_step": 1,
+          "initial_step": 1,
+          "show_output": false,
+          "show_all_frame_labels": false,
+          "trace_steps": 27,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "0ff8ee1172bb12ca22293e32fd0cf6ae86b8c896aa89f66cb297d7d651b06341"
+        }
+      ],
+      "source_code_blocks": 19,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 22,
+      "chinese_interactive_blocks_phase0": 3
+    },
+    {
+      "id": "1.6",
+      "english_source": "https://www.composingprograms.com/pages/16-higher-order-functions.html",
+      "chinese_path": "docs/classic/1/6.md",
+      "english_path": "docs/en/1/6.md",
+      "images": [
+        {
+          "source_url": "https://composingprograms.com/img/pi_sum.png",
+          "source_html_line": 211,
+          "local_path": "docs/public/img/pi_sum.png",
+          "english_src": "/img/pi_sum.png",
+          "chinese_lines_phase0": [60],
+          "section": "1.6.1",
+          "status": "reuse"
+        },
+        {
+          "source_url": "https://composingprograms.com/img/newton.png",
+          "source_html_line": 647,
+          "local_path": "docs/public/img/newton.png",
+          "english_src": "/img/newton.png",
+          "chinese_lines_phase0": [382],
+          "section": "1.6.5",
+          "status": "reuse"
+        },
+        {
+          "source_url": "https://composingprograms.com/img/curves.png",
+          "source_html_line": 690,
+          "local_path": "docs/public/img/curves.png",
+          "english_src": "/img/curves.png",
+          "chinese_lines_phase0": [415],
+          "section": "1.6.5",
+          "status": "reuse"
+        }
+      ],
+      "videos": [
+        {
+          "path": "docs/classic/1/6.md",
+          "video_id": "UlXvz-34Me0",
+          "source_url": "http://www.youtube.com/embed/UlXvz-34Me0",
+          "source_section": "1.6 Higher-Order Functions",
+          "source_ordinal": 2,
+          "source_html_line": 143,
+          "english_section": "1.6",
+          "watch_url": "https://www.youtube.com/watch?v=UlXvz-34Me0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/UlXvz-34Me0",
+          "chinese_position": {
+            "line": 8,
+            "section": "1.6"
+          }
+        },
+        {
+          "path": "docs/classic/1/6.md",
+          "video_id": "71Vp90zsSds",
+          "source_url": "http://www.youtube.com/embed/71Vp90zsSds",
+          "source_section": "1.6.2 Functions as General Methods",
+          "source_ordinal": 40,
+          "source_html_line": 311,
+          "english_section": "1.6.2",
+          "watch_url": "https://www.youtube.com/watch?v=71Vp90zsSds",
+          "embed_url": "https://www.youtube-nocookie.com/embed/71Vp90zsSds",
+          "chinese_position": {
+            "line": 148,
+            "section": "1.6.2"
+          }
+        },
+        {
+          "path": "docs/classic/1/6.md",
+          "video_id": "Q9ztlG4ezVs",
+          "source_url": "http://www.youtube.com/embed/Q9ztlG4ezVs",
+          "source_section": "1.6.4 Functions as Returned Values",
+          "source_ordinal": 84,
+          "source_html_line": 567,
+          "english_section": "1.6.4",
+          "watch_url": "https://www.youtube.com/watch?v=Q9ztlG4ezVs",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Q9ztlG4ezVs",
+          "chinese_position": {
+            "line": 335,
+            "section": "1.6.4"
+          }
+        },
+        {
+          "path": "docs/classic/1/6.md",
+          "video_id": "zJlcbEOw1VU",
+          "source_url": "http://www.youtube.com/embed/zJlcbEOw1VU",
+          "source_section": "1.6.5 Example: Newton's Method",
+          "source_ordinal": 94,
+          "source_html_line": 617,
+          "english_section": "1.6.5",
+          "watch_url": "https://www.youtube.com/watch?v=zJlcbEOw1VU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/zJlcbEOw1VU",
+          "chinese_position": {
+            "line": 376,
+            "section": "1.6.5"
+          }
+        },
+        {
+          "path": "docs/classic/1/6.md",
+          "video_id": "OtNBPOKpB30",
+          "source_url": "http://www.youtube.com/embed/OtNBPOKpB30",
+          "source_section": "1.6.5 Example: Newton's Method",
+          "source_ordinal": 112,
+          "source_html_line": 692,
+          "english_section": "1.6.5",
+          "watch_url": "https://www.youtube.com/watch?v=OtNBPOKpB30",
+          "embed_url": "https://www.youtube-nocookie.com/embed/OtNBPOKpB30",
+          "chinese_position": {
+            "line": 425,
+            "section": "1.6.5"
+          }
+        },
+        {
+          "path": "docs/classic/1/6.md",
+          "video_id": "6HMa5hfhRVc",
+          "source_url": "http://www.youtube.com/embed/6HMa5hfhRVc",
+          "source_section": "1.6.6 Currying",
+          "source_ordinal": 125,
+          "source_html_line": 748,
+          "english_section": "1.6.6",
+          "watch_url": "https://www.youtube.com/watch?v=6HMa5hfhRVc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/6HMa5hfhRVc",
+          "chinese_position": {
+            "line": 472,
+            "section": "1.6.6"
+          }
+        },
+        {
+          "path": "docs/classic/1/6.md",
+          "video_id": "vCeNq_P3akI",
+          "source_url": "http://www.youtube.com/embed/vCeNq_P3akI",
+          "source_section": "1.6.7 Lambda Expressions",
+          "source_ordinal": 144,
+          "source_html_line": 847,
+          "english_section": "1.6.7",
+          "watch_url": "https://www.youtube.com/watch?v=vCeNq_P3akI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/vCeNq_P3akI",
+          "chinese_position": {
+            "line": 557,
+            "section": "1.6.7"
+          }
+        },
+        {
+          "path": "docs/classic/1/6.md",
+          "video_id": "bi_2gAetCiI",
+          "source_url": "http://www.youtube.com/embed/bi_2gAetCiI",
+          "source_section": "1.6.8 Abstractions and First-Class Functions",
+          "source_ordinal": 163,
+          "source_html_line": 925,
+          "english_section": "1.6.8",
+          "watch_url": "https://www.youtube.com/watch?v=bi_2gAetCiI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/bi_2gAetCiI",
+          "chinese_position": {
+            "line": 614,
+            "section": "1.6.8"
+          }
+        },
+        {
+          "path": "docs/classic/1/6.md",
+          "video_id": "th_SlHfhlBo",
+          "source_url": "http://www.youtube.com/embed/th_SlHfhlBo",
+          "source_section": "1.6.9 Function Decorators",
+          "source_ordinal": 171,
+          "source_html_line": 958,
+          "english_section": "1.6.9",
+          "watch_url": "https://www.youtube.com/watch?v=th_SlHfhlBo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/th_SlHfhlBo",
+          "chinese_position": {
+            "line": 631,
+            "section": "1.6.9"
+          }
+        }
+      ],
+      "original_video_links": [],
+      "source_interactions": [
+        {
+          "id": "example_35",
+          "kind": "python_tutor",
+          "source_line": 250,
+          "section": "1.6.1",
+          "source_step": 3,
+          "initial_step": 3,
+          "show_output": false,
+          "show_all_frame_labels": false,
+          "trace_steps": 28,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "c88518244aa8729ba4dee53177ff7c9aaf2ba4fa71459e9021b769f77b3e6c70"
+        },
+        {
+          "id": "example_36",
+          "kind": "python_tutor",
+          "source_line": 374,
+          "section": "1.6.2",
+          "source_step": 6,
+          "initial_step": 6,
+          "show_output": false,
+          "show_all_frame_labels": false,
+          "trace_steps": 114,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "62b16294c1e47eee9c781555dd6cd99a59265786d18b51a902ce74bfc5404163"
+        },
+        {
+          "id": "example_37",
+          "kind": "python_tutor",
+          "source_line": 480,
+          "section": "1.6.3",
+          "source_step": 7,
+          "initial_step": 7,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 119,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "331d16ce23d69031b4a845ef3d12f7e943244eee688eb18ea9569bf6b1895af4"
+        },
+        {
+          "id": "example_38",
+          "kind": "python_tutor",
+          "source_line": 513,
+          "section": "1.6.3",
+          "source_step": 14,
+          "initial_step": 14,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 119,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "331d16ce23d69031b4a845ef3d12f7e943244eee688eb18ea9569bf6b1895af4"
+        },
+        {
+          "id": "example_39",
+          "kind": "python_tutor",
+          "source_line": 587,
+          "section": "1.6.4",
+          "source_step": -1,
+          "initial_step": 19,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 20,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "236265c8348a7271392ec96ae1ff39e46f0384b4dd6fd24d96e57278f42c5134"
+        },
+        {
+          "id": "example_40",
+          "kind": "python_tutor",
+          "source_line": 881,
+          "section": "1.6.7",
+          "source_step": -1,
+          "initial_step": 16,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 17,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "59ba0813a536351bcf4b9323bb45f62dc5e1656f1f38ae062731d0da73e58fce"
+        }
+      ],
+      "source_code_blocks": 53,
+      "source_math_spans": 33,
+      "unhandled_scripts": [],
+      "imported_math_spans": 33,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 39,
+      "chinese_interactive_blocks_phase0": 6
+    },
+    {
+      "id": "1.7",
+      "english_source": "https://www.composingprograms.com/pages/17-recursive-functions.html",
+      "chinese_path": "docs/classic/1/7.md",
+      "english_path": "docs/en/1/7.md",
+      "images": [],
+      "videos": [
+        {
+          "path": "docs/classic/1/7.md",
+          "video_id": "B2_8t2jyvX0",
+          "source_url": "http://www.youtube.com/embed/B2_8t2jyvX0",
+          "source_section": "1.7 Recursive Functions",
+          "source_ordinal": 2,
+          "source_html_line": 143,
+          "english_section": "1.7",
+          "watch_url": "https://www.youtube.com/watch?v=B2_8t2jyvX0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/B2_8t2jyvX0",
+          "chinese_position": {
+            "line": 8,
+            "section": "1.7"
+          }
+        },
+        {
+          "path": "docs/classic/1/7.md",
+          "video_id": "8G7a8ANMwzQ",
+          "source_url": "http://www.youtube.com/embed/8G7a8ANMwzQ",
+          "source_section": "1.7.1 The Anatomy of Recursive Functions",
+          "source_ordinal": 17,
+          "source_html_line": 246,
+          "english_section": "1.7.1",
+          "watch_url": "https://www.youtube.com/watch?v=8G7a8ANMwzQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/8G7a8ANMwzQ",
+          "chinese_position": {
+            "line": 77,
+            "section": "1.7.1"
+          }
+        },
+        {
+          "path": "docs/classic/1/7.md",
+          "video_id": "IhY2cNaFktw",
+          "source_url": "http://www.youtube.com/embed/IhY2cNaFktw",
+          "source_section": "1.7.2 Mutual Recursion",
+          "source_ordinal": 34,
+          "source_html_line": 337,
+          "english_section": "1.7.2",
+          "watch_url": "https://www.youtube.com/watch?v=IhY2cNaFktw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/IhY2cNaFktw",
+          "chinese_position": {
+            "line": 134,
+            "section": "1.7.2"
+          }
+        },
+        {
+          "path": "docs/classic/1/7.md",
+          "video_id": "VYYkJ1OLXBw",
+          "source_url": "http://www.youtube.com/embed/VYYkJ1OLXBw",
+          "source_section": "1.7.3 Printing in Recursive Functions",
+          "source_ordinal": 43,
+          "source_html_line": 387,
+          "english_section": "1.7.3",
+          "watch_url": "https://www.youtube.com/watch?v=VYYkJ1OLXBw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/VYYkJ1OLXBw",
+          "chinese_position": {
+            "line": 177,
+            "section": "1.7.3"
+          }
+        },
+        {
+          "path": "docs/classic/1/7.md",
+          "video_id": "uK3KrG8qxPg",
+          "source_url": "http://www.youtube.com/embed/uK3KrG8qxPg",
+          "source_section": "1.7.3 Printing in Recursive Functions",
+          "source_ordinal": 50,
+          "source_html_line": 416,
+          "english_section": "1.7.3",
+          "watch_url": "https://www.youtube.com/watch?v=uK3KrG8qxPg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/uK3KrG8qxPg",
+          "chinese_position": {
+            "line": 205,
+            "section": "1.7.3"
+          }
+        },
+        {
+          "path": "docs/classic/1/7.md",
+          "video_id": "ls0GsJyLVLw",
+          "source_url": "http://www.youtube.com/embed/ls0GsJyLVLw",
+          "source_section": "1.7.4 Tree Recursion",
+          "source_ordinal": 63,
+          "source_html_line": 474,
+          "english_section": "1.7.4",
+          "watch_url": "https://www.youtube.com/watch?v=ls0GsJyLVLw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ls0GsJyLVLw",
+          "chinese_position": {
+            "line": 254,
+            "section": "1.7.4"
+          }
+        },
+        {
+          "path": "docs/classic/1/7.md",
+          "video_id": "DvgT4dnSMVM",
+          "source_url": "http://www.youtube.com/embed/DvgT4dnSMVM",
+          "source_section": "1.7.5 Example: Partitions",
+          "source_ordinal": 70,
+          "source_html_line": 506,
+          "english_section": "1.7.5",
+          "watch_url": "https://www.youtube.com/watch?v=DvgT4dnSMVM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/DvgT4dnSMVM",
+          "chinese_position": {
+            "line": 276,
+            "section": "1.7.5"
+          }
+        }
+      ],
+      "original_video_links": [],
+      "source_interactions": [
+        {
+          "id": "example_41",
+          "kind": "python_tutor",
+          "source_line": 197,
+          "section": "1.7",
+          "source_step": -1,
+          "initial_step": 16,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 17,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "254ac1caea14c8dc25fec55acb1c24d60986e7260709cbdb873118a7f49b5e92"
+        },
+        {
+          "id": "example_42",
+          "kind": "python_tutor",
+          "source_line": 280,
+          "section": "1.7.1",
+          "source_step": -1,
+          "initial_step": 18,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 19,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "e0093ebf9ebe87b182c10a4f0f0530054675e85c632bd95953e87383947e041c"
+        },
+        {
+          "id": "example_43",
+          "kind": "python_tutor",
+          "source_line": 350,
+          "section": "1.7.2",
+          "source_step": 0,
+          "initial_step": 0,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 24,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "230835eba3132c9d4f0b603956f8992e21dfcf82056b1e45061e3b0347254933"
+        },
+        {
+          "id": "example_44",
+          "kind": "python_tutor",
+          "source_line": 481,
+          "section": "1.7.4",
+          "source_step": 0,
+          "initial_step": 0,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 75,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "36aeb07d4c2f5154e4a9c6e8b7213987051f698253180cbb4a91cab39bbec539"
+        }
+      ],
+      "source_code_blocks": 14,
+      "source_math_spans": 1,
+      "unhandled_scripts": [],
+      "imported_math_spans": 1,
+      "source_math_displays": 1,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 18,
+      "chinese_interactive_blocks_phase0": 4
+    },
+    {
+      "id": "2.1",
+      "english_source": "https://www.composingprograms.com/pages/21-introduction.html",
+      "chinese_path": "docs/classic/2/1.md",
+      "english_path": "docs/en/2/1.md",
+      "images": [],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [],
+      "source_code_blocks": 7,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 7,
+      "chinese_interactive_blocks_phase0": 0
+    },
+    {
+      "id": "2.2",
+      "english_source": "https://www.composingprograms.com/pages/22-data-abstraction.html",
+      "chinese_path": "docs/classic/2/2.md",
+      "english_path": "docs/en/2/2.md",
+      "images": [],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [],
+      "source_code_blocks": 22,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 22,
+      "chinese_interactive_blocks_phase0": 0
+    },
+    {
+      "id": "2.3",
+      "english_source": "https://www.composingprograms.com/pages/23-sequences.html",
+      "chinese_path": "docs/classic/2/3.md",
+      "english_path": "docs/en/2/3.md",
+      "images": [],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [
+        {
+          "id": "example_0",
+          "kind": "python_tutor",
+          "source_line": 647,
+          "section": "2.3.6",
+          "source_step": -1,
+          "initial_step": 4,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 5,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "3d4ac894f71f98dd46b13777a692854f14bdc040eaa6360cf2b6fbf65e3fc3fa"
+        },
+        {
+          "id": "example_1",
+          "kind": "python_tutor",
+          "source_line": 818,
+          "section": "2.3.7",
+          "source_step": -1,
+          "initial_step": 1,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 2,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "d84840e967ac7365938e91fe1ed232a444c3142ae300b6fa6238b89aedb77a9b"
+        },
+        {
+          "id": "example_2",
+          "kind": "python_tutor",
+          "source_line": 910,
+          "section": "2.3.7",
+          "source_step": 4,
+          "initial_step": 4,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 18,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "e28b9cd2d4393ee7cc0dd3bf791d9d972a1fa2ddc065595c4491daa33bb1a739"
+        },
+        {
+          "id": "example_3",
+          "kind": "python_tutor",
+          "source_line": 926,
+          "section": "2.3.7",
+          "source_step": 5,
+          "initial_step": 5,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 18,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "e28b9cd2d4393ee7cc0dd3bf791d9d972a1fa2ddc065595c4491daa33bb1a739"
+        },
+        {
+          "id": "example_4",
+          "kind": "python_tutor",
+          "source_line": 944,
+          "section": "2.3.7",
+          "source_step": 8,
+          "initial_step": 8,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 18,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "e28b9cd2d4393ee7cc0dd3bf791d9d972a1fa2ddc065595c4491daa33bb1a739"
+        },
+        {
+          "id": "example_5",
+          "kind": "python_tutor",
+          "source_line": 963,
+          "section": "2.3.7",
+          "source_step": 12,
+          "initial_step": 12,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 18,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "e28b9cd2d4393ee7cc0dd3bf791d9d972a1fa2ddc065595c4491daa33bb1a739"
+        }
+      ],
+      "source_code_blocks": 81,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 87,
+      "chinese_interactive_blocks_phase0": 6
+    },
+    {
+      "id": "2.4",
+      "english_source": "https://www.composingprograms.com/pages/24-mutable-data.html",
+      "chinese_path": "docs/classic/2/4.md",
+      "english_path": "docs/en/2/4.md",
+      "images": [
+        {
+          "source_url": "https://composingprograms.com/img/constraints.png",
+          "source_html_line": 1061,
+          "local_path": "docs/public/img/constraints.png",
+          "english_src": "/img/constraints.png",
+          "chinese_lines_phase0": [706],
+          "section": "2.4.9",
+          "status": "reuse"
+        }
+      ],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [
+        {
+          "id": "example_6",
+          "kind": "python_tutor",
+          "source_line": 310,
+          "section": "2.4.2",
+          "source_step": 3,
+          "initial_step": 3,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 9,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "b2494e1920228ba5a8b754e9f7052efc966ab09ae65bdc65822eb6e2538f581f"
+        },
+        {
+          "id": "example_7",
+          "kind": "python_tutor",
+          "source_line": 345,
+          "section": "2.4.2",
+          "source_step": 0,
+          "initial_step": 0,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 6,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "27be6fb6b0fefc72bcb8e1d5085539199d20dd8aebd44db5c10f674427a24227"
+        },
+        {
+          "id": "example_8",
+          "kind": "python_tutor",
+          "source_line": 422,
+          "section": "2.4.2",
+          "source_step": -1,
+          "initial_step": 2,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 3,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "ec8d3c15406c1cec66ca58e6ea6f1d7b24b07e0521943f6b0bf875f3f36445c2"
+        },
+        {
+          "id": "example_9",
+          "kind": "python_tutor",
+          "source_line": 464,
+          "section": "2.4.3",
+          "source_step": -1,
+          "initial_step": 2,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 3,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "fbf035c6e3caadd30869e64e4bce7760090a6b51d36755d9e66d7b88b97e60ce"
+        },
+        {
+          "id": "example_10",
+          "kind": "python_tutor",
+          "source_line": 572,
+          "section": "2.4.4",
+          "source_step": 5,
+          "initial_step": 5,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 19,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "26e6591b03a3a877a65e359820e2ca1cac31d53b7a2836194a7e3dfb8e98430f"
+        },
+        {
+          "id": "example_11",
+          "kind": "python_tutor",
+          "source_line": 599,
+          "section": "2.4.4",
+          "source_step": 10,
+          "initial_step": 10,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 19,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "26e6591b03a3a877a65e359820e2ca1cac31d53b7a2836194a7e3dfb8e98430f"
+        },
+        {
+          "id": "example_12",
+          "kind": "python_tutor",
+          "source_line": 627,
+          "section": "2.4.4",
+          "source_step": -1,
+          "initial_step": 18,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 19,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "26e6591b03a3a877a65e359820e2ca1cac31d53b7a2836194a7e3dfb8e98430f"
+        },
+        {
+          "id": "example_13",
+          "kind": "python_tutor",
+          "source_line": 675,
+          "section": "2.4.4",
+          "source_step": 7,
+          "initial_step": 7,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 12,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "0fe6e4bdd28c860f28c1891433e73106d25d71bcafeecc5d78cdd9e19c2e417e"
+        },
+        {
+          "id": "example_14",
+          "kind": "python_tutor",
+          "source_line": 715,
+          "section": "2.4.5",
+          "source_step": 9,
+          "initial_step": 9,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 24,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "360c68efd30e48eabd0602bab4e001f7f074917cd273235560666cb705bf6974"
+        },
+        {
+          "id": "example_15",
+          "kind": "python_tutor",
+          "source_line": 739,
+          "section": "2.4.5",
+          "source_step": 14,
+          "initial_step": 14,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 24,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "360c68efd30e48eabd0602bab4e001f7f074917cd273235560666cb705bf6974"
+        },
+        {
+          "id": "example_16",
+          "kind": "python_tutor",
+          "source_line": 777,
+          "section": "2.4.6",
+          "source_step": -1,
+          "initial_step": 19,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 20,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "1c3f7a87964412d2a0189ea5a84610ddb0ca2e715b7314f2ccd59ed3287fd875"
+        },
+        {
+          "id": "example_17",
+          "kind": "python_tutor",
+          "source_line": 975,
+          "section": "2.4.8",
+          "source_step": 12,
+          "initial_step": 12,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 35,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "2e7a2b4e422f2d47eeb0d432596439b41ae7aa213bcf2dd19a75b58236db7685"
+        }
+      ],
+      "source_code_blocks": 53,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 66,
+      "chinese_interactive_blocks_phase0": 12
+    },
+    {
+      "id": "2.5",
+      "english_source": "https://www.composingprograms.com/pages/25-object-oriented-programming.html",
+      "chinese_path": "docs/classic/2/5.md",
+      "english_path": "docs/en/2/5.md",
+      "images": [
+        {
+          "source_url": "https://composingprograms.com/img/multiple_inheritance.png",
+          "source_html_line": 756,
+          "local_path": "docs/public/img/multiple_inheritance.png",
+          "english_src": "/img/multiple_inheritance.png",
+          "chinese_lines_phase0": [456],
+          "section": "2.5.7",
+          "status": "reuse"
+        }
+      ],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [],
+      "source_code_blocks": 38,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 38,
+      "chinese_interactive_blocks_phase0": 0
+    },
+    {
+      "id": "2.6",
+      "english_source": "https://www.composingprograms.com/pages/26-implementing-classes-and-objects.html",
+      "chinese_path": "docs/classic/2/6.md",
+      "english_path": "docs/en/2/6.md",
+      "images": [],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [],
+      "source_code_blocks": 12,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 12,
+      "chinese_interactive_blocks_phase0": 0
+    },
+    {
+      "id": "2.7",
+      "english_source": "https://www.composingprograms.com/pages/27-object-abstraction.html",
+      "chinese_path": "docs/classic/2/7.md",
+      "english_path": "docs/en/2/7.md",
+      "images": [],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [],
+      "source_code_blocks": 37,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 37,
+      "chinese_interactive_blocks_phase0": 0
+    },
+    {
+      "id": "2.8",
+      "english_source": "https://www.composingprograms.com/pages/28-efficiency.html",
+      "chinese_path": "docs/classic/2/8.md",
+      "english_path": "docs/en/2/8.md",
+      "images": [
+        {
+          "source_url": "https://composingprograms.com/img/fib.png",
+          "source_html_line": 185,
+          "local_path": "docs/public/img/fib.png",
+          "english_src": "/img/fib.png",
+          "chinese_lines_phase0": [32],
+          "section": "2.8.1",
+          "status": "reuse"
+        },
+        {
+          "source_url": "https://composingprograms.com/img/fib_memo.png",
+          "source_html_line": 307,
+          "local_path": "docs/public/img/fib_memo.png",
+          "english_src": "/img/fib_memo.png",
+          "chinese_lines_phase0": [123],
+          "section": "2.8.2",
+          "status": "reuse"
+        }
+      ],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [
+        {
+          "id": "example_18",
+          "kind": "python_tutor",
+          "source_line": 236,
+          "section": "2.8.1",
+          "source_step": 8,
+          "initial_step": 8,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 17,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "aebb2a6e50fe84291e25f8d4c2e95792a4c27e00996d90bb5d73ade50be4b702"
+        },
+        {
+          "id": "example_19",
+          "kind": "python_tutor",
+          "source_line": 344,
+          "section": "2.8.3",
+          "source_step": -1,
+          "initial_step": 90,
+          "show_output": false,
+          "show_all_frame_labels": true,
+          "trace_steps": 91,
+          "trace_origin": "upstream_recorded",
+          "status": "local_trace",
+          "code_sha256": "b1220520952fda24752a451487dc6b7719af286fdfb4028748a8c4953a08431f"
+        }
+      ],
+      "source_code_blocks": 17,
+      "source_math_spans": 87,
+      "unhandled_scripts": [],
+      "imported_math_spans": 86,
+      "source_math_displays": 7,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 19,
+      "chinese_interactive_blocks_phase0": 2
+    },
+    {
+      "id": "2.9",
+      "english_source": "https://www.composingprograms.com/pages/29-recursive-objects.html",
+      "chinese_path": "docs/classic/2/9.md",
+      "english_path": "docs/en/2/9.md",
+      "images": [
+        {
+          "source_url": "https://composingprograms.com/img/set_trees.png",
+          "source_html_line": 643,
+          "local_path": "docs/public/img/set_trees.png",
+          "english_src": "/img/set_trees.png",
+          "chinese_lines_phase0": [422],
+          "section": "2.9.3",
+          "status": "reuse"
+        }
+      ],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [],
+      "source_code_blocks": 38,
+      "source_math_spans": 14,
+      "unhandled_scripts": [],
+      "imported_math_spans": 14,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 38,
+      "chinese_interactive_blocks_phase0": 0
+    },
+    {
+      "id": "3.1",
+      "english_source": "https://www.composingprograms.com/pages/31-introduction.html",
+      "chinese_path": "docs/classic/3/1.md",
+      "english_path": "docs/en/3/1.md",
+      "images": [],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [],
+      "source_code_blocks": 0,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 0,
+      "chinese_interactive_blocks_phase0": 0
+    },
+    {
+      "id": "3.2",
+      "english_source": "https://www.composingprograms.com/pages/32-functional-programming.html",
+      "chinese_path": "docs/classic/3/2.md",
+      "english_path": "docs/en/3/2.md",
+      "images": [
+        {
+          "source_url": "https://composingprograms.com/img/star.png",
+          "source_html_line": 466,
+          "local_path": "docs/public/img/star.png",
+          "english_src": "/img/star.png",
+          "chinese_lines_phase0": [290],
+          "section": "3.2.5",
+          "status": "reuse"
+        },
+        {
+          "source_url": "https://composingprograms.com/img/sier.png",
+          "source_html_line": 508,
+          "local_path": "docs/public/img/sier.png",
+          "english_src": "/img/sier.png",
+          "chinese_lines_phase0": [322],
+          "section": "3.2.5",
+          "status": "reuse"
+        }
+      ],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [
+        {
+          "id": "Coding-JS-quotient",
+          "kind": "scheme",
+          "source_line": 139,
+          "section": "3.2.1",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "e3b020d2b92ab41dbefa0213d20d1326357816f92962ca64cf8999bef76b8ff6"
+        },
+        {
+          "id": "Coding-JS-expr",
+          "kind": "scheme",
+          "source_line": 146,
+          "section": "3.2.1",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "a5c7793815c42049bccff9d3148ad6517e70e5ca060222f7009aa7264941f347"
+        },
+        {
+          "id": "Coding-JS-multiline-expr",
+          "kind": "scheme",
+          "source_line": 150,
+          "section": "3.2.1",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "a6f80d92ae69cfa9281691be2b3143fed96c4c8e80bff1ec429656aa27922644"
+        },
+        {
+          "id": "Coding-JS-if-expression",
+          "kind": "scheme",
+          "source_line": 167,
+          "section": "3.2.1",
+          "dependencies": [],
+          "original_method": "no_output_frozen_prompt",
+          "status": "frozen_example",
+          "code_sha256": "212732dc114a71895b16ab13c1ba06d99bfdab51858db8bfc02e342483feb87d"
+        },
+        {
+          "id": "Coding-JS-comparison",
+          "kind": "scheme",
+          "source_line": 177,
+          "section": "3.2.1",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "4cc938104adcc82fb885869376cddfb4aa2bdec563e4c859438c0195c9251307"
+        },
+        {
+          "id": "Coding-JS-pi",
+          "kind": "scheme",
+          "source_line": 204,
+          "section": "3.2.2",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "03f39cf47a1e58093a80aa80dd6fce3327779f80001e89e878fcf398fc7857a0"
+        },
+        {
+          "id": "Coding-JS-square",
+          "kind": "scheme",
+          "source_line": 212,
+          "section": "3.2.2",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "f64052b69f567c382d37bc59fd45af57ef0b0775891cc7beb83bb231e50b1e4d"
+        },
+        {
+          "id": "Coding-JS-define-syntax",
+          "kind": "scheme",
+          "source_line": 217,
+          "section": "3.2.2",
+          "dependencies": [],
+          "original_method": "no_output_frozen_prompt",
+          "status": "frozen_example",
+          "code_sha256": "360d41e0f740b21b3ab536a6597d3e46da4e7eabb6a4458144296791f479aefd"
+        },
+        {
+          "id": "Coding-JS-square-eg-1",
+          "kind": "scheme",
+          "source_line": 230,
+          "section": "3.2.2",
+          "dependencies": ["Coding-JS-square"],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "2f467780d1617a3b5a83981371d98c74abe8bc2a781ba966f0cc73462bf1fc54"
+        },
+        {
+          "id": "Coding-JS-square-eg-2",
+          "kind": "scheme",
+          "source_line": 234,
+          "section": "3.2.2",
+          "dependencies": ["Coding-JS-square"],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "a3ef1fa993f242a367b002f41d20ff1c3a3e9756a2099fc25be3a5c7ef3b5070"
+        },
+        {
+          "id": "Coding-JS-square-eg-3",
+          "kind": "scheme",
+          "source_line": 238,
+          "section": "3.2.2",
+          "dependencies": ["Coding-JS-square"],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "5445e1a90f505b4c71df4cfc0409369d5fe348f048d5d58809ff64b372a1478d"
+        },
+        {
+          "id": "Coding-JS-ave-def",
+          "kind": "scheme",
+          "source_line": 243,
+          "section": "3.2.2",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "e9c07fedc140fb820eec20c4b43a47995fbe4e42e018710d5ebda955da30efa6"
+        },
+        {
+          "id": "Coding-JS-ave-eg",
+          "kind": "scheme",
+          "source_line": 248,
+          "section": "3.2.2",
+          "dependencies": ["Coding-JS-ave-def"],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "d661b9c1d8a9a37fd2ec289b2c51a1bf317c676c5bf47694540050b4c3de9a29"
+        },
+        {
+          "id": "Coding-JS-abs-def",
+          "kind": "scheme",
+          "source_line": 252,
+          "section": "3.2.2",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "bffa0f43ddc0526b078e10b69ae6af1d8bdca71e31706b6175710aa708df4bed"
+        },
+        {
+          "id": "Coding-JS-abs-eg",
+          "kind": "scheme",
+          "source_line": 259,
+          "section": "3.2.2",
+          "dependencies": ["Coding-JS-abs-def"],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "0bb3950e28bc48854b582f2a7e27563a7f8b0cbc77c16b018d7bfbda597a8d44"
+        },
+        {
+          "id": "Coding-JS-sqrt",
+          "kind": "scheme",
+          "source_line": 266,
+          "section": "3.2.2",
+          "dependencies": ["Coding-JS-ave-def", "Coding-JS-abs-def", "Coding-JS-square"],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "8d1f2f855c8e66626c4216b305b314a0ec094736e672d3b1cda4db1c53615b15"
+        },
+        {
+          "id": "Coding-JS-lambda",
+          "kind": "scheme",
+          "source_line": 283,
+          "section": "3.2.2",
+          "dependencies": [],
+          "original_method": "no_output_frozen_prompt",
+          "status": "frozen_example",
+          "code_sha256": "423e85692b3760a26266cbde9a2168f72803c095aeccebc39757e13350702960"
+        },
+        {
+          "id": "Coding-JS-define-equiv",
+          "kind": "scheme",
+          "source_line": 291,
+          "section": "3.2.2",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "77e9c0e5db0f3198c0f9b02558499845f6f6bbc2b47b0557cb118276f50dfbfc"
+        },
+        {
+          "id": "Coding-JS-lambda-call",
+          "kind": "scheme",
+          "source_line": 298,
+          "section": "3.2.2",
+          "dependencies": ["Coding-JS-square"],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "df05bb1efd57bdb52734aa8b00a1f99b0734e06413661642e5200c10fcabd389"
+        },
+        {
+          "id": "Coding-JS-cons-eg-def",
+          "kind": "scheme",
+          "source_line": 308,
+          "section": "3.2.3",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "b0bc4d85f3e43798b86d333b9fcdff2bce39f50914d6f88b1158b762e8ad30f1"
+        },
+        {
+          "id": "Coding-JS-cons-eg",
+          "kind": "scheme",
+          "source_line": 312,
+          "section": "3.2.3",
+          "dependencies": ["Coding-JS-cons-eg-def"],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881"
+        },
+        {
+          "id": "Coding-JS-car-eg",
+          "kind": "scheme",
+          "source_line": 316,
+          "section": "3.2.3",
+          "dependencies": ["Coding-JS-cons-eg-def"],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "82b20a0fc61401586fb5c8a80f1de3114d304d63994da72306dc9ee891014064"
+        },
+        {
+          "id": "Coding-JS-cdr-eg",
+          "kind": "scheme",
+          "source_line": 320,
+          "section": "3.2.3",
+          "dependencies": ["Coding-JS-cons-eg-def"],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "de59b41da60a3ef0c6d7d2b6b7f5f2ed8122ebefe0557f15d4c32447da197dd1"
+        },
+        {
+          "id": "Coding-JS-list-1",
+          "kind": "scheme",
+          "source_line": 327,
+          "section": "3.2.3",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "88f80507f07ca89c9566fcae151eb363e798c79f52d8b84e26b496dd131b9530"
+        },
+        {
+          "id": "Coding-JS-list-2",
+          "kind": "scheme",
+          "source_line": 334,
+          "section": "3.2.3",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "35cee808f07ea18d27d8c55a77c11773fa5ad5900cdf0a90064692b5f434b349"
+        },
+        {
+          "id": "Coding-JS-1-4-def",
+          "kind": "scheme",
+          "source_line": 338,
+          "section": "3.2.3",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "7895491faf4f7750d302d0e35afa7dac03982a29132bb6e3fd228efe325ba487"
+        },
+        {
+          "id": "Coding-JS-list-3",
+          "kind": "scheme",
+          "source_line": 342,
+          "section": "3.2.3",
+          "dependencies": ["Coding-JS-1-4-def"],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "7a9379784b951c00354800442c151b98cf04b7d55e3f31670b71df070559ce54"
+        },
+        {
+          "id": "Coding-JS-list-4",
+          "kind": "scheme",
+          "source_line": 346,
+          "section": "3.2.3",
+          "dependencies": ["Coding-JS-1-4-def"],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "b0ed3ead5debcdbc662e97f28d7e6e0cf5904a41965900ae346c5a2ff412f19d"
+        },
+        {
+          "id": "Coding-JS-list-5",
+          "kind": "scheme",
+          "source_line": 350,
+          "section": "3.2.3",
+          "dependencies": ["Coding-JS-1-4-def"],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "d880e944a524306829e2174a5eca6968429ad070ab3202e8dad906eb7bfcd974"
+        },
+        {
+          "id": "Coding-JS-list-6",
+          "kind": "scheme",
+          "source_line": 354,
+          "section": "3.2.3",
+          "dependencies": ["Coding-JS-1-4-def"],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "3f625e71f62e3925cc9a2b8e825a4a253e930985baa88815863a4376e7445057"
+        },
+        {
+          "id": "Coding-JS-list-7",
+          "kind": "scheme",
+          "source_line": 358,
+          "section": "3.2.3",
+          "dependencies": ["Coding-JS-1-4-def"],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "d2fca42039a406fc1defa268ea4fe05c747a5eb1565d43821adc7b875b082b42"
+        },
+        {
+          "id": "Coding-JS-selection-def",
+          "kind": "scheme",
+          "source_line": 365,
+          "section": "3.2.3",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "a532dee42c07da649f18e00844fa434a8d88a964be1c9499e639dddef03c1696"
+        },
+        {
+          "id": "Coding-JS-length-eg",
+          "kind": "scheme",
+          "source_line": 377,
+          "section": "3.2.3",
+          "dependencies": ["Coding-JS-selection-def"],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "6084c18cfc4b78fe9ec787614dde4a1eae158b559972334acafc76ccdcc8fccc"
+        },
+        {
+          "id": "Coding-JS-getitem-eg",
+          "kind": "scheme",
+          "source_line": 381,
+          "section": "3.2.3",
+          "dependencies": ["Coding-JS-selection-def"],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "34b0e831dd126d692651aa241987787c5a162b632e17fc8f1a39bce176a674f2"
+        },
+        {
+          "id": "Coding-JS-quote-def",
+          "kind": "scheme",
+          "source_line": 397,
+          "section": "3.2.4",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "b33b27d46a98b38f4d5f592af5e5d4bd9cfe6d8b816180f9cc439f5b6b02543c"
+        },
+        {
+          "id": "Coding-JS-quote-eg-1",
+          "kind": "scheme",
+          "source_line": 402,
+          "section": "3.2.4",
+          "dependencies": ["Coding-JS-quote-def"],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "cac6e76d254964cf1a1cf4d6272d63a58b3b151a7d5ec2e1bd0e10a018bb4baf"
+        },
+        {
+          "id": "Coding-JS-quote-eg-2",
+          "kind": "scheme",
+          "source_line": 406,
+          "section": "3.2.4",
+          "dependencies": ["Coding-JS-quote-def"],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "66e2c6b0f058c14db7155d87fa1ac601a8029dfdc93f71e46c475421b171241d"
+        },
+        {
+          "id": "Coding-JS-quote-eg-3",
+          "kind": "scheme",
+          "source_line": 410,
+          "section": "3.2.4",
+          "dependencies": ["Coding-JS-quote-def"],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "183a53f43e90cd6ab82719385f1aa58edda6b653a1639c06712137fda9589a16"
+        },
+        {
+          "id": "Coding-JS-code-as-data",
+          "kind": "scheme",
+          "source_line": 421,
+          "section": "3.2.4",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "ace9f2fe7683d0e1a7c1b943a68714fd646e411f7fcacba0e09e68f95b2147ab"
+        },
+        {
+          "id": "Coding-JS-quoted-list-1",
+          "kind": "scheme",
+          "source_line": 427,
+          "section": "3.2.4",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "21e1ebaf16ed0a859632a9f665cbffaec55375bddbaa24263985ae21d6ab91f9"
+        },
+        {
+          "id": "Coding-JS-quoted-list-2",
+          "kind": "scheme",
+          "source_line": 431,
+          "section": "3.2.4",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "f55c0dc03ed8159be4775d176e18dad73f377e1d37e3124d50a037ed1ade1479"
+        }
+      ],
+      "source_code_blocks": 44,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 44,
+      "chinese_interactive_blocks_phase0": 38
+    },
+    {
+      "id": "3.3",
+      "english_source": "https://www.composingprograms.com/pages/33-exceptions.html",
+      "chinese_path": "docs/classic/3/3.md",
+      "english_path": "docs/en/3/3.md",
+      "images": [],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [],
+      "source_code_blocks": 10,
+      "source_math_spans": 1,
+      "unhandled_scripts": [],
+      "imported_math_spans": 1,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 10,
+      "chinese_interactive_blocks_phase0": 0
+    },
+    {
+      "id": "3.4",
+      "english_source": "https://www.composingprograms.com/pages/34-interpreters-for-languages-with-combination.html",
+      "chinese_path": "docs/classic/3/4.md",
+      "english_path": "docs/en/3/4.md",
+      "images": [],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [],
+      "source_code_blocks": 16,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 16,
+      "chinese_interactive_blocks_phase0": 0
+    },
+    {
+      "id": "3.5",
+      "english_source": "https://www.composingprograms.com/pages/35-interpreters-for-languages-with-abstraction.html",
+      "chinese_path": "docs/classic/3/5.md",
+      "english_path": "docs/en/3/5.md",
+      "images": [
+        {
+          "source_url": "https://composingprograms.com/img/factorial_machine.png",
+          "source_html_line": 275,
+          "local_path": "docs/public/img/factorial_machine.png",
+          "english_src": "/img/factorial_machine.png",
+          "chinese_lines_phase0": [102],
+          "section": "3.5.3",
+          "status": "reuse"
+        }
+      ],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [
+        {
+          "id": "Coding-JS-factorial-def",
+          "kind": "scheme",
+          "source_line": 221,
+          "section": "3.5.2",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "27614c0e46166b316913382038761686ed9f5c1a7bb43d58f9e7d4a9f8fe2228"
+        },
+        {
+          "id": "Coding-JS-factorial-eg",
+          "kind": "scheme",
+          "source_line": 226,
+          "section": "3.5.2",
+          "dependencies": ["Coding-JS-factorial-def"],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "905e00e7d8ed8e6852913e1869ea2d6950ccd7c6c48721bb4720c4c20501ee9a"
+        },
+        {
+          "id": "Coding-JS-factorial-def-2",
+          "kind": "scheme",
+          "source_line": 257,
+          "section": "3.5.3",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "scheme_runner",
+          "code_sha256": "27614c0e46166b316913382038761686ed9f5c1a7bb43d58f9e7d4a9f8fe2228"
+        }
+      ],
+      "source_code_blocks": 8,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 8,
+      "chinese_interactive_blocks_phase0": 3
+    },
+    {
+      "id": "4.1",
+      "english_source": "https://www.composingprograms.com/pages/41-introduction.html",
+      "chinese_path": "docs/classic/4/1.md",
+      "english_path": "docs/en/4/1.md",
+      "images": [],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [],
+      "source_code_blocks": 0,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 0,
+      "chinese_interactive_blocks_phase0": 0
+    },
+    {
+      "id": "4.2",
+      "english_source": "https://www.composingprograms.com/pages/42-implicit-sequences.html",
+      "chinese_path": "docs/classic/4/2.md",
+      "english_path": "docs/en/4/2.md",
+      "images": [],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [],
+      "source_code_blocks": 39,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 39,
+      "chinese_interactive_blocks_phase0": 0
+    },
+    {
+      "id": "4.3",
+      "english_source": "https://www.composingprograms.com/pages/43-declarative-programming.html",
+      "chinese_path": "docs/classic/4/3.md",
+      "english_path": "docs/en/4/3.md",
+      "images": [],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [],
+      "source_code_blocks": 37,
+      "source_math_spans": 3,
+      "unhandled_scripts": [],
+      "imported_math_spans": 3,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 37,
+      "chinese_interactive_blocks_phase0": 0
+    },
+    {
+      "id": "4.4",
+      "english_source": "https://www.composingprograms.com/pages/44-logic-programming.html",
+      "chinese_path": "docs/classic/4/4.md",
+      "english_path": "docs/en/4/4.md",
+      "images": [],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [
+        {
+          "id": "Coding-JS-parent-def",
+          "kind": "logic",
+          "source_line": 160,
+          "section": "4.4.1",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "69017e80895e72b271317936df6d22a6d1885ffe73a82dc774c7a71c9d2a40b3"
+        },
+        {
+          "id": "Coding-JS-parent-eg",
+          "kind": "logic",
+          "source_line": 177,
+          "section": "4.4.1",
+          "dependencies": ["Coding-JS-parent-def"],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "0812f83e6fb7090cca3525b47f85c416a6afb621de9323011d1938d27bde1391"
+        },
+        {
+          "id": "Coding-JS-fact-syntax",
+          "kind": "logic",
+          "source_line": 188,
+          "section": "4.4.1",
+          "dependencies": [],
+          "original_method": "no_output_frozen_prompt",
+          "status": "original_link",
+          "code_sha256": "cb2f2b24a7e03452e247112d725c12e439aa381a7011b305b9481e23d66c0b81"
+        },
+        {
+          "id": "Coding-JS-child-def",
+          "kind": "logic",
+          "source_line": 194,
+          "section": "4.4.1",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "3e3728dd202017712d6c614ce8a5b0762fac08b35b7ec8e9cb67d1cf3d29454a"
+        },
+        {
+          "id": "Coding-JS-child-eg-1",
+          "kind": "logic",
+          "source_line": 200,
+          "section": "4.4.1",
+          "dependencies": ["Coding-JS-child-def", "Coding-JS-parent-def"],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "7024c1729142591a338ec81e156303ba8acda0b292d85bb980fa4f949ecba534"
+        },
+        {
+          "id": "Coding-JS-child-eg-2",
+          "kind": "logic",
+          "source_line": 210,
+          "section": "4.4.1",
+          "dependencies": ["Coding-JS-child-def", "Coding-JS-parent-def"],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "dac9b052213e1b98e702855db46fea6ef310c81bc252788ffb632b1090e5ab5d"
+        },
+        {
+          "id": "Coding-JS-child-eg-3",
+          "kind": "logic",
+          "source_line": 215,
+          "section": "4.4.1",
+          "dependencies": ["Coding-JS-child-def", "Coding-JS-parent-def"],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "385b078c02926c6ecabaadc17abb2a8b2dbe5c57e690a847e6a27da1a4897f02"
+        },
+        {
+          "id": "Coding-JS-negation-syntax",
+          "kind": "logic",
+          "source_line": 221,
+          "section": "4.4.1",
+          "dependencies": ["Coding-JS-parent-def"],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "917fffeb8a42c30a12fb844d059758c9c18fdf7f436c1f415eb7a53ac3cef8f3"
+        },
+        {
+          "id": "Coding-JS-negation-eg",
+          "kind": "logic",
+          "source_line": 227,
+          "section": "4.4.1",
+          "dependencies": ["Coding-JS-parent-def"],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "a59aa578b72604fc81c945113d412d83da76508b58139348c91f0b3ccd4d78eb"
+        },
+        {
+          "id": "Coding-JS-negation-eg2",
+          "kind": "logic",
+          "source_line": 231,
+          "section": "4.4.1",
+          "dependencies": ["Coding-JS-parent-def"],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "d3e084a8bfca9280f264c093cb3afed463ff20af3850ea94e4b08f32a83912d0"
+        },
+        {
+          "id": "Coding-JS-negation-syntax",
+          "kind": "logic",
+          "source_line": 237,
+          "section": "4.4.1",
+          "dependencies": ["Coding-JS-parent-def"],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "2b4104930521fd32cbe9b085e71715d34932a4003d2427ea6354eba5d7f7f9fd"
+        },
+        {
+          "id": "Coding-JS-ancestor-def",
+          "kind": "logic",
+          "source_line": 254,
+          "section": "4.4.2",
+          "dependencies": ["Coding-JS-parent-def"],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "cd9e9ca2f441ea4b5a817930473aa0b28dbad22f6b93ace5ef01a33e8d3fae47"
+        },
+        {
+          "id": "Coding-JS-ancestor-eg-1",
+          "kind": "logic",
+          "source_line": 260,
+          "section": "4.4.2",
+          "dependencies": ["Coding-JS-ancestor-def"],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "08d636622690caa0ec7d1a30e279d01a014827d4939007c172b2e1a24a0d0d3e"
+        },
+        {
+          "id": "Coding-JS-ancestor-eg-2",
+          "kind": "logic",
+          "source_line": 269,
+          "section": "4.4.2",
+          "dependencies": ["Coding-JS-ancestor-def"],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "ef4f9a6b3945834c4bd880313a746e06bf64d61273b1ab744c139853270e64e6"
+        },
+        {
+          "id": "Coding-JS-dog-def",
+          "kind": "logic",
+          "source_line": 289,
+          "section": "4.4.2",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "c380c6c5d74e10cae8599915140590ec4a8fd06f5c9a0d57399ee2565a8af5e6"
+        },
+        {
+          "id": "Coding-JS-dog-eg-1",
+          "kind": "logic",
+          "source_line": 302,
+          "section": "4.4.2",
+          "dependencies": ["Coding-JS-dog-def"],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "d315c6042ea1b4b970d20c237bf77072dfa94b8933f5b142513bb55a8d037322"
+        },
+        {
+          "id": "Coding-JS-dog-eg-2",
+          "kind": "logic",
+          "source_line": 306,
+          "section": "4.4.2",
+          "dependencies": ["Coding-JS-dog-def"],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "f240555722aa82d275578bc061f4faf1ef04ddc30de5d865f6723464426607a5"
+        },
+        {
+          "id": "Coding-JS-dog-ancestor-eg",
+          "kind": "logic",
+          "source_line": 314,
+          "section": "4.4.2",
+          "dependencies": ["Coding-JS-dog-def", "Coding-JS-ancestor-def"],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "5c30eb8656da91897e7db5cd706649aa97ab7fab4d64cc181b7cc31640c30672"
+        },
+        {
+          "id": "Coding-JS-dog-pedigree-def",
+          "kind": "logic",
+          "source_line": 325,
+          "section": "4.4.2",
+          "dependencies": ["Coding-JS-dog-def", "Coding-JS-parent-def"],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "745db539f62be7466e12fa2aafece0f7fe02f7ef77217dfeaa443351a28e1287"
+        },
+        {
+          "id": "Coding-JS-dog-pedigree-eg",
+          "kind": "logic",
+          "source_line": 332,
+          "section": "4.4.2",
+          "dependencies": ["Coding-JS-dog-pedigree-def"],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "2e3e3c6712850ae979cddce39f9909804a16c56721c224d9954174b56cfb1158"
+        },
+        {
+          "id": "Coding-JS-atf-base",
+          "kind": "logic",
+          "source_line": 341,
+          "section": "4.4.2",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "c181b9aebe409df7d1691f0f67e0687dac47f32ef6b99b0a20ceee882e394db3"
+        },
+        {
+          "id": "Coding-JS-atf-recur",
+          "kind": "logic",
+          "source_line": 349,
+          "section": "4.4.2",
+          "dependencies": [],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "1f3fa7fef93f00250d3fa456d3f32335a6403b32b14140a7f6a39a1a794eb91a"
+        },
+        {
+          "id": "Coding-JS-atf-eg-1",
+          "kind": "logic",
+          "source_line": 355,
+          "section": "4.4.2",
+          "dependencies": ["Coding-JS-atf-base", "Coding-JS-atf-recur"],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "6cdfcc0d4ba35628aa833b34b52e66be4bd8629a044b6f1e752838213ed3ddcc"
+        },
+        {
+          "id": "Coding-JS-atf-eg-2",
+          "kind": "logic",
+          "source_line": 361,
+          "section": "4.4.2",
+          "dependencies": ["Coding-JS-atf-base", "Coding-JS-atf-recur"],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "04b671a599e684810847f67d76c41da658f08021a366f847e36214c886ff05d7"
+        }
+      ],
+      "source_code_blocks": 25,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 25,
+      "chinese_interactive_blocks_phase0": 0
+    },
+    {
+      "id": "4.5",
+      "english_source": "https://www.composingprograms.com/pages/45-unification.html",
+      "chinese_path": "docs/classic/4/5.md",
+      "english_path": "docs/en/4/5.md",
+      "images": [],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [
+        {
+          "id": "Coding-JS-axioms",
+          "kind": "logic",
+          "source_line": 294,
+          "section": "4.5.4",
+          "dependencies": [],
+          "original_method": "hidden_prompt",
+          "status": "original_link",
+          "code_sha256": "fcb36f59d5aaf637b0e8a3391b123e43663e1af4cfc9c9e7044611f4e47e456a"
+        },
+        {
+          "id": "Coding-JS-formal-proof",
+          "kind": "logic",
+          "source_line": 316,
+          "section": "4.5.4",
+          "dependencies": ["Coding-JS-axioms"],
+          "original_method": "prompt",
+          "status": "original_link",
+          "code_sha256": "4a31528a6ebcca9a66425a087da7a73cc54876cc2e92ddab056c07e934eeb561"
+        }
+      ],
+      "source_code_blocks": 10,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 9,
+      "chinese_interactive_blocks_phase0": 0
+    },
+    {
+      "id": "4.6",
+      "english_source": "https://www.composingprograms.com/pages/46-distributed-computing.html",
+      "chinese_path": "docs/classic/4/6.md",
+      "english_path": "docs/en/4/6.md",
+      "images": [
+        {
+          "source_url": "https://composingprograms.com/img/clientserver.png",
+          "source_html_line": 222,
+          "local_path": "docs/public/img/clientserver.png",
+          "english_src": "/img/clientserver.png",
+          "chinese_lines_phase0": [40],
+          "section": "4.6.2",
+          "status": "reuse"
+        }
+      ],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [],
+      "source_code_blocks": 5,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 5,
+      "chinese_interactive_blocks_phase0": 0
+    },
+    {
+      "id": "4.7",
+      "english_source": "https://www.composingprograms.com/pages/47-distributed-data-processing.html",
+      "chinese_path": "docs/classic/4/7.md",
+      "english_path": "docs/en/4/7.md",
+      "images": [],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [],
+      "source_code_blocks": 11,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 11,
+      "chinese_interactive_blocks_phase0": 0
+    },
+    {
+      "id": "4.8",
+      "english_source": "https://www.composingprograms.com/pages/48-parallel-computing.html",
+      "chinese_path": "docs/classic/4/8.md",
+      "english_path": "docs/en/4/8.md",
+      "images": [
+        {
+          "source_url": "https://composingprograms.com/img/deadlock.png",
+          "source_html_line": 579,
+          "local_path": "docs/public/img/deadlock.png",
+          "english_src": "/img/deadlock.png",
+          "chinese_lines_phase0": [287],
+          "section": "4.8.8",
+          "status": "reuse"
+        }
+      ],
+      "videos": [],
+      "original_video_links": [],
+      "source_interactions": [],
+      "source_code_blocks": 15,
+      "source_math_spans": 0,
+      "unhandled_scripts": [],
+      "imported_math_spans": 0,
+      "source_math_displays": 0,
+      "upstream_unresolved_links": [],
+      "chinese_code_blocks_phase0": 11,
+      "chinese_interactive_blocks_phase0": 0
+    }
+  ]
+}

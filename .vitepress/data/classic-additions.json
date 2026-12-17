@@ -1,0 +1,189 @@
+{
+  "1.1": [
+    {
+      "id": "python-install",
+      "target": "installing-python-3",
+      "placement": "replace",
+      "source": "https://composingprograms.com/3ed/getting-started/#installing-python-3",
+      "editorial": true
+    },
+    {
+      "id": "vscode",
+      "target": "interactive-sessions",
+      "placement": "before",
+      "source": "https://composingprograms.com/3ed/getting-started/#installing-and-configuring-visual-studio-code"
+    }
+  ],
+  "2.1": [
+    {
+      "id": "type-inspection",
+      "target": "native-data-types",
+      "placement": "end",
+      "source": "https://composingprograms.com/3ed/data/#type-inspection"
+    },
+    {
+      "id": "type-coercion",
+      "target": "native-data-types",
+      "placement": "end",
+      "source": "https://composingprograms.com/3ed/data/#type-coercion"
+    },
+    {
+      "id": "type-hints",
+      "target": "native-data-types",
+      "placement": "end",
+      "source": "https://composingprograms.com/3ed/data/#type-hints"
+    }
+  ],
+  "2.4": [
+    {
+      "id": "hog-state-passing",
+      "target": "local-state",
+      "placement": "end",
+      "source": "https://composingprograms.com/3ed/examples/#hog-two-ways",
+      "editorial": true
+    }
+  ],
+  "2.5": [
+    {
+      "id": "data-classes",
+      "target": "defining-classes",
+      "placement": "end",
+      "source": "https://composingprograms.com/3ed/compound-data/#data-classes"
+    }
+  ],
+  "2.8": [
+    {
+      "id": "theta-threshold",
+      "target": "orders-of-growth",
+      "placement": "erratum",
+      "source": "https://www.composingprograms.com/pages/28-efficiency.html#orders-of-growth",
+      "editorial": true
+    },
+    {
+      "id": "growth-experiment",
+      "target": "growth-categories",
+      "placement": "end",
+      "source": "https://composingprograms.com/3ed/efficiency/#comparing-efficiency"
+    }
+  ],
+  "4.2": [
+    {
+      "id": "iterators-todo",
+      "target": "built-in-iterators",
+      "placement": "end",
+      "source": "https://www.composingprograms.com/pages/42-implicit-sequences.html#built-in-iterators",
+      "editorial": true
+    },
+    {
+      "id": "recursive-generators",
+      "target": "creating-iterables-with-yield",
+      "placement": "end",
+      "source": "https://composingprograms.com/3ed/lazy-evaluation/#recursive-generators"
+    },
+    {
+      "id": "streams-todo",
+      "target": "streams",
+      "placement": "end",
+      "source": "https://www.composingprograms.com/pages/42-implicit-sequences.html#streams",
+      "editorial": true
+    }
+  ],
+  "1.5": [
+    {
+      "id": "ai-assisted",
+      "target": "testing",
+      "placement": "end",
+      "source": "https://cs61a.org/fa26/articles/whats-new/",
+      "editorial": true
+    }
+  ],
+  "1.7": [
+    {
+      "id": "functions-reference",
+      "target": "example-partitions",
+      "placement": "end",
+      "source": "https://composingprograms.com/3ed/functions/",
+      "editorial": true
+    }
+  ],
+  "3.5": [
+    {
+      "id": "gleam-appendix-link",
+      "target": "data-as-programs",
+      "placement": "end",
+      "source": "",
+      "editorial": true
+    },
+    {
+      "id": "animator",
+      "target": "data-as-programs",
+      "placement": "end",
+      "source": "https://cs61a.org/fa26/projects/animator/",
+      "editorial": true
+    }
+  ],
+  "4.6": [
+    {
+      "id": "application-design",
+      "target": "client-server-architecture",
+      "placement": "end",
+      "source": "https://cs61a.org/fa26/lectures/33-applications/",
+      "editorial": true
+    }
+  ],
+  "gleam": [
+    {
+      "id": "gleam-tour-intro",
+      "source": "https://composingprograms.com/3ed/functional-programming/#functions",
+      "editorial": false
+    },
+    {
+      "id": "static-typing",
+      "source": "https://composingprograms.com/3ed/functional-programming/#higher-order-functions",
+      "editorial": false
+    },
+    {
+      "id": "pattern-matching",
+      "source": "https://composingprograms.com/3ed/functional-programming/#control",
+      "editorial": false
+    },
+    {
+      "id": "algebraic-data-types",
+      "source": "https://composingprograms.com/3ed/functional-programming/#algebraic-data-types",
+      "editorial": false
+    },
+    {
+      "id": "value-errors",
+      "source": "https://composingprograms.com/3ed/functional-programming/#results",
+      "editorial": false
+    },
+    {
+      "id": "gleam-functions-reference",
+      "source": "https://composingprograms.com/3ed/gleam-functions-and-control/",
+      "editorial": true
+    },
+    {
+      "id": "gleam-data-reference",
+      "source": "https://composingprograms.com/3ed/gleam-lists-and-data/",
+      "editorial": true
+    }
+  ],
+  "2.3": [
+    {
+      "id": "perfect-number-erratum",
+      "target": "sequence-processing",
+      "placement": "erratum",
+      "source": "https://www.composingprograms.com/pages/23-sequences.html#sequence-processing",
+      "editorial": true
+    }
+  ],
+  "4.8": [
+    {
+      "id": "lock-ownership",
+      "target": "locks",
+      "placement": "erratum",
+      "source": "https://docs.python.org/3/library/threading.html#lock-objects",
+      "editorial": true
+    }
+  ]
+}

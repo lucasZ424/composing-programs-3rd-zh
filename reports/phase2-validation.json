@@ -1,0 +1,1160 @@
+{
+  "schema_version": 1,
+  "static_evidence": "fresh production build",
+  "totals": {
+    "zh_pages": 29,
+    "en_pages": 29,
+    "english_math": 139,
+    "english_source_code_blocks": 663,
+    "images_reused_and_verified": 17,
+    "approved_videos_on_both_languages": 26,
+    "local_trace": 45,
+    "scheme_runner": 41,
+    "frozen_example": 3,
+    "original_link": 26,
+    "third_pages": 24
+  },
+  "static_errors": [],
+  "pages": [
+    {
+      "id": "1.1",
+      "zh_route": "/1/1",
+      "en_route": "/en/1/1",
+      "shared_anchors": 6,
+      "videos": [],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "1.2",
+      "zh_route": "/1/2",
+      "en_route": "/en/1/2",
+      "shared_anchors": 7,
+      "videos": [
+        {
+          "path": "docs/classic/1/2.md",
+          "video_id": "vguCdBIHQmI",
+          "source_url": "http://www.youtube.com/embed/vguCdBIHQmI",
+          "source_section": "1.2.1 Expressions",
+          "source_ordinal": 6,
+          "source_html_line": 167,
+          "english_section": "1.2.1",
+          "watch_url": "https://www.youtube.com/watch?v=vguCdBIHQmI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/vguCdBIHQmI",
+          "chinese_position": {
+            "line": 20,
+            "section": "1.2.1"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        },
+        {
+          "path": "docs/classic/1/2.md",
+          "video_id": "2SopsFYlGr4",
+          "source_url": "http://www.youtube.com/embed/2SopsFYlGr4",
+          "source_section": "1.2.2 Call Expressions",
+          "source_ordinal": 16,
+          "source_html_line": 197,
+          "english_section": "1.2.2",
+          "watch_url": "https://www.youtube.com/watch?v=2SopsFYlGr4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/2SopsFYlGr4",
+          "chinese_position": {
+            "line": 44,
+            "section": "1.2.2"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "verified_playing"
+        },
+        {
+          "path": "docs/classic/1/2.md",
+          "video_id": "JinchX1Vn-I",
+          "source_url": "http://www.youtube.com/embed/JinchX1Vn-I",
+          "source_section": "1.2.4 Names and the Environment",
+          "source_ordinal": 44,
+          "source_html_line": 295,
+          "english_section": "1.2.4",
+          "watch_url": "https://www.youtube.com/watch?v=JinchX1Vn-I",
+          "embed_url": "https://www.youtube-nocookie.com/embed/JinchX1Vn-I",
+          "chinese_position": {
+            "line": 116,
+            "section": "1.2.4"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        },
+        {
+          "path": "docs/classic/1/2.md",
+          "video_id": "jNYc5Gdwo3c",
+          "source_url": "http://www.youtube.com/embed/jNYc5Gdwo3c",
+          "source_section": "1.2.6 The Non-Pure Print Function",
+          "source_ordinal": 90,
+          "source_html_line": 479,
+          "english_section": "1.2.6",
+          "watch_url": "https://www.youtube.com/watch?v=jNYc5Gdwo3c",
+          "embed_url": "https://www.youtube-nocookie.com/embed/jNYc5Gdwo3c",
+          "chinese_position": {
+            "line": 269,
+            "section": "1.2.6"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        }
+      ],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "1.3",
+      "zh_route": "/1/3",
+      "en_route": "/en/1/3",
+      "shared_anchors": 8,
+      "videos": [
+        {
+          "path": "docs/classic/1/3.md",
+          "video_id": "j3uTRrPBrKk",
+          "source_url": "http://www.youtube.com/embed/j3uTRrPBrKk",
+          "source_section": "1.3 Defining New Functions",
+          "source_ordinal": 2,
+          "source_html_line": 143,
+          "english_section": "1.3",
+          "watch_url": "https://www.youtube.com/watch?v=j3uTRrPBrKk",
+          "embed_url": "https://www.youtube-nocookie.com/embed/j3uTRrPBrKk",
+          "chinese_position": {
+            "line": 8,
+            "section": "1.3"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        },
+        {
+          "path": "docs/classic/1/3.md",
+          "video_id": "gyk0Qutui1s",
+          "source_url": "http://www.youtube.com/embed/gyk0Qutui1s",
+          "source_section": "1.3.1 Environments",
+          "source_ordinal": 22,
+          "source_html_line": 224,
+          "english_section": "1.3.1",
+          "watch_url": "https://www.youtube.com/watch?v=gyk0Qutui1s",
+          "embed_url": "https://www.youtube-nocookie.com/embed/gyk0Qutui1s",
+          "chinese_position": {
+            "line": 79,
+            "section": "1.3.1"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        },
+        {
+          "path": "docs/classic/1/3.md",
+          "video_id": "gDsdcF1bpBs",
+          "source_url": "http://www.youtube.com/embed/gDsdcF1bpBs",
+          "source_section": "1.3.7 Operators",
+          "source_ordinal": 84,
+          "source_html_line": 568,
+          "english_section": "1.3.7",
+          "watch_url": "https://www.youtube.com/watch?v=gDsdcF1bpBs",
+          "embed_url": "https://www.youtube-nocookie.com/embed/gDsdcF1bpBs",
+          "chinese_position": {
+            "line": 321,
+            "section": "1.3.7"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        }
+      ],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "1.4",
+      "zh_route": "/1/4",
+      "en_route": "/en/1/4",
+      "shared_anchors": 3,
+      "videos": [
+        {
+          "path": "docs/classic/1/4.md",
+          "video_id": "FzbVzGnVBB4",
+          "source_url": "http://www.youtube.com/embed/FzbVzGnVBB4",
+          "source_section": "1.4 Designing Functions",
+          "source_ordinal": 2,
+          "source_html_line": 143,
+          "english_section": "1.4",
+          "watch_url": "https://www.youtube.com/watch?v=FzbVzGnVBB4",
+          "embed_url": "https://www.youtube-nocookie.com/embed/FzbVzGnVBB4",
+          "chinese_position": {
+            "line": 8,
+            "section": "1.4"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        }
+      ],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "1.5",
+      "zh_route": "/1/5",
+      "en_route": "/en/1/5",
+      "shared_anchors": 7,
+      "videos": [
+        {
+          "path": "docs/classic/1/5.md",
+          "video_id": "dijoBZH44kU",
+          "source_url": "http://www.youtube.com/embed/dijoBZH44kU",
+          "source_section": "1.5.4 Conditional Statements",
+          "source_ordinal": 33,
+          "source_html_line": 283,
+          "english_section": "1.5.4",
+          "watch_url": "https://www.youtube.com/watch?v=dijoBZH44kU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/dijoBZH44kU",
+          "chinese_position": {
+            "line": 106,
+            "section": "1.5.4"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        },
+        {
+          "path": "docs/classic/1/5.md",
+          "video_id": "x23Rw591l-s",
+          "source_url": "http://www.youtube.com/embed/x23Rw591l-s",
+          "source_section": "1.5.5 Iteration",
+          "source_ordinal": 58,
+          "source_html_line": 395,
+          "english_section": "1.5.5",
+          "watch_url": "https://www.youtube.com/watch?v=x23Rw591l-s",
+          "embed_url": "https://www.youtube-nocookie.com/embed/x23Rw591l-s",
+          "chinese_position": {
+            "line": 203,
+            "section": "1.5.5"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        }
+      ],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "1.6",
+      "zh_route": "/1/6",
+      "en_route": "/en/1/6",
+      "shared_anchors": 10,
+      "videos": [
+        {
+          "path": "docs/classic/1/6.md",
+          "video_id": "UlXvz-34Me0",
+          "source_url": "http://www.youtube.com/embed/UlXvz-34Me0",
+          "source_section": "1.6 Higher-Order Functions",
+          "source_ordinal": 2,
+          "source_html_line": 143,
+          "english_section": "1.6",
+          "watch_url": "https://www.youtube.com/watch?v=UlXvz-34Me0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/UlXvz-34Me0",
+          "chinese_position": {
+            "line": 8,
+            "section": "1.6"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        },
+        {
+          "path": "docs/classic/1/6.md",
+          "video_id": "71Vp90zsSds",
+          "source_url": "http://www.youtube.com/embed/71Vp90zsSds",
+          "source_section": "1.6.2 Functions as General Methods",
+          "source_ordinal": 40,
+          "source_html_line": 311,
+          "english_section": "1.6.2",
+          "watch_url": "https://www.youtube.com/watch?v=71Vp90zsSds",
+          "embed_url": "https://www.youtube-nocookie.com/embed/71Vp90zsSds",
+          "chinese_position": {
+            "line": 148,
+            "section": "1.6.2"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        },
+        {
+          "path": "docs/classic/1/6.md",
+          "video_id": "Q9ztlG4ezVs",
+          "source_url": "http://www.youtube.com/embed/Q9ztlG4ezVs",
+          "source_section": "1.6.4 Functions as Returned Values",
+          "source_ordinal": 84,
+          "source_html_line": 567,
+          "english_section": "1.6.4",
+          "watch_url": "https://www.youtube.com/watch?v=Q9ztlG4ezVs",
+          "embed_url": "https://www.youtube-nocookie.com/embed/Q9ztlG4ezVs",
+          "chinese_position": {
+            "line": 335,
+            "section": "1.6.4"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        },
+        {
+          "path": "docs/classic/1/6.md",
+          "video_id": "zJlcbEOw1VU",
+          "source_url": "http://www.youtube.com/embed/zJlcbEOw1VU",
+          "source_section": "1.6.5 Example: Newton's Method",
+          "source_ordinal": 94,
+          "source_html_line": 617,
+          "english_section": "1.6.5",
+          "watch_url": "https://www.youtube.com/watch?v=zJlcbEOw1VU",
+          "embed_url": "https://www.youtube-nocookie.com/embed/zJlcbEOw1VU",
+          "chinese_position": {
+            "line": 376,
+            "section": "1.6.5"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        },
+        {
+          "path": "docs/classic/1/6.md",
+          "video_id": "OtNBPOKpB30",
+          "source_url": "http://www.youtube.com/embed/OtNBPOKpB30",
+          "source_section": "1.6.5 Example: Newton's Method",
+          "source_ordinal": 112,
+          "source_html_line": 692,
+          "english_section": "1.6.5",
+          "watch_url": "https://www.youtube.com/watch?v=OtNBPOKpB30",
+          "embed_url": "https://www.youtube-nocookie.com/embed/OtNBPOKpB30",
+          "chinese_position": {
+            "line": 425,
+            "section": "1.6.5"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        },
+        {
+          "path": "docs/classic/1/6.md",
+          "video_id": "6HMa5hfhRVc",
+          "source_url": "http://www.youtube.com/embed/6HMa5hfhRVc",
+          "source_section": "1.6.6 Currying",
+          "source_ordinal": 125,
+          "source_html_line": 748,
+          "english_section": "1.6.6",
+          "watch_url": "https://www.youtube.com/watch?v=6HMa5hfhRVc",
+          "embed_url": "https://www.youtube-nocookie.com/embed/6HMa5hfhRVc",
+          "chinese_position": {
+            "line": 472,
+            "section": "1.6.6"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        },
+        {
+          "path": "docs/classic/1/6.md",
+          "video_id": "vCeNq_P3akI",
+          "source_url": "http://www.youtube.com/embed/vCeNq_P3akI",
+          "source_section": "1.6.7 Lambda Expressions",
+          "source_ordinal": 144,
+          "source_html_line": 847,
+          "english_section": "1.6.7",
+          "watch_url": "https://www.youtube.com/watch?v=vCeNq_P3akI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/vCeNq_P3akI",
+          "chinese_position": {
+            "line": 557,
+            "section": "1.6.7"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        },
+        {
+          "path": "docs/classic/1/6.md",
+          "video_id": "bi_2gAetCiI",
+          "source_url": "http://www.youtube.com/embed/bi_2gAetCiI",
+          "source_section": "1.6.8 Abstractions and First-Class Functions",
+          "source_ordinal": 163,
+          "source_html_line": 925,
+          "english_section": "1.6.8",
+          "watch_url": "https://www.youtube.com/watch?v=bi_2gAetCiI",
+          "embed_url": "https://www.youtube-nocookie.com/embed/bi_2gAetCiI",
+          "chinese_position": {
+            "line": 614,
+            "section": "1.6.8"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        },
+        {
+          "path": "docs/classic/1/6.md",
+          "video_id": "th_SlHfhlBo",
+          "source_url": "http://www.youtube.com/embed/th_SlHfhlBo",
+          "source_section": "1.6.9 Function Decorators",
+          "source_ordinal": 171,
+          "source_html_line": 958,
+          "english_section": "1.6.9",
+          "watch_url": "https://www.youtube.com/watch?v=th_SlHfhlBo",
+          "embed_url": "https://www.youtube-nocookie.com/embed/th_SlHfhlBo",
+          "chinese_position": {
+            "line": 631,
+            "section": "1.6.9"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        }
+      ],
+      "english_math_rendered": 33
+    },
+    {
+      "id": "1.7",
+      "zh_route": "/1/7",
+      "en_route": "/en/1/7",
+      "shared_anchors": 6,
+      "videos": [
+        {
+          "path": "docs/classic/1/7.md",
+          "video_id": "B2_8t2jyvX0",
+          "source_url": "http://www.youtube.com/embed/B2_8t2jyvX0",
+          "source_section": "1.7 Recursive Functions",
+          "source_ordinal": 2,
+          "source_html_line": 143,
+          "english_section": "1.7",
+          "watch_url": "https://www.youtube.com/watch?v=B2_8t2jyvX0",
+          "embed_url": "https://www.youtube-nocookie.com/embed/B2_8t2jyvX0",
+          "chinese_position": {
+            "line": 8,
+            "section": "1.7"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        },
+        {
+          "path": "docs/classic/1/7.md",
+          "video_id": "8G7a8ANMwzQ",
+          "source_url": "http://www.youtube.com/embed/8G7a8ANMwzQ",
+          "source_section": "1.7.1 The Anatomy of Recursive Functions",
+          "source_ordinal": 17,
+          "source_html_line": 246,
+          "english_section": "1.7.1",
+          "watch_url": "https://www.youtube.com/watch?v=8G7a8ANMwzQ",
+          "embed_url": "https://www.youtube-nocookie.com/embed/8G7a8ANMwzQ",
+          "chinese_position": {
+            "line": 77,
+            "section": "1.7.1"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        },
+        {
+          "path": "docs/classic/1/7.md",
+          "video_id": "IhY2cNaFktw",
+          "source_url": "http://www.youtube.com/embed/IhY2cNaFktw",
+          "source_section": "1.7.2 Mutual Recursion",
+          "source_ordinal": 34,
+          "source_html_line": 337,
+          "english_section": "1.7.2",
+          "watch_url": "https://www.youtube.com/watch?v=IhY2cNaFktw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/IhY2cNaFktw",
+          "chinese_position": {
+            "line": 134,
+            "section": "1.7.2"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        },
+        {
+          "path": "docs/classic/1/7.md",
+          "video_id": "VYYkJ1OLXBw",
+          "source_url": "http://www.youtube.com/embed/VYYkJ1OLXBw",
+          "source_section": "1.7.3 Printing in Recursive Functions",
+          "source_ordinal": 43,
+          "source_html_line": 387,
+          "english_section": "1.7.3",
+          "watch_url": "https://www.youtube.com/watch?v=VYYkJ1OLXBw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/VYYkJ1OLXBw",
+          "chinese_position": {
+            "line": 177,
+            "section": "1.7.3"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        },
+        {
+          "path": "docs/classic/1/7.md",
+          "video_id": "uK3KrG8qxPg",
+          "source_url": "http://www.youtube.com/embed/uK3KrG8qxPg",
+          "source_section": "1.7.3 Printing in Recursive Functions",
+          "source_ordinal": 50,
+          "source_html_line": 416,
+          "english_section": "1.7.3",
+          "watch_url": "https://www.youtube.com/watch?v=uK3KrG8qxPg",
+          "embed_url": "https://www.youtube-nocookie.com/embed/uK3KrG8qxPg",
+          "chinese_position": {
+            "line": 205,
+            "section": "1.7.3"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        },
+        {
+          "path": "docs/classic/1/7.md",
+          "video_id": "ls0GsJyLVLw",
+          "source_url": "http://www.youtube.com/embed/ls0GsJyLVLw",
+          "source_section": "1.7.4 Tree Recursion",
+          "source_ordinal": 63,
+          "source_html_line": 474,
+          "english_section": "1.7.4",
+          "watch_url": "https://www.youtube.com/watch?v=ls0GsJyLVLw",
+          "embed_url": "https://www.youtube-nocookie.com/embed/ls0GsJyLVLw",
+          "chinese_position": {
+            "line": 254,
+            "section": "1.7.4"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        },
+        {
+          "path": "docs/classic/1/7.md",
+          "video_id": "DvgT4dnSMVM",
+          "source_url": "http://www.youtube.com/embed/DvgT4dnSMVM",
+          "source_section": "1.7.5 Example: Partitions",
+          "source_ordinal": 70,
+          "source_html_line": 506,
+          "english_section": "1.7.5",
+          "watch_url": "https://www.youtube.com/watch?v=DvgT4dnSMVM",
+          "embed_url": "https://www.youtube-nocookie.com/embed/DvgT4dnSMVM",
+          "chinese_position": {
+            "line": 276,
+            "section": "1.7.5"
+          },
+          "placements": {
+            "en": {
+              "link_present": true,
+              "initially_collapsed": true
+            },
+            "zh": {
+              "link_present": true,
+              "initially_collapsed": true
+            }
+          },
+          "browser_embed": "verified_open_close_and_correct_https_id",
+          "playback": "not_tested"
+        }
+      ],
+      "english_math_rendered": 1
+    },
+    {
+      "id": "2.1",
+      "zh_route": "/2/1",
+      "en_route": "/en/2/1",
+      "shared_anchors": 2,
+      "videos": [],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "2.2",
+      "zh_route": "/2/2",
+      "en_route": "/en/2/2",
+      "shared_anchors": 5,
+      "videos": [],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "2.3",
+      "zh_route": "/2/3",
+      "en_route": "/en/2/3",
+      "shared_anchors": 8,
+      "videos": [],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "2.4",
+      "zh_route": "/2/4",
+      "en_route": "/en/2/4",
+      "shared_anchors": 10,
+      "videos": [],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "2.5",
+      "zh_route": "/2/5",
+      "en_route": "/en/2/5",
+      "shared_anchors": 9,
+      "videos": [],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "2.6",
+      "zh_route": "/2/6",
+      "en_route": "/en/2/6",
+      "shared_anchors": 4,
+      "videos": [],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "2.7",
+      "zh_route": "/2/7",
+      "en_route": "/en/2/7",
+      "shared_anchors": 5,
+      "videos": [],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "2.8",
+      "zh_route": "/2/8",
+      "en_route": "/en/2/8",
+      "shared_anchors": 6,
+      "videos": [],
+      "english_math_rendered": 87
+    },
+    {
+      "id": "2.9",
+      "zh_route": "/2/9",
+      "en_route": "/en/2/9",
+      "shared_anchors": 4,
+      "videos": [],
+      "english_math_rendered": 14
+    },
+    {
+      "id": "3.1",
+      "zh_route": "/3/1",
+      "en_route": "/en/3/1",
+      "shared_anchors": 2,
+      "videos": [],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "3.2",
+      "zh_route": "/3/2",
+      "en_route": "/en/3/2",
+      "shared_anchors": 6,
+      "videos": [],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "3.3",
+      "zh_route": "/3/3",
+      "en_route": "/en/3/3",
+      "shared_anchors": 2,
+      "videos": [],
+      "english_math_rendered": 1
+    },
+    {
+      "id": "3.4",
+      "zh_route": "/3/4",
+      "en_route": "/en/3/4",
+      "shared_anchors": 5,
+      "videos": [],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "3.5",
+      "zh_route": "/3/5",
+      "en_route": "/en/3/5",
+      "shared_anchors": 4,
+      "videos": [],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "4.1",
+      "zh_route": "/4/1",
+      "en_route": "/en/4/1",
+      "shared_anchors": 1,
+      "videos": [],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "4.2",
+      "zh_route": "/4/2",
+      "en_route": "/en/4/2",
+      "shared_anchors": 11,
+      "videos": [],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "4.3",
+      "zh_route": "/4/3",
+      "en_route": "/en/4/3",
+      "shared_anchors": 7,
+      "videos": [],
+      "english_math_rendered": 3
+    },
+    {
+      "id": "4.4",
+      "zh_route": "/4/4",
+      "en_route": "/en/4/4",
+      "shared_anchors": 3,
+      "videos": [],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "4.5",
+      "zh_route": "/4/5",
+      "en_route": "/en/4/5",
+      "shared_anchors": 6,
+      "videos": [],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "4.6",
+      "zh_route": "/4/6",
+      "en_route": "/en/4/6",
+      "shared_anchors": 4,
+      "videos": [],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "4.7",
+      "zh_route": "/4/7",
+      "en_route": "/en/4/7",
+      "shared_anchors": 4,
+      "videos": [],
+      "english_math_rendered": 0
+    },
+    {
+      "id": "4.8",
+      "zh_route": "/4/8",
+      "en_route": "/en/4/8",
+      "shared_anchors": 10,
+      "videos": [],
+      "english_math_rendered": 0
+    }
+  ],
+  "automated_commands": {
+    "typecheck": {
+      "command": "bun run typecheck",
+      "exit_code": 0,
+      "seconds": 6.47
+    },
+    "lint": {
+      "command": "bun run lint",
+      "exit_code": 0,
+      "seconds": 0.16
+    },
+    "test": {
+      "command": "bun run test",
+      "exit_code": 0,
+      "seconds": 0.9
+    },
+    "format:check": {
+      "command": "bun run format:check",
+      "exit_code": 1,
+      "seconds": 0.22
+    },
+    "build": {
+      "command": "bun run build",
+      "seconds": 72.95,
+      "exit_code": 0
+    },
+    "format:check_lf_snapshot": {
+      "command": "bun run format:check in LF snapshot",
+      "exit_code": 0,
+      "files_checked": 162
+    },
+    "bun_audit_tests": {
+      "command": "bun test tools/audit/markdown.test.ts",
+      "exit_code": 0,
+      "tests": 2
+    },
+    "python_audit_tests": {
+      "command": "python -B -m unittest discover -s tools/audit",
+      "exit_code": 0,
+      "tests": 10
+    },
+    "scheme_original_dependencies": {
+      "command": "Replay English Scheme blocks with their recorded prerequisite graph",
+      "exit_code": 0,
+      "examples": 41
+    }
+  },
+  "browser": {
+    "status": "verified_local_with_external_limits",
+    "desktop": {
+      "paths": ["/1/2", "/1/6", "/2/2", "/2/5", "/3/5", "/4/2"],
+      "same_section_both_directions": true,
+      "english_sidebar_and_pager": true,
+      "history_back_refresh_forward": true
+    },
+    "mobile": {
+      "viewport_requested_width": 390,
+      "document_client_width": 382,
+      "document_scroll_width": 382,
+      "paths": ["/1/2", "/3/5", "/4/2"],
+      "same_section_switch": true,
+      "sidebar_navigation": "/en/3/5 → /en/4/2"
+    },
+    "interactions": {
+      "python_tutor": {
+        "path": "/en/1/6",
+        "step_before": 0,
+        "step_after": 1
+      },
+      "scheme": {
+        "path": "/en/3/5",
+        "expression": "(factorial 5)",
+        "observed": "120"
+      }
+    },
+    "resources": {
+      "path": "/en/1/2",
+      "first_image_natural_width": 375,
+      "preserved_repl_text": ">>> 42\n42\n",
+      "third_edition_checked": "/3ed/sequences",
+      "latest_sample_error_logs": []
+    },
+    "preference": {
+      "observed_home_link": "Continue in English",
+      "target": "/en/1/1"
+    },
+    "videos": {
+      "vguCdBIHQmI": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "2SopsFYlGr4": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "verified_playing",
+        "media_current_time": 0.108979,
+        "media_ready_state": 4
+      },
+      "JinchX1Vn-I": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "jNYc5Gdwo3c": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "j3uTRrPBrKk": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "gyk0Qutui1s": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "gDsdcF1bpBs": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "FzbVzGnVBB4": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "dijoBZH44kU": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "x23Rw591l-s": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "UlXvz-34Me0": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "71Vp90zsSds": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "Q9ztlG4ezVs": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "zJlcbEOw1VU": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "OtNBPOKpB30": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "6HMa5hfhRVc": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "vCeNq_P3akI": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "bi_2gAetCiI": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "th_SlHfhlBo": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "B2_8t2jyvX0": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "8G7a8ANMwzQ": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "IhY2cNaFktw": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "VYYkJ1OLXBw": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "uK3KrG8qxPg": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "ls0GsJyLVLw": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      },
+      "DvgT4dnSMVM": {
+        "embed": "verified_open_close_and_correct_https_id",
+        "playback": "not_tested"
+      }
+    }
+  },
+  "known_limits": {
+    "logic": "Original code and deep links; no local Logic interpreter.",
+    "external_video": "Playback requires external service reachability; per-ID client results are separate.",
+    "third_edition_baseline": "Phase 0 recorded 28 broken Gleam anchor references."
+  }
+}

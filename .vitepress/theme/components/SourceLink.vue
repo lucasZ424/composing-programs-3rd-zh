@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import { computed } from 'vue'
-import { useData } from 'vitepress'
+import { useData, useRoute } from 'vitepress'
 
 const { frontmatter } = useData()
+const route = useRoute()
 
 const source = computed(() =>
   typeof frontmatter.value.source === 'string' ? frontmatter.value.source : '',
@@ -17,6 +18,7 @@ const sourceTitle = computed(() =>
 
 <template>
   <p v-if="source" class="cp-source-link">
-    原文：<a :href="source" target="_blank" rel="noreferrer">{{ sourceTitle }}</a>
+    {{ route.path.startsWith('/en/') ? 'Original source: ' : '原文：' }}
+    <a :href="source" target="_blank" rel="noreferrer">{{ sourceTitle }}</a>
   </p>
 </template>

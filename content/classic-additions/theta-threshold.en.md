@@ -1,0 +1,1 @@
+> Editor’s note. For $n>25$, we have $5+4\sqrt{n}<5\sqrt{n}$. Thus $m=25$ works with $k_2=5p$. The lower bound established above for $n>0$ also applies for $n>25$, and the strict upper estimate implies the non-strict inequality in the definition of $\Theta(\sqrt{n})$.

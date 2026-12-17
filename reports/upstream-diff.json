@@ -1,0 +1,4682 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_url": "https://composingprograms.com/pages/",
+      "fetched_at": "2026-12-15T02:00:22.370831+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/",
+      "etag": "\"6af32c85-12bf\"",
+      "last_modified": "Tue, 10 Nov 2026 14:39:01 GMT",
+      "html_sha256": "f861c463043e16c8ff577bf3deeda7cad48a5dc659c3e409c9b479fcb48da80d",
+      "previous_html_sha256": null,
+      "indexed_without_local": [],
+      "local_not_in_index": []
+    },
+    {
+      "source_url": "https://composingprograms.com/3ed/",
+      "fetched_at": "2026-12-15T01:59:23.805121+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/",
+      "etag": "\"6af32c3a-13496\"",
+      "last_modified": "Tue, 10 Nov 2026 14:37:46 GMT",
+      "html_sha256": "f4ded852e5c9b59ec37389014f42d5d5418c18243df50cb73bd9d8a29b9541c4",
+      "previous_html_sha256": null,
+      "indexed_without_local": [],
+      "local_not_in_index": []
+    }
+  ],
+  "pages": [
+    {
+      "local_path": "docs/3ed/1/control.md",
+      "edition": "3ed",
+      "kind": "body",
+      "source_url": "https://composingprograms.com/3ed/control",
+      "fetched_at": "2026-12-15T01:59:28.088900+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/control/",
+      "etag": "\"6af32c3a-328dc\"",
+      "last_modified": "Tue, 10 Nov 2026 14:37:46 GMT",
+      "html_sha256": "7f1f76e66bcc72fabb3e0d194cc6874a3d651406bec923fb3ed075c9a6030148",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 75,
+        "code": 23,
+        "image": 0,
+        "heading": 10,
+        "myst_notebook_block": 8
+      },
+      "paragraph_exact_matches": 75,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 77,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "1.5 Control",
+        "Statements",
+        "Compound Statements",
+        "Local Assignment",
+        "Conditional Statements",
+        "Boolean Values and Operators",
+        "Iteration",
+        "Testing",
+        "Assertions",
+        "Doctests"
+      ],
+      "code_exact_matches": 19,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 5,
+          "section": "1.5 Control",
+          "sha256": "4e353cadd5c3b6cdccc248bb766a9f5f0f45c5e24ea7a47a77f8768e2c52ca5c"
+        },
+        {
+          "ordinal": 40,
+          "section": "Local Assignment",
+          "sha256": "f26ec3947f1be8d1421880738462915e2e422ef0fa53fc7957d9bb7380a1c11b"
+        },
+        {
+          "ordinal": 53,
+          "section": "Conditional Statements",
+          "sha256": "ecc89445dd43db6e750fde2a61ad6621781eb89e9990f8d57f6002514117ffa2"
+        },
+        {
+          "ordinal": 92,
+          "section": "Iteration",
+          "sha256": "1b0c017d6cb5185a275c08676eb4634e97a36ae6d0410c8e68d05fbea832ad5c"
+        }
+      ],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [
+        {
+          "video_id": "dijoBZH44kU",
+          "url": "https://www.youtube-nocookie.com/embed/dijoBZH44kU",
+          "presentation": "iframe",
+          "title": "Conditional Statements",
+          "section": "Conditional Statements",
+          "ordinal": 47,
+          "html_line": 68
+        },
+        {
+          "video_id": "x23Rw591l-s",
+          "url": "https://www.youtube-nocookie.com/embed/x23Rw591l-s",
+          "presentation": "iframe",
+          "title": "Iteration",
+          "section": "Iteration",
+          "ordinal": 84,
+          "html_line": 94
+        }
+      ],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/1/defining-new-functions.md",
+      "edition": "3ed",
+      "kind": "body",
+      "source_url": "https://composingprograms.com/3ed/defining-new-functions",
+      "fetched_at": "2026-12-15T01:59:32.984541+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/defining-new-functions/",
+      "etag": "\"6af32d71-6cb28\"",
+      "last_modified": "Tue, 10 Nov 2026 14:42:57 GMT",
+      "html_sha256": "edea07035aed07bcbc667d6631b2e6be2862d2f0ed501e9025f31028fb6a6d42",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 84,
+        "code": 30,
+        "image": 0,
+        "heading": 9,
+        "myst_notebook_block": 26
+      },
+      "paragraph_exact_matches": 84,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 87,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "1.3 Defining New Functions",
+        "Def Statements",
+        "Environments",
+        "Calling User-Defined Functions",
+        "Example: Calling a User-Defined Function",
+        "Local Names",
+        "Choosing Names",
+        "Functions as Abstractions",
+        "Operators"
+      ],
+      "code_exact_matches": 17,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 5,
+          "section": "1.3 Defining New Functions",
+          "sha256": "0135728aa60a23cdae02a17f2599a92de04f30328f410b95825f7154eeeb400d"
+        },
+        {
+          "ordinal": 34,
+          "section": "Environments",
+          "sha256": "9ab34ba4d7cdd37e8014db66ebd0508c15b87e01b1a4dd751830e8b75736edd7"
+        },
+        {
+          "ordinal": 41,
+          "section": "Environments",
+          "sha256": "be5772509a0aac117c9001bf77bd7df4cff118ffc0e5686b24f54392d03e712d"
+        },
+        {
+          "ordinal": 47,
+          "section": "Environments",
+          "sha256": "d20bf31f7a585cc6ff94790c5a27fc67266ba9fb1d1a6fc40a2bc4b79b7dda5e"
+        },
+        {
+          "ordinal": 61,
+          "section": "Calling User-Defined Functions",
+          "sha256": "06d0d0c682047128a768eeb15e5720bd47c11aeb15670d2faac81f6c37598270"
+        },
+        {
+          "ordinal": 65,
+          "section": "Calling User-Defined Functions",
+          "sha256": "886f7390b9bca4b41bdb3eec8e2637c85d44b3cb1215f1657e0c32f7c2dc0cad"
+        },
+        {
+          "ordinal": 69,
+          "section": "Calling User-Defined Functions",
+          "sha256": "72c7802a83a9d9f75bae59605346f4f234cd353befc39a56aa4768800f106d34"
+        },
+        {
+          "ordinal": 73,
+          "section": "Calling User-Defined Functions",
+          "sha256": "a6dd6ac9fb5dbf28f0935f6bea12a205f6a05c2ea3dbc07f5fbd5d22bf80c359"
+        },
+        {
+          "ordinal": 86,
+          "section": "Example: Calling a User-Defined Function",
+          "sha256": "5a2201397dc84dceaf25cd556cf5874e31cd2d16ce8fec3e59b70def277afbaa"
+        },
+        {
+          "ordinal": 91,
+          "section": "Example: Calling a User-Defined Function",
+          "sha256": "fefabca7b7884b37c56c96a1b1ddabd5f2b6c48654065f53a5cd2704735a4c12"
+        },
+        {
+          "ordinal": 98,
+          "section": "Example: Calling a User-Defined Function",
+          "sha256": "5930265c96a5464fb1726ddfe33b972b2672c676ee45f93ea48448edc3f7f29d"
+        },
+        {
+          "ordinal": 103,
+          "section": "Example: Calling a User-Defined Function",
+          "sha256": "ff7464f895c69c6d4a7c0e71afc159ce9f5b2f200e1a287f66dd69bd30aefcaf"
+        },
+        {
+          "ordinal": 107,
+          "section": "Example: Calling a User-Defined Function",
+          "sha256": "be556c0e7dbcfb81f086b38fc5fc45f774fc765595adc9811b71a98d1701f64c"
+        }
+      ],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [
+        {
+          "video_id": "j3uTRrPBrKk",
+          "url": "https://www.youtube-nocookie.com/embed/j3uTRrPBrKk",
+          "presentation": "iframe",
+          "title": "Defining Functions",
+          "section": "1.3 Defining New Functions",
+          "ordinal": 6,
+          "html_line": 30
+        },
+        {
+          "video_id": "gyk0Qutui1s",
+          "url": "https://www.youtube-nocookie.com/embed/gyk0Qutui1s",
+          "presentation": "iframe",
+          "title": "Environment Diagrams",
+          "section": "Environments",
+          "ordinal": 29,
+          "html_line": 51
+        },
+        {
+          "video_id": "gDsdcF1bpBs",
+          "url": "https://www.youtube-nocookie.com/embed/gDsdcF1bpBs",
+          "presentation": "iframe",
+          "title": "Operators and Division",
+          "section": "Operators",
+          "ordinal": 144,
+          "html_line": 136
+        }
+      ],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/1/designing-functions.md",
+      "edition": "3ed",
+      "kind": "body",
+      "source_url": "https://composingprograms.com/3ed/designing-functions",
+      "fetched_at": "2026-12-15T01:59:35.589188+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/designing-functions/",
+      "etag": "\"6af32c3a-1581b\"",
+      "last_modified": "Tue, 10 Nov 2026 14:37:46 GMT",
+      "html_sha256": "20c454bc94328030fed07615e5b3ef053cf431274ed171f325dd439f0f1c53f8",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 14,
+        "code": 4,
+        "image": 0,
+        "heading": 3,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 14,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 15,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": ["1.4 Designing Functions", "Documentation", "Default Argument Values"],
+      "code_exact_matches": 4,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [
+        {
+          "video_id": "FzbVzGnVBB4",
+          "url": "https://www.youtube-nocookie.com/embed/FzbVzGnVBB4",
+          "presentation": "iframe",
+          "title": "Designing Functions",
+          "section": "1.4 Designing Functions",
+          "ordinal": 3,
+          "html_line": 30
+        }
+      ],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/1/elements-of-programming.md",
+      "edition": "3ed",
+      "kind": "body",
+      "source_url": "https://composingprograms.com/3ed/elements-of-programming",
+      "fetched_at": "2026-12-15T01:59:40.403663+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/elements-of-programming/",
+      "etag": "\"6af32d7e-312ac\"",
+      "last_modified": "Tue, 10 Nov 2026 14:43:10 GMT",
+      "html_sha256": "d6f18db6eaaabbc255a3f722379689f8fc46f1d31e7c25fdc03bb9d361b67fdc",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 67,
+        "code": 25,
+        "image": 4,
+        "heading": 9,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 65,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 75,
+      "upstream_nonmatching_paragraph_candidates": [
+        {
+          "ordinal": 23,
+          "section": "Call Expressions",
+          "html_line": 35,
+          "sha256": "75b32ee58df325788373c3e37b1fbc8b5980bef34362884975b1f5aa9a187b65"
+        },
+        {
+          "ordinal": 86,
+          "section": "Evaluating Nested Expressions",
+          "html_line": 84,
+          "sha256": "11d15008ad48140feeef334169142cb1f730e7e666afaa2ca7d163c77d895d0e"
+        }
+      ],
+      "upstream_headings": [
+        "1.2 Elements of Programming",
+        "Expressions",
+        "Call Expressions",
+        "Importing Library Functions",
+        "Names and the Environment",
+        "Evaluating Nested Expressions",
+        "Pure and Non-Pure Functions",
+        "Pure Functions",
+        "Non-Pure Functions"
+      ],
+      "code_exact_matches": 25,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 4,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [
+        {
+          "url": "https://composingprograms.com/3ed/build/call_expression-1d9cc541d4f1b0d2180c5aefce2760e9.png",
+          "section": "Call Expressions",
+          "ordinal": 25,
+          "html_line": 35,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:05:43.346306+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "10820"
+          }
+        },
+        {
+          "url": "https://composingprograms.com/3ed/build/expression_tree-89d69176d799502b9ab36ad5767d80a8.png",
+          "section": "Evaluating Nested Expressions",
+          "ordinal": 82,
+          "html_line": 84,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:05:53.671455+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "54534"
+          }
+        },
+        {
+          "url": "https://composingprograms.com/3ed/build/function_abs-71215af3da356daab05fc72bd6177f8c.png",
+          "section": "Pure Functions",
+          "ordinal": 105,
+          "html_line": 85,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:05:58.975590+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "6413"
+          }
+        },
+        {
+          "url": "https://composingprograms.com/3ed/build/function_print-5740972bc4f6d5a8baf662f7f3e29850.png",
+          "section": "Non-Pure Functions",
+          "ordinal": 111,
+          "html_line": 86,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:00.610174+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "13658"
+          }
+        }
+      ],
+      "upstream_videos": [
+        {
+          "video_id": "vguCdBIHQmI",
+          "url": "https://www.youtube-nocookie.com/embed/vguCdBIHQmI",
+          "presentation": "iframe",
+          "title": "Expressions",
+          "section": "Expressions",
+          "ordinal": 11,
+          "html_line": 30
+        },
+        {
+          "video_id": "2SopsFYlGr4",
+          "url": "https://www.youtube-nocookie.com/embed/2SopsFYlGr4",
+          "presentation": "iframe",
+          "title": "Functions, Objects, and Interpreters",
+          "section": "Call Expressions",
+          "ordinal": 20,
+          "html_line": 34
+        },
+        {
+          "video_id": "JinchX1Vn-I",
+          "url": "https://www.youtube-nocookie.com/embed/JinchX1Vn-I",
+          "presentation": "iframe",
+          "title": "Names, Assignment, and User-Defined Functions",
+          "section": "Names and the Environment",
+          "ordinal": 48,
+          "html_line": 46
+        },
+        {
+          "video_id": "jNYc5Gdwo3c",
+          "url": "https://www.youtube-nocookie.com/embed/jNYc5Gdwo3c",
+          "presentation": "iframe",
+          "title": "Print and None",
+          "section": "Pure and Non-Pure Functions",
+          "ordinal": 97,
+          "html_line": 84
+        }
+      ],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/1/functions.md",
+      "edition": "3ed",
+      "kind": "reference",
+      "source_url": "https://composingprograms.com/3ed/functions",
+      "fetched_at": "2026-12-15T01:59:47.508352+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/functions/",
+      "etag": "\"6af32d6b-1fcc8\"",
+      "last_modified": "Tue, 10 Nov 2026 14:42:51 GMT",
+      "html_sha256": "a8639881ba435342263c24729f4692c5921f47f27081b9f0c0517e5450c40757",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 50,
+        "code": 2,
+        "image": 0,
+        "heading": 6,
+        "myst_notebook_block": 4
+      },
+      "paragraph_exact_matches": 49,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 50,
+      "upstream_nonmatching_paragraph_candidates": [
+        {
+          "ordinal": 25,
+          "section": "Call Expressions",
+          "html_line": 30,
+          "sha256": "6f1ceb36f93ff85454adac431a5bc918527c812102e9f8f15f6742220420bafc"
+        }
+      ],
+      "upstream_headings": [
+        "Functions Reference",
+        "Expressions",
+        "Names",
+        "Call Expressions",
+        "Built-in Functions",
+        "Numbers"
+      ],
+      "code_exact_matches": 2,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/1/getting-started.md",
+      "edition": "3ed",
+      "kind": "body",
+      "source_url": "https://composingprograms.com/3ed/getting-started",
+      "fetched_at": "2026-12-15T01:59:49.896252+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/getting-started/",
+      "etag": "\"6af32c3a-1c778\"",
+      "last_modified": "Tue, 10 Nov 2026 14:37:46 GMT",
+      "html_sha256": "e94f0d715da317b3e62bbab901a23de4ea593fed42815df336374a4c303c1a96",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 34,
+        "code": 1,
+        "image": 2,
+        "heading": 6,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 34,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 35,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "1.1 Getting Started",
+        "Programming in Python",
+        "Installing Python 3",
+        "Installing and Configuring Visual Studio Code",
+        "Interactive Sessions",
+        "Errors"
+      ],
+      "code_exact_matches": 1,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 2,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [
+        {
+          "url": "https://composingprograms.com/3ed/build/vscode_extension-6e48208a51b452571a78165ec368c39a.png",
+          "section": "Installing and Configuring Visual Studio Code",
+          "ordinal": 42,
+          "html_line": 30,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:07.196235+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "4564"
+          }
+        },
+        {
+          "url": "https://composingprograms.com/3ed/build/vscode_terminal-98f51557563a5065d45757cb3a2f9df1.png",
+          "section": "Interactive Sessions",
+          "ordinal": 52,
+          "html_line": 31,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:08.800752+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "98944"
+          }
+        }
+      ],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/1/higher-order-functions.md",
+      "edition": "3ed",
+      "kind": "body",
+      "source_url": "https://composingprograms.com/3ed/higher-order-functions",
+      "fetched_at": "2026-12-15T01:59:57.272503+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/higher-order-functions/",
+      "etag": "\"6af32c9e-61ba8\"",
+      "last_modified": "Tue, 10 Nov 2026 14:39:26 GMT",
+      "html_sha256": "31d25905bffdfb8480a6cea8bc6dd426707555aaf5f0a4715efea7edb0b084e3",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 101,
+        "code": 40,
+        "image": 2,
+        "heading": 12,
+        "myst_notebook_block": 14
+      },
+      "paragraph_exact_matches": 86,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 112,
+      "upstream_nonmatching_paragraph_candidates": [
+        {
+          "ordinal": 41,
+          "section": "Functions as General Methods",
+          "html_line": 100,
+          "sha256": "ab8738da4636526e9bcaaf1a39abfcf4f73c6201a04eda9427b65b3662932208"
+        },
+        {
+          "ordinal": 111,
+          "section": "Example: Newton’s Method",
+          "html_line": 204,
+          "sha256": "b27d98dd3fadeec95b1e2d3c12c48341b884b13dd6dd1547dc69f0784e383612"
+        },
+        {
+          "ordinal": 112,
+          "section": "Example: Newton’s Method",
+          "html_line": 204,
+          "sha256": "5c52490d5fc19cd85f51da6043394ecd5d4214c0e017ee5cba1ec2e6c80600ed"
+        },
+        {
+          "ordinal": 116,
+          "section": "Example: Newton’s Method",
+          "html_line": 207,
+          "sha256": "52614fa2e3c9c3f172471b4b9dc7da474baefc278ceebba41ce4fd31275c465b"
+        },
+        {
+          "ordinal": 120,
+          "section": "Computing Roots",
+          "html_line": 210,
+          "sha256": "8b0731d3168a638509fb4dc993c6e2250f19d318b3f1d2343058a680f1fe36d3"
+        },
+        {
+          "ordinal": 121,
+          "section": "Computing Roots",
+          "html_line": 210,
+          "sha256": "3baa3839e33faf73fe40f641a0794544a768f9523a88a9c87bfbb5d471296e92"
+        },
+        {
+          "ordinal": 122,
+          "section": "Computing Roots",
+          "html_line": 210,
+          "sha256": "453871b2392e593ae389ba62ba87748968440c70f84e764996c0bfaaee3254d1"
+        },
+        {
+          "ordinal": 123,
+          "section": "Computing Roots",
+          "html_line": 210,
+          "sha256": "1c3eda9408521558b09d7d157ec5752d8d38fabd2197de601a5602a5ac80191e"
+        },
+        {
+          "ordinal": 125,
+          "section": "Computing Roots",
+          "html_line": 210,
+          "sha256": "be721f67a83580b7670118faa4764deb6fb079b0dda7f1a4add20be10b831435"
+        },
+        {
+          "ordinal": 126,
+          "section": "Computing Roots",
+          "html_line": 221,
+          "sha256": "3c0b1ce05adc386b1942f3338077601b23e4c586bed174a5cc8b0eec89a7f14b"
+        },
+        {
+          "ordinal": 127,
+          "section": "Computing Roots",
+          "html_line": 232,
+          "sha256": "59123268324c1013fff3cd963bca2d4c3abaf5013c0b9918eddc12565ecdaa7a"
+        },
+        {
+          "ordinal": 131,
+          "section": "Computing Roots",
+          "html_line": 232,
+          "sha256": "e4e5280728498132bf2630d384c183fa70bf6ff90ad0363c19fcda26fff9a2e0"
+        },
+        {
+          "ordinal": 133,
+          "section": "Computing Roots",
+          "html_line": 240,
+          "sha256": "cf2a32120d2cf2984432cec944464c721af3175f0070787dac31ebb1fae2f2d7"
+        }
+      ],
+      "upstream_headings": [
+        "1.6 Higher-Order Functions",
+        "Functions as Arguments",
+        "Functions as General Methods",
+        "Defining Functions III: Nested Definitions",
+        "Lexical Scope",
+        "Functions as Returned Values",
+        "Example: Newton’s Method",
+        "Computing Roots",
+        "Currying",
+        "Lambda Expressions",
+        "Abstractions and First-Class Functions",
+        "Function Decorators"
+      ],
+      "code_exact_matches": 33,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 5,
+          "section": "1.6 Higher-Order Functions",
+          "sha256": "0135728aa60a23cdae02a17f2599a92de04f30328f410b95825f7154eeeb400d"
+        },
+        {
+          "ordinal": 30,
+          "section": "Functions as Arguments",
+          "sha256": "ed4582ca539e6f857e9a739a1a312e02deb9c7643599986b3d4108414eb274e6"
+        },
+        {
+          "ordinal": 55,
+          "section": "Functions as General Methods",
+          "sha256": "e3397d3712e225c58ffc62ef4d7068fffcd7f94b57276f492a380d7f3a3ba71e"
+        },
+        {
+          "ordinal": 79,
+          "section": "Lexical Scope",
+          "sha256": "a29da4fe2a42fb791ddbde9dce0803f7f19a41fe265db6e69a0aee83bc976254"
+        },
+        {
+          "ordinal": 84,
+          "section": "Lexical Scope",
+          "sha256": "e299ba358855d1ed8433f0c73d8425be2d5e2428a3bc4fe9de128b3d2402fd37"
+        },
+        {
+          "ordinal": 101,
+          "section": "Functions as Returned Values",
+          "sha256": "4e65dcde270f2715c5e37782ee5ec9e6e648f2064502c8669d5e02a47ec89284"
+        },
+        {
+          "ordinal": 164,
+          "section": "Lambda Expressions",
+          "sha256": "fc18836ec1aea25030c0b3b387f67a6c22289afd90705681b71b6513b6821699"
+        }
+      ],
+      "image_exact_name_matches": 2,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [
+        {
+          "url": "https://composingprograms.com/3ed/build/newton-c5c0c192a3d3e38dcb70cfc9336974ee.png",
+          "section": "Example: Newton’s Method",
+          "ordinal": 113,
+          "html_line": 204,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:03.961635+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "25135"
+          }
+        },
+        {
+          "url": "https://composingprograms.com/3ed/build/curves-ba850b8116c401136155fa92a30a3379.png",
+          "section": "Computing Roots",
+          "ordinal": 128,
+          "html_line": 232,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:05:45.053418+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "35629"
+          }
+        }
+      ],
+      "upstream_videos": [
+        {
+          "video_id": "UlXvz-34Me0",
+          "url": "https://www.youtube-nocookie.com/embed/UlXvz-34Me0",
+          "presentation": "iframe",
+          "title": "Higher-Order Functions",
+          "section": "1.6 Higher-Order Functions",
+          "ordinal": 6,
+          "html_line": 30
+        },
+        {
+          "video_id": "Q9ztlG4ezVs",
+          "url": "https://www.youtube-nocookie.com/embed/Q9ztlG4ezVs",
+          "presentation": "iframe",
+          "title": "Functions as Return Values",
+          "section": "Functions as Returned Values",
+          "ordinal": 94,
+          "html_line": 183
+        },
+        {
+          "video_id": "zJlcbEOw1VU",
+          "url": "https://www.youtube-nocookie.com/embed/zJlcbEOw1VU",
+          "presentation": "iframe",
+          "title": "Newton's Method",
+          "section": "Example: Newton’s Method",
+          "ordinal": 106,
+          "html_line": 204
+        },
+        {
+          "video_id": "71Vp90zsSds",
+          "url": "https://www.youtube-nocookie.com/embed/71Vp90zsSds",
+          "presentation": "iframe",
+          "title": "Iterative Improvement",
+          "section": "Computing Roots",
+          "ordinal": 129,
+          "html_line": 232
+        },
+        {
+          "video_id": "OtNBPOKpB30",
+          "url": "https://www.youtube-nocookie.com/embed/OtNBPOKpB30",
+          "presentation": "iframe",
+          "title": "Implementing Newton's Method",
+          "section": "Computing Roots",
+          "ordinal": 130,
+          "html_line": 232
+        },
+        {
+          "video_id": "6HMa5hfhRVc",
+          "url": "https://www.youtube-nocookie.com/embed/6HMa5hfhRVc",
+          "presentation": "iframe",
+          "title": "Currying",
+          "section": "Currying",
+          "ordinal": 139,
+          "html_line": 259
+        },
+        {
+          "video_id": "vCeNq_P3akI",
+          "url": "https://www.youtube-nocookie.com/embed/vCeNq_P3akI",
+          "presentation": "iframe",
+          "title": "Lambda Expressions",
+          "section": "Lambda Expressions",
+          "ordinal": 154,
+          "html_line": 306
+        },
+        {
+          "video_id": "bi_2gAetCiI",
+          "url": "https://www.youtube-nocookie.com/embed/bi_2gAetCiI",
+          "presentation": "iframe",
+          "title": "Abstraction",
+          "section": "Abstractions and First-Class Functions",
+          "ordinal": 176,
+          "html_line": 319
+        },
+        {
+          "video_id": "th_SlHfhlBo",
+          "url": "https://www.youtube-nocookie.com/embed/th_SlHfhlBo",
+          "presentation": "iframe",
+          "title": "Decorators",
+          "section": "Function Decorators",
+          "ordinal": 187,
+          "html_line": 319
+        }
+      ],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/1/recursive-functions.md",
+      "edition": "3ed",
+      "kind": "body",
+      "source_url": "https://composingprograms.com/3ed/recursive-functions",
+      "fetched_at": "2026-12-15T02:00:17.507095+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/recursive-functions/",
+      "etag": "\"6af32cb7-3266f\"",
+      "last_modified": "Tue, 10 Nov 2026 14:39:51 GMT",
+      "html_sha256": "1509f81a8171bbea48bf1986cf4f31161a7b7adfe5e708764173d0eded40fb0e",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 69,
+        "code": 14,
+        "image": 0,
+        "heading": 6,
+        "myst_notebook_block": 10
+      },
+      "paragraph_exact_matches": 68,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 76,
+      "upstream_nonmatching_paragraph_candidates": [
+        {
+          "ordinal": 35,
+          "section": "The Anatomy of Recursive Functions",
+          "html_line": 55,
+          "sha256": "f0e96665a4345800d4403659774ce0985262dc9b8ae4994d5d5ab8671e47a2bf"
+        }
+      ],
+      "upstream_headings": [
+        "1.7 Recursive Functions",
+        "The Anatomy of Recursive Functions",
+        "Mutual Recursion",
+        "Printing in Recursive Functions",
+        "Tree Recursion",
+        "Example: Partitions"
+      ],
+      "code_exact_matches": 9,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 5,
+          "section": "1.7 Recursive Functions",
+          "sha256": "0135728aa60a23cdae02a17f2599a92de04f30328f410b95825f7154eeeb400d"
+        },
+        {
+          "ordinal": 17,
+          "section": "1.7 Recursive Functions",
+          "sha256": "350790df778d5ee94752c7ff22e0584146be7f89823175530012c913930a16f4"
+        },
+        {
+          "ordinal": 41,
+          "section": "The Anatomy of Recursive Functions",
+          "sha256": "4ed1c7425015129c3e512d68b8851fe5189bca8863d12a0490c969b72ecde4c8"
+        },
+        {
+          "ordinal": 59,
+          "section": "Mutual Recursion",
+          "sha256": "829f5d7906d89a39d5003a17263837523affcf37c109823b6b2b12ee9704c0c9"
+        },
+        {
+          "ordinal": 85,
+          "section": "Tree Recursion",
+          "sha256": "6f4dffed43f7261984b58930310f1835b033f852d2df22c1f9cd49f90c66af80"
+        }
+      ],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [
+        {
+          "video_id": "B2_8t2jyvX0",
+          "url": "https://www.youtube-nocookie.com/embed/B2_8t2jyvX0",
+          "presentation": "iframe",
+          "title": "Recursive Functions",
+          "section": "1.7 Recursive Functions",
+          "ordinal": 6,
+          "html_line": 30
+        },
+        {
+          "video_id": "8G7a8ANMwzQ",
+          "url": "https://www.youtube-nocookie.com/embed/8G7a8ANMwzQ",
+          "presentation": "iframe",
+          "title": "Recursion in Environment Diagrams",
+          "section": "The Anatomy of Recursive Functions",
+          "ordinal": 32,
+          "html_line": 55
+        },
+        {
+          "video_id": "IhY2cNaFktw",
+          "url": "https://www.youtube-nocookie.com/embed/IhY2cNaFktw",
+          "presentation": "iframe",
+          "title": "Mutual Recursion",
+          "section": "Mutual Recursion",
+          "ordinal": 51,
+          "html_line": 74
+        },
+        {
+          "video_id": "VYYkJ1OLXBw",
+          "url": "https://www.youtube-nocookie.com/embed/VYYkJ1OLXBw",
+          "presentation": "iframe",
+          "title": "Order of Recursive Calls",
+          "section": "Printing in Recursive Functions",
+          "ordinal": 65,
+          "html_line": 95
+        },
+        {
+          "video_id": "uK3KrG8qxPg",
+          "url": "https://www.youtube-nocookie.com/embed/uK3KrG8qxPg",
+          "presentation": "iframe",
+          "title": "Example: Inverse Cascade",
+          "section": "Printing in Recursive Functions",
+          "ordinal": 69,
+          "html_line": 111
+        },
+        {
+          "video_id": "ls0GsJyLVLw",
+          "url": "https://www.youtube-nocookie.com/embed/ls0GsJyLVLw",
+          "presentation": "iframe",
+          "title": "Tree Recursion",
+          "section": "Tree Recursion",
+          "ordinal": 81,
+          "html_line": 131
+        },
+        {
+          "video_id": "DvgT4dnSMVM",
+          "url": "https://www.youtube-nocookie.com/embed/DvgT4dnSMVM",
+          "presentation": "iframe",
+          "title": "Tree Recursion (Part 2)",
+          "section": "Example: Partitions",
+          "ordinal": 91,
+          "html_line": 141
+        }
+      ],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/2/compound-data.md",
+      "edition": "3ed",
+      "kind": "body",
+      "source_url": "https://composingprograms.com/3ed/compound-data",
+      "fetched_at": "2026-12-15T01:59:25.675933+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/compound-data/",
+      "etag": "\"6af32c9c-38545\"",
+      "last_modified": "Tue, 10 Nov 2026 14:39:24 GMT",
+      "html_sha256": "aae051706a2bbb19465ff4f3cce0dda56fb8f46e15ef109d80369a02d549261f",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 63,
+        "code": 27,
+        "image": 3,
+        "heading": 8,
+        "myst_notebook_block": 4
+      },
+      "paragraph_exact_matches": 62,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 66,
+      "upstream_nonmatching_paragraph_candidates": [
+        {
+          "ordinal": 33,
+          "section": "Data Classes",
+          "html_line": 61,
+          "sha256": "0dfa173fc5fe8dc9c0044d34fe0787c5f0b80fc5d707c34aa018a6764c66214c"
+        }
+      ],
+      "upstream_headings": [
+        "2.3 Compound Data",
+        "The Object Metaphor",
+        "Data Classes",
+        "Data Abstraction",
+        "Linked Lists",
+        "Trees",
+        "The Tree Abstraction",
+        "Tree-Recursive Functions"
+      ],
+      "code_exact_matches": 25,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 5,
+          "section": "2.3 Compound Data",
+          "sha256": "0135728aa60a23cdae02a17f2599a92de04f30328f410b95825f7154eeeb400d"
+        },
+        {
+          "ordinal": 50,
+          "section": "Linked Lists",
+          "sha256": "5ed3a7ecb15523bdd45aa75e848f54f4db8bec90522ea3d245cb06ab0390852e"
+        }
+      ],
+      "image_exact_name_matches": 3,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [
+        {
+          "url": "https://composingprograms.com/3ed/build/77605507bb76b3d77497f09be992e175.svg",
+          "section": "Linked Lists",
+          "ordinal": 62,
+          "html_line": 128,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:05:38.277670+00:00",
+            "status": 200,
+            "content_type": "image/svg+xml",
+            "content_length": "1217"
+          }
+        },
+        {
+          "url": "https://composingprograms.com/3ed/build/0cc3e4f23b2b081dbc719c69d3dd881d.svg",
+          "section": "Linked Lists",
+          "ordinal": 83,
+          "html_line": 249,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:05:34.798075+00:00",
+            "status": 200,
+            "content_type": "image/svg+xml",
+            "content_length": "2836"
+          }
+        },
+        {
+          "url": "https://composingprograms.com/3ed/build/bb0b6c19cad459b01dd2e422f29ec3b5.svg",
+          "section": "The Tree Abstraction",
+          "ordinal": 108,
+          "html_line": 288,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:05:39.949787+00:00",
+            "status": 200,
+            "content_type": "image/svg+xml",
+            "content_length": "2126"
+          }
+        }
+      ],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/2/data.md",
+      "edition": "3ed",
+      "kind": "body",
+      "source_url": "https://composingprograms.com/3ed/data",
+      "fetched_at": "2026-12-15T01:59:30.548338+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/data/",
+      "etag": "\"6af32d72-222c4\"",
+      "last_modified": "Tue, 10 Nov 2026 14:42:58 GMT",
+      "html_sha256": "bd92b010ec1bc618bc131d7adb5d24ff84b4badd572cef7a3805fa5b2f2d37c6",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 27,
+        "code": 14,
+        "image": 0,
+        "heading": 8,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 26,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 27,
+      "upstream_nonmatching_paragraph_candidates": [
+        {
+          "ordinal": 40,
+          "section": "Type Coercion",
+          "html_line": 51,
+          "sha256": "1bf4d14839f8394ce54e72ef736d00d857fbbe7d10f08bf7c7ea889a4569fabe"
+        }
+      ],
+      "upstream_headings": [
+        "2.1 Introduction",
+        "Native Data Types",
+        "Floats",
+        "Non-Numeric Types",
+        "Working with Types",
+        "Type Inspection",
+        "Type Coercion",
+        "Type Hints"
+      ],
+      "code_exact_matches": 14,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/2/efficiency.md",
+      "edition": "3ed",
+      "kind": "body",
+      "source_url": "https://composingprograms.com/3ed/efficiency",
+      "fetched_at": "2026-12-15T01:59:37.982281+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/efficiency/",
+      "etag": "\"6af32c3a-39672\"",
+      "last_modified": "Tue, 10 Nov 2026 14:37:46 GMT",
+      "html_sha256": "cb5625a115710d0c8fdec92b45b5cab5c7edde8fbc5c5e1257c22548814c1457",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 40,
+        "code": 18,
+        "image": 7,
+        "heading": 4,
+        "myst_notebook_block": 12
+      },
+      "paragraph_exact_matches": 37,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 47,
+      "upstream_nonmatching_paragraph_candidates": [
+        {
+          "ordinal": 53,
+          "section": "Comparing Efficiency",
+          "html_line": 103,
+          "sha256": "ccc6ddb55dece0a9f65d11eb6e07f967da2fdab695312a892aabe067243e9499"
+        },
+        {
+          "ordinal": 64,
+          "section": "Comparing Efficiency",
+          "html_line": 131,
+          "sha256": "91704a6d91a67c20b3e3dc893385b07eb25145fda2c41fdb41f816475254a81d"
+        },
+        {
+          "ordinal": 86,
+          "section": "Comparing Efficiency",
+          "html_line": 172,
+          "sha256": "0c060b1a7f4678d0a53ad1dc7b2b54249151967612ec0b630c7f53811d0ba43f"
+        }
+      ],
+      "upstream_headings": [
+        "2.9 Efficiency",
+        "Measuring Efficiency",
+        "Memoization",
+        "Comparing Efficiency"
+      ],
+      "code_exact_matches": 16,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 5,
+          "section": "2.9 Efficiency",
+          "sha256": "0135728aa60a23cdae02a17f2599a92de04f30328f410b95825f7154eeeb400d"
+        },
+        {
+          "ordinal": 24,
+          "section": "Measuring Efficiency",
+          "sha256": "7dc57ce8c06db60cfb150f975aacda68119954889aa2c411b3890af5b355ce11"
+        }
+      ],
+      "image_exact_name_matches": 7,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [
+        {
+          "url": "https://composingprograms.com/3ed/build/fib-184e7c507147bf3c7ab7a7c40d284e11.png",
+          "section": "Measuring Efficiency",
+          "ordinal": 13,
+          "html_line": 38,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:05:55.437172+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "81784"
+          }
+        },
+        {
+          "url": "https://composingprograms.com/3ed/build/fib_memo-44c19b46b2615d87758595e370d517d0.png",
+          "section": "Memoization",
+          "ordinal": 34,
+          "html_line": 83,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:05:57.142160+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "103514"
+          }
+        },
+        {
+          "url": "https://composingprograms.com/3ed/build/exp_time-7e64282a59e2616ac1b5324f53a2ba1b.png",
+          "section": "Comparing Efficiency",
+          "ordinal": 58,
+          "html_line": 117,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:05:52.063520+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "27529"
+          }
+        },
+        {
+          "url": "https://composingprograms.com/3ed/build/exp_calls-fd8e9d1b822e9e9c5af79689225dfcae.png",
+          "section": "Comparing Efficiency",
+          "ordinal": 62,
+          "html_line": 131,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:05:46.770958+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "25492"
+          }
+        },
+        {
+          "url": "https://composingprograms.com/3ed/build/exp_fast_time-f36bf10bb576985464bfecd7fcc3d1f7.png",
+          "section": "Comparing Efficiency",
+          "ordinal": 76,
+          "html_line": 150,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:05:50.141799+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "40068"
+          }
+        },
+        {
+          "url": "https://composingprograms.com/3ed/build/exp_fast_calls-1d6e76143b1f4505fd2bbacef9c6cf96.png",
+          "section": "Comparing Efficiency",
+          "ordinal": 80,
+          "html_line": 164,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:05:48.429852+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "39962"
+          }
+        },
+        {
+          "url": "https://composingprograms.com/3ed/build/overlap_time-a6907a36d85c099822cd1d49d30d0cf8.png",
+          "section": "Comparing Efficiency",
+          "ordinal": 88,
+          "html_line": 172,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:05.571013+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "30707"
+          }
+        }
+      ],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/2/implementing-classes-and-objects.md",
+      "edition": "3ed",
+      "kind": "body",
+      "source_url": "https://composingprograms.com/3ed/implementing-classes-and-objects",
+      "fetched_at": "2026-12-15T02:00:00.168838+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/implementing-classes-and-objects/",
+      "etag": "\"6af32d66-207ee\"",
+      "last_modified": "Tue, 10 Nov 2026 14:42:46 GMT",
+      "html_sha256": "4228f4dbfa29b28f39a6ba3f56fe0e9999fc3941b7b2613b3674d71ef6fa849f",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 26,
+        "code": 13,
+        "image": 0,
+        "heading": 5,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 26,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 26,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "2.6 Implementing Classes and Objects",
+        "Dispatch Dictionaries",
+        "Instances",
+        "Classes",
+        "Using Implemented Objects"
+      ],
+      "code_exact_matches": 13,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/2/lazy-evaluation.md",
+      "edition": "3ed",
+      "kind": "body",
+      "source_url": "https://composingprograms.com/3ed/lazy-evaluation",
+      "fetched_at": "2026-12-15T02:00:04.831534+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/lazy-evaluation/",
+      "etag": "\"6af32c3a-2ea23\"",
+      "last_modified": "Tue, 10 Nov 2026 14:37:46 GMT",
+      "html_sha256": "8d55e4789c8b35b04757b16e3e24978ab05445e174aa40f755c5909fa66c12b1",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 43,
+        "code": 20,
+        "image": 0,
+        "heading": 7,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 42,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 43,
+      "upstream_nonmatching_paragraph_candidates": [
+        {
+          "ordinal": 77,
+          "section": "Recursive Generators",
+          "html_line": 236,
+          "sha256": "058d66ecd8bc094d01827c72fe400fb1b85471be69fb6d19f8f1872468489592"
+        }
+      ],
+      "upstream_headings": [
+        "2.8 Lazy Evaluation",
+        "Iterators",
+        "Iterables",
+        "Built-in Iterators",
+        "For Statements",
+        "Generators and Yield Statements",
+        "Recursive Generators"
+      ],
+      "code_exact_matches": 20,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/2/mutable-data.md",
+      "edition": "3ed",
+      "kind": "body",
+      "source_url": "https://composingprograms.com/3ed/mutable-data",
+      "fetched_at": "2026-12-15T02:00:07.357682+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/mutable-data/",
+      "etag": "\"6af32c9a-3cbea\"",
+      "last_modified": "Tue, 10 Nov 2026 14:39:22 GMT",
+      "html_sha256": "55a366be69e68800249fcb23f86430dfe05002ebdc835c1635872b57a39897ef",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 56,
+        "code": 27,
+        "image": 0,
+        "heading": 5,
+        "myst_notebook_block": 22
+      },
+      "paragraph_exact_matches": 56,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 56,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "2.4 Mutable Data",
+        "Mutable Containers",
+        "Local State",
+        "The Benefits of Mutation",
+        "The Cost of Mutation"
+      ],
+      "code_exact_matches": 16,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 5,
+          "section": "2.4 Mutable Data",
+          "sha256": "0135728aa60a23cdae02a17f2599a92de04f30328f410b95825f7154eeeb400d"
+        },
+        {
+          "ordinal": 32,
+          "section": "Mutable Containers",
+          "sha256": "9897782060d9e1777cafbacfc8610074ac31082a243a16aa4f25a18f5062ff80"
+        },
+        {
+          "ordinal": 42,
+          "section": "Mutable Containers",
+          "sha256": "70003f51376a0b22ea3890e7617e568fed316167ff3784780ee0d755b5dcca68"
+        },
+        {
+          "ordinal": 55,
+          "section": "Mutable Containers",
+          "sha256": "3a69e6b9ca91f34282246463264c351d71ee73e8a292805c8800df76b0d01db9"
+        },
+        {
+          "ordinal": 73,
+          "section": "Local State",
+          "sha256": "e0450880652ca922cbc3f7f72ba0ae87d80f896d5eb29f24c35a5d75c2e287ca"
+        },
+        {
+          "ordinal": 78,
+          "section": "Local State",
+          "sha256": "450e216b49081fbf21e0b4cbdf7d656e16ea0cb3f655efcad63fb48c6bda6b29"
+        },
+        {
+          "ordinal": 83,
+          "section": "Local State",
+          "sha256": "da70e10fa4b73e6d907d29463fabcbac31a37bc9acc2b1bc51bbf719e30c49a2"
+        },
+        {
+          "ordinal": 88,
+          "section": "Local State",
+          "sha256": "e3a9266e9a8e8dea0e2efa812dcad7a07a1e3821a43af8ef5166e1ef3c469c38"
+        },
+        {
+          "ordinal": 97,
+          "section": "The Benefits of Mutation",
+          "sha256": "0691e351fd3d11160a361899f258abcb0699a40323b0a5375e8365596b95f74b"
+        },
+        {
+          "ordinal": 102,
+          "section": "The Benefits of Mutation",
+          "sha256": "6fbae01e63147e981ba9555607be32e72f9ba7508554cd1c859655cab93222f3"
+        },
+        {
+          "ordinal": 111,
+          "section": "The Cost of Mutation",
+          "sha256": "c99582463c6aafd803cb54b8fa2c740ade4231b654be9825067686089e0b1929"
+        }
+      ],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/2/object-abstraction.md",
+      "edition": "3ed",
+      "kind": "body",
+      "source_url": "https://composingprograms.com/3ed/object-abstraction",
+      "fetched_at": "2026-12-15T02:00:09.862461+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/object-abstraction/",
+      "etag": "\"6af32c9f-21cff\"",
+      "last_modified": "Tue, 10 Nov 2026 14:39:27 GMT",
+      "html_sha256": "60f36aba8771233162c9e904d81e75ffe1667efd029e7b99132f4cd88ad4306b",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 31,
+        "code": 18,
+        "image": 0,
+        "heading": 4,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 31,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 31,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "2.7 Object Abstraction",
+        "String Conversion",
+        "Special Methods",
+        "Example: Ratios"
+      ],
+      "code_exact_matches": 18,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/2/object-oriented-programming.md",
+      "edition": "3ed",
+      "kind": "body",
+      "source_url": "https://composingprograms.com/3ed/object-oriented-programming",
+      "fetched_at": "2026-12-15T02:00:12.474625+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/object-oriented-programming/",
+      "etag": "\"6af32c3a-45e1e\"",
+      "last_modified": "Tue, 10 Nov 2026 14:37:46 GMT",
+      "html_sha256": "103957afccc94a4c0e391f6de88ac6c27aba9c2f3e59027f5090135a82ed6ab9",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 95,
+        "code": 38,
+        "image": 1,
+        "heading": 9,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 95,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 96,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "2.5 Object-Oriented Programming",
+        "Objects and Classes",
+        "Defining Classes",
+        "Message Passing and Dot Expressions",
+        "Class Attributes",
+        "Inheritance",
+        "Using Inheritance",
+        "Multiple Inheritance",
+        "The Role of Objects"
+      ],
+      "code_exact_matches": 38,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 1,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [
+        {
+          "url": "https://composingprograms.com/3ed/build/multiple_inheritance-13465a43989c6b2fdd71e283ca294899.png",
+          "section": "Multiple Inheritance",
+          "ordinal": 140,
+          "html_line": 152,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:02.292440+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "25276"
+          }
+        }
+      ],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/2/sequences.md",
+      "edition": "3ed",
+      "kind": "body",
+      "source_url": "https://composingprograms.com/3ed/sequences",
+      "fetched_at": "2026-12-15T02:00:19.903893+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/sequences/",
+      "etag": "\"6af32d74-4ac8a\"",
+      "last_modified": "Tue, 10 Nov 2026 14:43:00 GMT",
+      "html_sha256": "7d5df233091944b9a8d71ed765cb8bfc1759024df548f283c4d46a8c979af165",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 96,
+        "code": 60,
+        "image": 0,
+        "heading": 14,
+        "myst_notebook_block": 6
+      },
+      "paragraph_exact_matches": 95,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 96,
+      "upstream_nonmatching_paragraph_candidates": [
+        {
+          "ordinal": 46,
+          "section": "Sequence Iteration",
+          "html_line": 81,
+          "sha256": "34f5dbf653d4ea89277a489e9731e63ac73e54d63531ff78569da2d7df5333cd"
+        }
+      ],
+      "upstream_headings": [
+        "2.2 Sequences",
+        "Lists",
+        "Sequence Iteration",
+        "Sequence Unpacking",
+        "Ranges",
+        "Sequence Processing",
+        "List Comprehensions",
+        "Aggregation",
+        "Higher-Order Functions",
+        "Sequence Abstraction",
+        "Strings",
+        "Dictionaries",
+        "Dot Notation",
+        "Tuples"
+      ],
+      "code_exact_matches": 57,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 5,
+          "section": "2.2 Sequences",
+          "sha256": "0135728aa60a23cdae02a17f2599a92de04f30328f410b95825f7154eeeb400d"
+        },
+        {
+          "ordinal": 34,
+          "section": "Lists",
+          "sha256": "04b4a2a4507a584615a4f117768fba25586501718aaaedd3ea0729687e072788"
+        },
+        {
+          "ordinal": 173,
+          "section": "Dictionaries",
+          "sha256": "d22b929f8b4bbb4a9fd56a0ff15a34dda10544daa893a08951d55ea9b95e2058"
+        }
+      ],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/3/functional-programming.md",
+      "edition": "3ed",
+      "kind": "body",
+      "source_url": "https://composingprograms.com/3ed/functional-programming",
+      "fetched_at": "2026-12-15T01:59:45.091044+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/functional-programming/",
+      "etag": "\"6af32c9b-4a7e8\"",
+      "last_modified": "Tue, 10 Nov 2026 14:39:23 GMT",
+      "html_sha256": "b4182405276442f4d5f11248224115b43127155cdfba486a60e3c7c481a7dfef",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 64,
+        "code": 38,
+        "image": 2,
+        "heading": 12,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 62,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 66,
+      "upstream_nonmatching_paragraph_candidates": [
+        {
+          "ordinal": 82,
+          "section": "Iteration",
+          "html_line": 116,
+          "sha256": "9d5273967b910d8d5f9af0627979e7ce82a4927865f47d3af28926fbd66401ca"
+        },
+        {
+          "ordinal": 112,
+          "section": "Lists",
+          "html_line": 161,
+          "sha256": "103e1d72f744d79aee19ee7f2a82c718888cabfc45a276fd656a0ee1869a9fdf"
+        }
+      ],
+      "upstream_headings": [
+        "3.2 Functional Programming",
+        "Functions",
+        "Strings and Output",
+        "Higher-Order Functions",
+        "Control",
+        "Iteration",
+        "Data",
+        "Lists",
+        "Tuples",
+        "Results",
+        "Dicts",
+        "Algebraic Data Types"
+      ],
+      "code_exact_matches": 38,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 2,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [
+        {
+          "url": "https://composingprograms.com/3ed/build/ca7bc152fc7c9276bdfd987bc75dda86.svg",
+          "section": "Algebraic Data Types",
+          "ordinal": 181,
+          "html_line": 260,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:05:41.690294+00:00",
+            "status": 200,
+            "content_type": "image/svg+xml",
+            "content_length": "1807"
+          }
+        },
+        {
+          "url": "https://composingprograms.com/3ed/build/20a6f14f7c8b7cf6fd99eb4efbaf98d5.svg",
+          "section": "Algebraic Data Types",
+          "ordinal": 188,
+          "html_line": 273,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:05:36.494690+00:00",
+            "status": 200,
+            "content_type": "image/svg+xml",
+            "content_length": "1510"
+          }
+        }
+      ],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/3/interpreting-computer-programs.md",
+      "edition": "3ed",
+      "kind": "body",
+      "source_url": "https://composingprograms.com/3ed/interpreting-computer-programs",
+      "fetched_at": "2026-12-15T02:00:02.533549+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/interpreting-computer-programs/",
+      "etag": "\"6af32deb-10e86\"",
+      "last_modified": "Tue, 10 Nov 2026 14:44:59 GMT",
+      "html_sha256": "65b95ea70038f93cf61984c37d706db3c2a62d9122f4e6b83941d2e60640ee29",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 8,
+        "code": 0,
+        "image": 0,
+        "heading": 3,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 8,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 8,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": ["3.1 Introduction", "Programming Languages", "Interpreters"],
+      "code_exact_matches": 0,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/appendix/examples.md",
+      "edition": "3ed",
+      "kind": "appendix",
+      "source_url": "https://composingprograms.com/3ed/examples",
+      "fetched_at": "2026-12-15T01:59:42.773563+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/examples/",
+      "etag": "\"6af32c3a-12fba\"",
+      "last_modified": "Tue, 10 Nov 2026 14:37:46 GMT",
+      "html_sha256": "b99a7a7917d2bbbd8a38fd3a0ca11074aedd3a3aa647f02c22cfba12fc47eef0",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 8,
+        "code": 2,
+        "image": 0,
+        "heading": 4,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 3,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 8,
+      "upstream_nonmatching_paragraph_candidates": [
+        {
+          "ordinal": 3,
+          "section": "Appendix: Examples",
+          "html_line": 30,
+          "sha256": "b209b88bb1f60d47f346875665c28b92fac5a275096004c59d21f5c06a5ecd72"
+        },
+        {
+          "ordinal": 6,
+          "section": "Hog Two Ways",
+          "html_line": 31,
+          "sha256": "ff39ba76a491ed9e5736cf0f5048239983a46cf3d24d477c78475a3e90676c85"
+        },
+        {
+          "ordinal": 11,
+          "section": "link.py",
+          "html_line": 33,
+          "sha256": "3169bf1cb8a797612f1289b479d359c8131541a1adc61730054806ad9ea5ef5a"
+        },
+        {
+          "ordinal": 15,
+          "section": "link.py",
+          "html_line": 35,
+          "sha256": "cf4e51e7b4f96d09aa35fe3e319bcd773b36ed9b3da5e650777fefc8e65b1118"
+        },
+        {
+          "ordinal": 20,
+          "section": "tree.py",
+          "html_line": 78,
+          "sha256": "4f5b44f409bc3dc714bebf02feae2236e8b0ca5549867fc06c9928d49559c352"
+        }
+      ],
+      "upstream_headings": ["Appendix: Examples", "Hog Two Ways", "link.py", "tree.py"],
+      "code_exact_matches": 2,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/appendix/gleam-functions-and-control.md",
+      "edition": "3ed",
+      "kind": "appendix",
+      "source_url": "https://composingprograms.com/3ed/gleam-functions-and-control",
+      "fetched_at": "2026-12-15T01:59:52.225497+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/gleam-functions-and-control/",
+      "etag": "\"6af32c9e-15baf\"",
+      "last_modified": "Tue, 10 Nov 2026 14:39:26 GMT",
+      "html_sha256": "56e56d84640e9152f7579aaab76313ffce4fda9ab51449eda2120f40c03dc2db",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 3,
+        "code": 0,
+        "image": 0,
+        "heading": 1,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 2,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 4,
+      "upstream_nonmatching_paragraph_candidates": [
+        {
+          "ordinal": 3,
+          "section": "Appendix: Gleam Functions and Control",
+          "html_line": 30,
+          "sha256": "d7005ed0641af52726dba12389b329c81407a69dedc80cbcb3e678c13ca40d6f"
+        }
+      ],
+      "upstream_headings": ["Appendix: Gleam Functions and Control"],
+      "code_exact_matches": 0,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/appendix/gleam-lists-and-data.md",
+      "edition": "3ed",
+      "kind": "appendix",
+      "source_url": "https://composingprograms.com/3ed/gleam-lists-and-data",
+      "fetched_at": "2026-12-15T01:59:54.931021+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/gleam-lists-and-data/",
+      "etag": "\"6af32c9a-15e44\"",
+      "last_modified": "Tue, 10 Nov 2026 14:39:22 GMT",
+      "html_sha256": "de33dbfbbcaff233e35487ea6d4d3bc3f6fa3b3ab8d59b491e778d58dd4f5466",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 3,
+        "code": 0,
+        "image": 0,
+        "heading": 1,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 2,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 4,
+      "upstream_nonmatching_paragraph_candidates": [
+        {
+          "ordinal": 3,
+          "section": "Appendix: Gleam Data Types",
+          "html_line": 30,
+          "sha256": "d7005ed0641af52726dba12389b329c81407a69dedc80cbcb3e678c13ca40d6f"
+        }
+      ],
+      "upstream_headings": ["Appendix: Gleam Data Types"],
+      "code_exact_matches": 0,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/appendix/orders-of-growth.md",
+      "edition": "3ed",
+      "kind": "appendix",
+      "source_url": "https://composingprograms.com/3ed/orders-of-growth",
+      "fetched_at": "2026-12-15T02:00:15.029527+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/orders-of-growth/",
+      "etag": "\"6af32c3a-6710a\"",
+      "last_modified": "Tue, 10 Nov 2026 14:37:46 GMT",
+      "html_sha256": "99cb913870c50f1de2bb1586760a1145bbadcd89a55e2bc103b42d12d9480962",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 34,
+        "code": 7,
+        "image": 0,
+        "heading": 3,
+        "myst_notebook_block": 4
+      },
+      "paragraph_exact_matches": 8,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 34,
+      "upstream_nonmatching_paragraph_candidates": [
+        {
+          "ordinal": 9,
+          "section": "Appendix: Orders of Growth",
+          "html_line": 30,
+          "sha256": "1507bfb3e1905260a579be5f223c3f99c147c4f863c7d814ba3120353acc517f"
+        },
+        {
+          "ordinal": 13,
+          "section": "Appendix: Orders of Growth",
+          "html_line": 66,
+          "sha256": "d56ed731cbccfc9dad5b960ffa1f86336cf536b3139840434bc069a38f225008"
+        },
+        {
+          "ordinal": 14,
+          "section": "Appendix: Orders of Growth",
+          "html_line": 88,
+          "sha256": "2628c92041094beeda1c364717dc108e08b34e62d716d7e018e09531e973be30"
+        },
+        {
+          "ordinal": 15,
+          "section": "Appendix: Orders of Growth",
+          "html_line": 99,
+          "sha256": "97c856b25c3d3b01ec932089b19a19931c5deb414ee838b16b49f562121fceb2"
+        },
+        {
+          "ordinal": 16,
+          "section": "Appendix: Orders of Growth",
+          "html_line": 99,
+          "sha256": "9119ef2dd8f8d33ae16121575c3835dd7788b9fa0f22fe05d3443d7665f39326"
+        },
+        {
+          "ordinal": 17,
+          "section": "Appendix: Orders of Growth",
+          "html_line": 99,
+          "sha256": "eb045ecc8b4e72de9209eeae759e2f959a4e357c5237ac8ba5b56fc097566987"
+        },
+        {
+          "ordinal": 19,
+          "section": "Appendix: Orders of Growth",
+          "html_line": 99,
+          "sha256": "7eb87706e7592ffd7148168719d4f68829582a3a76185728c5f67394f97404ee"
+        },
+        {
+          "ordinal": 22,
+          "section": "Appendix: Orders of Growth",
+          "html_line": 99,
+          "sha256": "1e9f19ac945b88efbd18c3e03e32d817603abc931887fe0435a80715be4a6b81"
+        },
+        {
+          "ordinal": 23,
+          "section": "Appendix: Orders of Growth",
+          "html_line": 110,
+          "sha256": "b68039491fa4b72a64cb5c79c5684055b664d330561c854cd8ed6d2fcc8e657e"
+        },
+        {
+          "ordinal": 24,
+          "section": "Appendix: Orders of Growth",
+          "html_line": 154,
+          "sha256": "1a06387292ea928541a47291307ebb68cfa7380d7c0ce483dae75a83662e232f"
+        },
+        {
+          "ordinal": 25,
+          "section": "Appendix: Orders of Growth",
+          "html_line": 176,
+          "sha256": "f1468d6a13fa11586c3379165646ca2f169bbc2ca5c103466f0be5d352b3ce39"
+        },
+        {
+          "ordinal": 28,
+          "section": "Example: Exponentiation",
+          "html_line": 209,
+          "sha256": "7a709e5d886c9223c94334d78a5eff302947769a7f1278818c32d7e578eaf532"
+        },
+        {
+          "ordinal": 31,
+          "section": "Example: Exponentiation",
+          "html_line": 213,
+          "sha256": "c0a4049b63b96fa251e31795f0f6707c4f03129844c331a61908f944f0d451de"
+        },
+        {
+          "ordinal": 33,
+          "section": "Example: Exponentiation",
+          "html_line": 217,
+          "sha256": "30ad208d8db06531a119fad057fa6ed35ebf0bbfedf9fc522b744b731e885338"
+        },
+        {
+          "ordinal": 35,
+          "section": "Example: Exponentiation",
+          "html_line": 229,
+          "sha256": "b859a965eead6d83a51094ba33bacb71e72f2f57f7f795ac31c8e01bd8c8e455"
+        },
+        {
+          "ordinal": 39,
+          "section": "Growth Categories",
+          "html_line": 229,
+          "sha256": "6775721b85101247c492aa3de53234025b670ae215acb2d8b915ba7190d7d843"
+        },
+        {
+          "ordinal": 40,
+          "section": "Growth Categories",
+          "html_line": 229,
+          "sha256": "f4542418c373d13c9c80b4fa36c393bcb056b72e89c72799d6414210cd151cab"
+        },
+        {
+          "ordinal": 45,
+          "section": "Growth Categories",
+          "html_line": 237,
+          "sha256": "a37cfdf38df2e74eaba78be290f6e9a0f6fe1e5cd3fcf82d9fcdfc15047219e2"
+        },
+        {
+          "ordinal": 49,
+          "section": "Growth Categories",
+          "html_line": 241,
+          "sha256": "c87086975a7d92a46c137e466c87ccf75d5e5eed2523e1a79d0cae558f7bbcdb"
+        },
+        {
+          "ordinal": 50,
+          "section": "Growth Categories",
+          "html_line": 241,
+          "sha256": "d387faae07a5726abcf0b1e1559d778e93be34ef6e1270de322c61b390805db0"
+        },
+        {
+          "ordinal": 52,
+          "section": "Growth Categories",
+          "html_line": 241,
+          "sha256": "514ec18ee7c9650cef81696ce4e1eb1ca817b92c1d385467eabae3731bd45329"
+        },
+        {
+          "ordinal": 53,
+          "section": "Growth Categories",
+          "html_line": 252,
+          "sha256": "56861dfb9aa8b68772e8e671eded05dc51f462e37f04296ce1dee50ae8c256c3"
+        },
+        {
+          "ordinal": 57,
+          "section": "Growth Categories",
+          "html_line": 274,
+          "sha256": "bad9f71261583a06de19ea70717400504dc44d4736bcb1248cef90ad88e4ac04"
+        }
+      ],
+      "upstream_headings": [
+        "Appendix: Orders of Growth",
+        "Example: Exponentiation",
+        "Growth Categories"
+      ],
+      "code_exact_matches": 5,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 5,
+          "section": "Appendix: Orders of Growth",
+          "sha256": "0135728aa60a23cdae02a17f2599a92de04f30328f410b95825f7154eeeb400d"
+        },
+        {
+          "ordinal": 12,
+          "section": "Appendix: Orders of Growth",
+          "sha256": "218782521ca73c43866aba21600be5d617cd3d2d30d9e7a537ebd3658de4e56a"
+        }
+      ],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/3ed/index.md",
+      "edition": "3ed",
+      "kind": "preface",
+      "source_url": "https://composingprograms.com/3ed/",
+      "fetched_at": "2026-12-15T01:59:23.805121+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/3ed/",
+      "etag": "\"6af32c3a-13496\"",
+      "last_modified": "Tue, 10 Nov 2026 14:37:46 GMT",
+      "html_sha256": "f4ded852e5c9b59ec37389014f42d5d5418c18243df50cb73bd9d8a29b9541c4",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 10,
+        "code": 0,
+        "image": 0,
+        "heading": 1,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 8,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 37,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": ["Introduction"],
+      "code_exact_matches": 0,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/1/1.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/11-getting-started.html",
+      "fetched_at": "2026-12-15T02:00:24.003058+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/11-getting-started.html",
+      "etag": "\"6af32c84-6a1a\"",
+      "last_modified": "Tue, 10 Nov 2026 14:39:00 GMT",
+      "html_sha256": "46d2906d11650795f09265d0aee4d0c39c8703c8d7b01e9164ed1cbfbfa7c3c8",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 45,
+        "code": 5,
+        "image": 0,
+        "heading": 7,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 1,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 51,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "Chapter 1: Building Abstractions with Functions",
+        "1.1 Getting Started",
+        "1.1.1 Programming in Python",
+        "1.1.2 Installing Python 3",
+        "1.1.3 Interactive Sessions",
+        "1.1.4 First Example",
+        "1.1.5 Errors"
+      ],
+      "code_exact_matches": 5,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [
+        {
+          "video_id": "54-wuFsPi0w",
+          "url": "http://www.youtube.com/watch?v=54-wuFsPi0w",
+          "presentation": "link",
+          "title": null,
+          "section": "1.1.2 Installing Python 3",
+          "ordinal": 30,
+          "html_line": 215
+        },
+        {
+          "video_id": "smHuBHxJdK8",
+          "url": "http://www.youtube.com/watch?v=smHuBHxJdK8",
+          "presentation": "link",
+          "title": null,
+          "section": "1.1.2 Installing Python 3",
+          "ordinal": 31,
+          "html_line": 216
+        }
+      ],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/1/2.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/12-elements-of-programming.html",
+      "fetched_at": "2026-12-15T02:00:26.347639+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/12-elements-of-programming.html",
+      "etag": "\"6af32c84-a4c5\"",
+      "last_modified": "Tue, 10 Nov 2026 14:39:00 GMT",
+      "html_sha256": "fa835e700c212585c7df46907715477dbe6f486405f9cce188231227eac08223",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 63,
+        "code": 25,
+        "image": 4,
+        "heading": 7,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 74,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "1.2 Elements of Programming",
+        "1.2.1 Expressions",
+        "1.2.2 Call Expressions",
+        "1.2.3 Importing Library Functions",
+        "1.2.4 Names and the Environment",
+        "1.2.5 Evaluating Nested Expressions",
+        "1.2.6 The Non-Pure Print Function"
+      ],
+      "code_exact_matches": 24,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 68,
+          "section": "1.2.4 Names and the Environment",
+          "sha256": "94f6ba909732ba31765ca2e2cc9a8b5d8479ac05d5d6a21560f5a13fdd83557b"
+        }
+      ],
+      "image_exact_name_matches": 4,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [
+        {
+          "url": "https://composingprograms.com/img/call_expression.png",
+          "section": "1.2.2 Call Expressions",
+          "ordinal": 22,
+          "html_line": 214,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:10.562320+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "10820"
+          }
+        },
+        {
+          "url": "https://composingprograms.com/img/expression_tree.png",
+          "section": "1.2.5 Evaluating Nested Expressions",
+          "ordinal": 78,
+          "html_line": 427,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:18.632855+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "54534"
+          }
+        },
+        {
+          "url": "https://composingprograms.com/img/function_abs.png",
+          "section": "1.2.6 The Non-Pure Print Function",
+          "ordinal": 97,
+          "html_line": 491,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:25.649493+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "6413"
+          }
+        },
+        {
+          "url": "https://composingprograms.com/img/function_print.png",
+          "section": "1.2.6 The Non-Pure Print Function",
+          "ordinal": 102,
+          "html_line": 511,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:27.254208+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "13658"
+          }
+        }
+      ],
+      "upstream_videos": [
+        {
+          "video_id": "vguCdBIHQmI",
+          "url": "http://www.youtube.com/embed/vguCdBIHQmI",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.2.1 Expressions",
+          "ordinal": 6,
+          "html_line": 169
+        },
+        {
+          "video_id": "2SopsFYlGr4",
+          "url": "http://www.youtube.com/embed/2SopsFYlGr4",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.2.2 Call Expressions",
+          "ordinal": 16,
+          "html_line": 199
+        },
+        {
+          "video_id": "JinchX1Vn-I",
+          "url": "http://www.youtube.com/embed/JinchX1Vn-I",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.2.4 Names and the Environment",
+          "ordinal": 44,
+          "html_line": 297
+        },
+        {
+          "video_id": "jNYc5Gdwo3c",
+          "url": "http://www.youtube.com/embed/jNYc5Gdwo3c",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.2.6 The Non-Pure Print Function",
+          "ordinal": 90,
+          "html_line": 481
+        }
+      ],
+      "missing_video_ids": ["2SopsFYlGr4", "JinchX1Vn-I", "jNYc5Gdwo3c", "vguCdBIHQmI"],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/1/3.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/13-defining-new-functions.html",
+      "fetched_at": "2026-12-15T02:00:28.651590+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/13-defining-new-functions.html",
+      "etag": "\"6af32d23-1c131\"",
+      "last_modified": "Tue, 10 Nov 2026 14:41:39 GMT",
+      "html_sha256": "77a4245e235267f3b1409995ba0fb01466228d08aeeb7ed622a0459d9ee29317",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 69,
+        "code": 18,
+        "image": 0,
+        "heading": 8,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 81,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "1.3 Defining New Functions",
+        "1.3.1 Environments",
+        "1.3.2 Calling User-Defined Functions",
+        "1.3.3 Example: Calling a User-Defined Function",
+        "1.3.4 Local Names",
+        "1.3.5 Choosing Names",
+        "1.3.6 Functions as Abstractions",
+        "1.3.7 Operators"
+      ],
+      "code_exact_matches": 18,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [
+        {
+          "video_id": "j3uTRrPBrKk",
+          "url": "http://www.youtube.com/embed/j3uTRrPBrKk",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.3 Defining New Functions",
+          "ordinal": 2,
+          "html_line": 145
+        },
+        {
+          "video_id": "gyk0Qutui1s",
+          "url": "http://www.youtube.com/embed/gyk0Qutui1s",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.3.1 Environments",
+          "ordinal": 22,
+          "html_line": 226
+        },
+        {
+          "video_id": "gDsdcF1bpBs",
+          "url": "http://www.youtube.com/embed/gDsdcF1bpBs",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.3.7 Operators",
+          "ordinal": 84,
+          "html_line": 570
+        }
+      ],
+      "missing_video_ids": ["gDsdcF1bpBs", "gyk0Qutui1s", "j3uTRrPBrKk"],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/1/4.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/14-designing-functions.html",
+      "fetched_at": "2026-12-15T02:00:31.041315+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/14-designing-functions.html",
+      "etag": "\"6af32c3a-4117\"",
+      "last_modified": "Tue, 10 Nov 2026 14:37:46 GMT",
+      "html_sha256": "34e2dcec1d62f8f55059c0f951c28ccf35410d7a53b6834c473c808298432ecc",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 12,
+        "code": 4,
+        "image": 0,
+        "heading": 3,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 14,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "1.4 Designing Functions",
+        "1.4.1 Documentation",
+        "1.4.2 Default Argument Values"
+      ],
+      "code_exact_matches": 2,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 9,
+          "section": "1.4.1 Documentation",
+          "sha256": "525b5b595625becd05e6888cf38ae2494d244418cdf33b0800271ddfb4bcfe1f"
+        },
+        {
+          "ordinal": 18,
+          "section": "1.4.2 Default Argument Values",
+          "sha256": "72d23934b68cd2fc895329ca3ef935a0987dd431e68ba5c50269e55960610abb"
+        }
+      ],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [
+        {
+          "video_id": "FzbVzGnVBB4",
+          "url": "http://www.youtube.com/embed/FzbVzGnVBB4",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.4 Designing Functions",
+          "ordinal": 2,
+          "html_line": 145
+        }
+      ],
+      "missing_video_ids": ["FzbVzGnVBB4"],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/1/5.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/15-control.html",
+      "fetched_at": "2026-12-15T02:00:33.313043+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/15-control.html",
+      "etag": "\"6af32c84-df74\"",
+      "last_modified": "Tue, 10 Nov 2026 14:39:00 GMT",
+      "html_sha256": "596b5d027427b116dc7a3256a71e4523001549f1448f496c6e22c1d67245ec72",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 63,
+        "code": 19,
+        "image": 0,
+        "heading": 7,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 76,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "1.5 Control",
+        "1.5.1 Statements",
+        "1.5.2 Compound Statements",
+        "1.5.3 Defining Functions II: Local Assignment",
+        "1.5.4 Conditional Statements",
+        "1.5.5 Iteration",
+        "1.5.6 Testing"
+      ],
+      "code_exact_matches": 17,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 9,
+          "section": "1.5.1 Statements",
+          "sha256": "b410953a82705e267b93527b4987b91564b9b50c5da5169afd08c310a1d3d1a6"
+        },
+        {
+          "ordinal": 86,
+          "section": "1.5.6 Testing",
+          "sha256": "5163f33f61f39c2e863997905340a731664c9d61e3edfe8c8378ab6c5020d31e"
+        }
+      ],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [
+        {
+          "video_id": "dijoBZH44kU",
+          "url": "http://www.youtube.com/embed/dijoBZH44kU",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.5.4 Conditional Statements",
+          "ordinal": 33,
+          "html_line": 285
+        },
+        {
+          "video_id": "x23Rw591l-s",
+          "url": "http://www.youtube.com/embed/x23Rw591l-s",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.5.5 Iteration",
+          "ordinal": 58,
+          "html_line": 397
+        }
+      ],
+      "missing_video_ids": ["dijoBZH44kU", "x23Rw591l-s"],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/1/6.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/16-higher-order-functions.html",
+      "fetched_at": "2026-12-15T02:00:36.431996+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/16-higher-order-functions.html",
+      "etag": "\"6af32d27-911d3\"",
+      "last_modified": "Tue, 10 Nov 2026 14:41:43 GMT",
+      "html_sha256": "dfe25e40463062648510b1165f66df761e2ecc45df8bc06059f59232c55feb27",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 89,
+        "code": 53,
+        "image": 3,
+        "heading": 10,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 105,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "1.6 Higher-Order Functions",
+        "1.6.1 Functions as Arguments",
+        "1.6.2 Functions as General Methods",
+        "1.6.3 Defining Functions III: Nested Definitions",
+        "1.6.4 Functions as Returned Values",
+        "1.6.5 Example: Newton's Method",
+        "1.6.6 Currying",
+        "1.6.7 Lambda Expressions",
+        "1.6.8 Abstractions and First-Class Functions",
+        "1.6.9 Function Decorators"
+      ],
+      "code_exact_matches": 19,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 14,
+          "section": "1.6.1 Functions as Arguments",
+          "sha256": "9c23a8a2c5cabf0ef586b8c016352f644eae9957b98d3c909094f60dc1c99748"
+        },
+        {
+          "ordinal": 15,
+          "section": "1.6.1 Functions as Arguments",
+          "sha256": "c2f50e5377a34c3922ed50403d9c90dfd95ce38eb6f3458f714a8efc729098d2"
+        },
+        {
+          "ordinal": 17,
+          "section": "1.6.1 Functions as Arguments",
+          "sha256": "da37fb2b290c5d4d9d049fe24a2c4b54cd8c841417335c333664401c35ed3b6a"
+        },
+        {
+          "ordinal": 18,
+          "section": "1.6.1 Functions as Arguments",
+          "sha256": "a86d45b151708948d4427346dc74a3ac07779184d2888e75fbb4d93aace39a7e"
+        },
+        {
+          "ordinal": 22,
+          "section": "1.6.1 Functions as Arguments",
+          "sha256": "8091ba3d1b9d9895fbc1c65c0178238b0ced981bc1845c9d01f630f574ae1abe"
+        },
+        {
+          "ordinal": 23,
+          "section": "1.6.1 Functions as Arguments",
+          "sha256": "25ec6eccc0e47dc646d37d06f96b6e36976f81d52a0debcef3755de16f7fc204"
+        },
+        {
+          "ordinal": 29,
+          "section": "1.6.1 Functions as Arguments",
+          "sha256": "f4d86200c4f15cf128006bcf8adee155e2b1671e50504d2962c44574954c6014"
+        },
+        {
+          "ordinal": 30,
+          "section": "1.6.1 Functions as Arguments",
+          "sha256": "4a538d2e98389ec0882a78de550041d344661d9a95affec12435d95a78b0d758"
+        },
+        {
+          "ordinal": 31,
+          "section": "1.6.1 Functions as Arguments",
+          "sha256": "8efc7c0d413073f484460a7bc46ac5e641356dfd4f25e26c5f331c1dbb075d4d"
+        },
+        {
+          "ordinal": 32,
+          "section": "1.6.1 Functions as Arguments",
+          "sha256": "255e49daade52c930a3fb19071bbec65db0e88be7492c6a810450b7726d8a67a"
+        },
+        {
+          "ordinal": 36,
+          "section": "1.6.1 Functions as Arguments",
+          "sha256": "2402b6729e44f3f927db844587760254d919cfc04f43daba214030defa76b930"
+        },
+        {
+          "ordinal": 37,
+          "section": "1.6.1 Functions as Arguments",
+          "sha256": "b097f17ea1c1c982641ab91a0b64425f36dc2c6f4f4e314f08e00ab9d1efaed2"
+        },
+        {
+          "ordinal": 38,
+          "section": "1.6.1 Functions as Arguments",
+          "sha256": "d4ae869b751ab28ca420f862214eeeec6e72f226063e3c91564941792175ea35"
+        },
+        {
+          "ordinal": 51,
+          "section": "1.6.2 Functions as General Methods",
+          "sha256": "8be6e76da094c0347c86acf3edd746fc3a0cc4fd38b864db4e0b0dfdc3f74b79"
+        },
+        {
+          "ordinal": 52,
+          "section": "1.6.2 Functions as General Methods",
+          "sha256": "49edef1a72445628b532744d6444fe943e533da29f2d90a63157389ca03564b6"
+        },
+        {
+          "ordinal": 60,
+          "section": "1.6.2 Functions as General Methods",
+          "sha256": "f37cc6ff4bfe2416e262b5c2dd7d5433b68d5240225357a343e51dab9fcee34e"
+        },
+        {
+          "ordinal": 61,
+          "section": "1.6.2 Functions as General Methods",
+          "sha256": "0aaaa7c8b20b6a6f87084f3a913515e94c135bdc1ae394fc2782a8652a8098b5"
+        },
+        {
+          "ordinal": 66,
+          "section": "1.6.3 Defining Functions III: Nested Definitions",
+          "sha256": "066730c4b38813bd3e1ec2abf0f200803cd078d4c72c3ec85ea37ff0ed2d63e5"
+        },
+        {
+          "ordinal": 67,
+          "section": "1.6.3 Defining Functions III: Nested Definitions",
+          "sha256": "7cb54002cfbe9f9f8a5636deaaa51fccea20d9603d490d8736cc976dea6eec37"
+        },
+        {
+          "ordinal": 116,
+          "section": "1.6.5 Example: Newton's Method",
+          "sha256": "d86a7aff0f77ab7cc6b32814d5d0f724da4ed2dc045c685d0c904f975b27b22a"
+        },
+        {
+          "ordinal": 117,
+          "section": "1.6.5 Example: Newton's Method",
+          "sha256": "3f6d2b6cbf1713f71de88f3c0dcedff73efaa422f86117d84db42e11e82e55ad"
+        },
+        {
+          "ordinal": 119,
+          "section": "1.6.5 Example: Newton's Method",
+          "sha256": "d87d9f59aae3c0b07ce9e17f32d7539ee74701cfcc04c776b2b1a71f8c65bc11"
+        },
+        {
+          "ordinal": 120,
+          "section": "1.6.5 Example: Newton's Method",
+          "sha256": "e3c73180a20050167a80cc5651e61daf7312242f95b47df524e8b64064208beb"
+        },
+        {
+          "ordinal": 121,
+          "section": "1.6.5 Example: Newton's Method",
+          "sha256": "41c42a82dc5cac21c824f5793aa77ed63b4aaca14648ec35ef53007066c2a920"
+        },
+        {
+          "ordinal": 130,
+          "section": "1.6.6 Currying",
+          "sha256": "cc07a7db137d84040078864aec83a279e94eb2fb144793baeb54e9965bb612ff"
+        },
+        {
+          "ordinal": 131,
+          "section": "1.6.6 Currying",
+          "sha256": "32fadcaa8aebb6efe6be193b46aeb3422818412f167023c1e749539bf9fd2835"
+        },
+        {
+          "ordinal": 138,
+          "section": "1.6.6 Currying",
+          "sha256": "280e8cfa83d442710c15e48ccb69a6d3304baae2e0946233a615dd6b5ede6e08"
+        },
+        {
+          "ordinal": 139,
+          "section": "1.6.6 Currying",
+          "sha256": "28c74a0b44464527fa6b287da290e01e8000264e4aa9df734b833b6a0d90e13d"
+        },
+        {
+          "ordinal": 140,
+          "section": "1.6.6 Currying",
+          "sha256": "fb2cfd36546a7723cb9d3bbcbfaf0882b7ae8a278358ac9bc69947435829ff9b"
+        },
+        {
+          "ordinal": 175,
+          "section": "1.6.9 Function Decorators",
+          "sha256": "bfedc4c23943af92a69ceb53f5f17d22dc395fa7bc0eac6975de473b1c42e853"
+        },
+        {
+          "ordinal": 176,
+          "section": "1.6.9 Function Decorators",
+          "sha256": "bc964fb2bd47b5c8f2db71727c23b38f67a42a9e42d4a5dd2e9204a5d7180f8e"
+        },
+        {
+          "ordinal": 177,
+          "section": "1.6.9 Function Decorators",
+          "sha256": "bb3046ffe5dcb51e19a1f20bdd08277bb4144d6dc4be6ce5e697f9f2b4b72467"
+        },
+        {
+          "ordinal": 179,
+          "section": "1.6.9 Function Decorators",
+          "sha256": "3b13f75f68b8b1194a3de391710ef4dd93f170c1fb43e65403b27a8ec3e3c234"
+        },
+        {
+          "ordinal": 180,
+          "section": "1.6.9 Function Decorators",
+          "sha256": "abf9d1ed2b5dca5bdd0484e711235346f096b864e5b7ab362bf5a863940a4c3b"
+        }
+      ],
+      "image_exact_name_matches": 3,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [
+        {
+          "url": "https://composingprograms.com/img/pi_sum.png",
+          "section": "1.6.1 Functions as Arguments",
+          "ordinal": 20,
+          "html_line": 211,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:32.148129+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "4783"
+          }
+        },
+        {
+          "url": "https://composingprograms.com/img/newton.png",
+          "section": "1.6.5 Example: Newton's Method",
+          "ordinal": 103,
+          "html_line": 647,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:30.556305+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "25135"
+          }
+        },
+        {
+          "url": "https://composingprograms.com/img/curves.png",
+          "section": "1.6.5 Example: Newton's Method",
+          "ordinal": 111,
+          "html_line": 690,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:15.411516+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "35629"
+          }
+        }
+      ],
+      "upstream_videos": [
+        {
+          "video_id": "UlXvz-34Me0",
+          "url": "http://www.youtube.com/embed/UlXvz-34Me0",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.6 Higher-Order Functions",
+          "ordinal": 2,
+          "html_line": 145
+        },
+        {
+          "video_id": "71Vp90zsSds",
+          "url": "http://www.youtube.com/embed/71Vp90zsSds",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.6.2 Functions as General Methods",
+          "ordinal": 40,
+          "html_line": 313
+        },
+        {
+          "video_id": "Q9ztlG4ezVs",
+          "url": "http://www.youtube.com/embed/Q9ztlG4ezVs",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.6.4 Functions as Returned Values",
+          "ordinal": 84,
+          "html_line": 569
+        },
+        {
+          "video_id": "zJlcbEOw1VU",
+          "url": "http://www.youtube.com/embed/zJlcbEOw1VU",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.6.5 Example: Newton's Method",
+          "ordinal": 94,
+          "html_line": 619
+        },
+        {
+          "video_id": "OtNBPOKpB30",
+          "url": "http://www.youtube.com/embed/OtNBPOKpB30",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.6.5 Example: Newton's Method",
+          "ordinal": 112,
+          "html_line": 694
+        },
+        {
+          "video_id": "6HMa5hfhRVc",
+          "url": "http://www.youtube.com/embed/6HMa5hfhRVc",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.6.6 Currying",
+          "ordinal": 125,
+          "html_line": 750
+        },
+        {
+          "video_id": "vCeNq_P3akI",
+          "url": "http://www.youtube.com/embed/vCeNq_P3akI",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.6.7 Lambda Expressions",
+          "ordinal": 144,
+          "html_line": 849
+        },
+        {
+          "video_id": "bi_2gAetCiI",
+          "url": "http://www.youtube.com/embed/bi_2gAetCiI",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.6.8 Abstractions and First-Class Functions",
+          "ordinal": 163,
+          "html_line": 927
+        },
+        {
+          "video_id": "th_SlHfhlBo",
+          "url": "http://www.youtube.com/embed/th_SlHfhlBo",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.6.9 Function Decorators",
+          "ordinal": 171,
+          "html_line": 960
+        }
+      ],
+      "missing_video_ids": [
+        "6HMa5hfhRVc",
+        "71Vp90zsSds",
+        "OtNBPOKpB30",
+        "Q9ztlG4ezVs",
+        "UlXvz-34Me0",
+        "bi_2gAetCiI",
+        "th_SlHfhlBo",
+        "vCeNq_P3akI",
+        "zJlcbEOw1VU"
+      ],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/1/7.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/17-recursive-functions.html",
+      "fetched_at": "2026-12-15T02:00:39.426589+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/17-recursive-functions.html",
+      "etag": "\"6af32d20-27412\"",
+      "last_modified": "Tue, 10 Nov 2026 14:41:36 GMT",
+      "html_sha256": "0e15167e9c6c51c09c7ff3dffeee4f1732cb6716be7fbf43e1cfadca03c891e9",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 41,
+        "code": 14,
+        "image": 0,
+        "heading": 6,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 69,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "1.7 Recursive Functions",
+        "1.7.1 The Anatomy of Recursive Functions",
+        "1.7.2 Mutual Recursion",
+        "1.7.3 Printing in Recursive Functions",
+        "1.7.4 Tree Recursion",
+        "1.7.5 Example: Partitions"
+      ],
+      "code_exact_matches": 10,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 9,
+          "section": "1.7 Recursive Functions",
+          "sha256": "313e76890b8928cd31e03e4324f19110873b6d9062c50dafc3b17a604aa5cb39"
+        },
+        {
+          "ordinal": 47,
+          "section": "1.7.3 Printing in Recursive Functions",
+          "sha256": "515e05fc54dc8a4e90c8b7cb4aad909b7dfc2b00a04cada67ea54f510bf67f1c"
+        },
+        {
+          "ordinal": 54,
+          "section": "1.7.3 Printing in Recursive Functions",
+          "sha256": "b2178cbf14bb1cfea0d1bbaca0c0acac516f761673c27a165a03f8fe18f36b31"
+        },
+        {
+          "ordinal": 79,
+          "section": "1.7.5 Example: Partitions",
+          "sha256": "8761442680c978cdb3c8de30e6dbf458d366162ee60ae8979af52ef6a09c2cd3"
+        }
+      ],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [
+        {
+          "video_id": "B2_8t2jyvX0",
+          "url": "http://www.youtube.com/embed/B2_8t2jyvX0",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.7 Recursive Functions",
+          "ordinal": 2,
+          "html_line": 145
+        },
+        {
+          "video_id": "8G7a8ANMwzQ",
+          "url": "http://www.youtube.com/embed/8G7a8ANMwzQ",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.7.1 The Anatomy of Recursive Functions",
+          "ordinal": 17,
+          "html_line": 248
+        },
+        {
+          "video_id": "IhY2cNaFktw",
+          "url": "http://www.youtube.com/embed/IhY2cNaFktw",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.7.2 Mutual Recursion",
+          "ordinal": 34,
+          "html_line": 339
+        },
+        {
+          "video_id": "VYYkJ1OLXBw",
+          "url": "http://www.youtube.com/embed/VYYkJ1OLXBw",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.7.3 Printing in Recursive Functions",
+          "ordinal": 43,
+          "html_line": 389
+        },
+        {
+          "video_id": "uK3KrG8qxPg",
+          "url": "http://www.youtube.com/embed/uK3KrG8qxPg",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.7.3 Printing in Recursive Functions",
+          "ordinal": 50,
+          "html_line": 418
+        },
+        {
+          "video_id": "ls0GsJyLVLw",
+          "url": "http://www.youtube.com/embed/ls0GsJyLVLw",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.7.4 Tree Recursion",
+          "ordinal": 63,
+          "html_line": 476
+        },
+        {
+          "video_id": "DvgT4dnSMVM",
+          "url": "http://www.youtube.com/embed/DvgT4dnSMVM",
+          "presentation": "deferred_iframe",
+          "title": null,
+          "section": "1.7.5 Example: Partitions",
+          "ordinal": 70,
+          "html_line": 508
+        }
+      ],
+      "missing_video_ids": [
+        "8G7a8ANMwzQ",
+        "B2_8t2jyvX0",
+        "DvgT4dnSMVM",
+        "IhY2cNaFktw",
+        "VYYkJ1OLXBw",
+        "ls0GsJyLVLw",
+        "uK3KrG8qxPg"
+      ],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/2/1.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/21-introduction.html",
+      "fetched_at": "2026-12-15T02:00:42.082017+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/21-introduction.html",
+      "etag": "\"6af32d24-4502\"",
+      "last_modified": "Tue, 10 Nov 2026 14:41:40 GMT",
+      "html_sha256": "95dc1976b064ff5db3d81664199ed712f3fa3b4318a823f985870cc8bf44edb9",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 13,
+        "code": 7,
+        "image": 0,
+        "heading": 3,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 14,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "Chapter 2: Building Abstractions with Data",
+        "2.1 Introduction",
+        "2.1.1 Native Data Types"
+      ],
+      "code_exact_matches": 6,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 19,
+          "section": "2.1.1 Native Data Types",
+          "sha256": "568a862c2a0d4becc7493b0de2057caaf2ad8b82a4138283a3704520c11c62d6"
+        }
+      ],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/2/2.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/22-data-abstraction.html",
+      "fetched_at": "2026-12-15T02:00:44.346745+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/22-data-abstraction.html",
+      "etag": "\"6af32d1e-9876\"",
+      "last_modified": "Tue, 10 Nov 2026 14:41:34 GMT",
+      "html_sha256": "0e563f9a97e7434069a2e8437717598989e1f129ba69a508d5e4da6995ff3940",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 37,
+        "code": 22,
+        "image": 0,
+        "heading": 5,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 41,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "2.2 Data Abstraction",
+        "2.2.1 Example: Rational Numbers",
+        "2.2.2 Pairs",
+        "2.2.3 Abstraction Barriers",
+        "2.2.4 The Properties of Data"
+      ],
+      "code_exact_matches": 18,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 11,
+          "section": "2.2.1 Example: Rational Numbers",
+          "sha256": "eb9240e2f8b36d93e9a09dc77a6fc71fc15b1f5a7d55a74d83cc4bd0178e582f"
+        },
+        {
+          "ordinal": 38,
+          "section": "2.2.2 Pairs",
+          "sha256": "f7eace7c1d2780af39249b7fda8c54ac81c05b7fab1c14bf612590e9b47c108d"
+        },
+        {
+          "ordinal": 58,
+          "section": "2.2.4 The Properties of Data",
+          "sha256": "0d6cc173636a373f41aca4ed60d4e5ed57128aba0a17b92bf0e7a540c53e892a"
+        },
+        {
+          "ordinal": 59,
+          "section": "2.2.4 The Properties of Data",
+          "sha256": "48e5412d6812dbdce3bfef0e21d27c59718b4ba4d68a6816c2f8a3a096de496e"
+        }
+      ],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/2/3.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/23-sequences.html",
+      "fetched_at": "2026-12-15T02:00:46.625411+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/23-sequences.html",
+      "etag": "\"6af32c3a-29555\"",
+      "last_modified": "Tue, 10 Nov 2026 14:37:46 GMT",
+      "html_sha256": "f7b6cb1bde1edf7235e14f6e2931ddbf19517373726414b585f77ecb4e498df3",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 101,
+        "code": 81,
+        "image": 0,
+        "heading": 8,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 113,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "2.3 Sequences",
+        "2.3.1 Lists",
+        "2.3.2 Sequence Iteration",
+        "2.3.3 Sequence Processing",
+        "2.3.4 Sequence Abstraction",
+        "2.3.5 Strings",
+        "2.3.6 Trees",
+        "2.3.7 Linked Lists"
+      ],
+      "code_exact_matches": 61,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 16,
+          "section": "2.3.2 Sequence Iteration",
+          "sha256": "a995ba8a630e63d50eacfeb0292e9bdf4c1ec5a0fc7ddc247298567b5a342639"
+        },
+        {
+          "ordinal": 19,
+          "section": "2.3.2 Sequence Iteration",
+          "sha256": "157dca59cd6a7ab8e11da413f731cff3d259884e78bb67dadb4ec75ef7b7659e"
+        },
+        {
+          "ordinal": 35,
+          "section": "2.3.2 Sequence Iteration",
+          "sha256": "cb2d765be4256134e1217639904dcfe7ed46a683942b4ecffd3b8671f89fba3a"
+        },
+        {
+          "ordinal": 59,
+          "section": "2.3.3 Sequence Processing",
+          "sha256": "0d8cf1ac1eedce7ba149e20108dc35a4a3e5416045f7279800c0e0b878c253c6"
+        },
+        {
+          "ordinal": 111,
+          "section": "2.3.5 Strings",
+          "sha256": "6acc357c864df368e2db9ad63fa1870cec37d63a2a5ae5fd93597a1e08c848b6"
+        },
+        {
+          "ordinal": 138,
+          "section": "2.3.6 Trees",
+          "sha256": "41d63b08e5edfcf0052a6d7857b076c8d03775e58b30102e1adf19005d81f90b"
+        },
+        {
+          "ordinal": 144,
+          "section": "2.3.6 Trees",
+          "sha256": "518c50027f060027e992cc349552065c74317132e5a525851cb8f6128fabcce3"
+        },
+        {
+          "ordinal": 150,
+          "section": "2.3.7 Linked Lists",
+          "sha256": "c063a015644793a9b342dc8b86b0d96091d5bb11cfedbc83fc532022bee16a81"
+        },
+        {
+          "ordinal": 151,
+          "section": "2.3.7 Linked Lists",
+          "sha256": "2d7fe82cf9d517770569070a33edbcc90e8310ef77a1f7840a259c24d235b27b"
+        },
+        {
+          "ordinal": 152,
+          "section": "2.3.7 Linked Lists",
+          "sha256": "dd87e001619ef4afb2378b985643fddf45bc9b05c0a75e7f66210ad4449bee53"
+        },
+        {
+          "ordinal": 153,
+          "section": "2.3.7 Linked Lists",
+          "sha256": "21f2da40aa2a3e2f8a76b4914a0bc054dac90bb4ce0553ce99af59c7c4ad0a1b"
+        },
+        {
+          "ordinal": 159,
+          "section": "2.3.7 Linked Lists",
+          "sha256": "50fe2de5e40d08eda8e572b3d539463c11f76ee259bb88201d1e17322cda1325"
+        },
+        {
+          "ordinal": 160,
+          "section": "2.3.7 Linked Lists",
+          "sha256": "e79eaa42fa2872cd558a1f2cdc9bd8b1bb2e3296414bf3430cc73a984722969e"
+        },
+        {
+          "ordinal": 170,
+          "section": "2.3.7 Linked Lists",
+          "sha256": "4407c35c2beb8e6e58ed64ce68be8a640c966b8a284c8c7c39b6481f7d92ab0f"
+        },
+        {
+          "ordinal": 171,
+          "section": "2.3.7 Linked Lists",
+          "sha256": "9cccf1a158c5a3d55f75c0ca6dca8776eff61cebcb4d76be06504ea5fcf7b3f1"
+        },
+        {
+          "ordinal": 175,
+          "section": "2.3.7 Linked Lists",
+          "sha256": "212ff47b55a4df2b306f484b54e1594dadd5b999fafea6d1ab79feabc83fc7fa"
+        },
+        {
+          "ordinal": 177,
+          "section": "2.3.7 Linked Lists",
+          "sha256": "39c6986ff613c0beed7c503ce94847cbf2f572c9ea15664fa20075732b6b603b"
+        },
+        {
+          "ordinal": 179,
+          "section": "2.3.7 Linked Lists",
+          "sha256": "5db388f7c67fa7742b11873ca43e853bff33aa5dbc2e46d392c0a77a36a5ee4a"
+        },
+        {
+          "ordinal": 181,
+          "section": "2.3.7 Linked Lists",
+          "sha256": "d6db2644815293a1f99164f5bea5d86aeb1b9bda5c02cd5ebba2e4913dcdb936"
+        },
+        {
+          "ordinal": 187,
+          "section": "2.3.7 Linked Lists",
+          "sha256": "3c8b7ce44d9ac5db626ca27946265d11dfa7475763a085e0736dc48caf15f5c3"
+        }
+      ],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/2/4.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/24-mutable-data.html",
+      "fetched_at": "2026-12-15T02:00:49.100145+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/24-mutable-data.html",
+      "etag": "\"6af32d22-471fa\"",
+      "last_modified": "Tue, 10 Nov 2026 14:41:38 GMT",
+      "html_sha256": "7a66af669941b362b4201e5c516206942311edd36abd3b93e0b02c211210cfc8",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 145,
+        "code": 53,
+        "image": 1,
+        "heading": 10,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 155,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "2.4 Mutable Data",
+        "2.4.1 The Object Metaphor",
+        "2.4.2 Sequence Objects",
+        "2.4.3 Dictionaries",
+        "2.4.4 Local State",
+        "2.4.5 The Benefits of Non-Local Assignment",
+        "2.4.6 The Cost of Non-Local Assignment",
+        "2.4.7 Implementing Lists and Dictionaries",
+        "2.4.8 Dispatch Dictionaries",
+        "2.4.9 Propagating Constraints"
+      ],
+      "code_exact_matches": 32,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 28,
+          "section": "2.4.2 Sequence Objects",
+          "sha256": "1ea8f31789751d1a3136be615f6880ac941e9adb8b6d28b7aa16085991563891"
+        },
+        {
+          "ordinal": 30,
+          "section": "2.4.2 Sequence Objects",
+          "sha256": "5dc8472e1156f3686c8e2034287a64d0121f1f5a7391038558129db43d14833f"
+        },
+        {
+          "ordinal": 32,
+          "section": "2.4.2 Sequence Objects",
+          "sha256": "9413bde12e4ac39c4d6784ddd4097bb70fa364378de3e1d5ca497b409eaee4fd"
+        },
+        {
+          "ordinal": 34,
+          "section": "2.4.2 Sequence Objects",
+          "sha256": "9ab9b32c0ee0d86ce1c3c43261525d8d266a5cf8009d604e4322dd6c71316a23"
+        },
+        {
+          "ordinal": 38,
+          "section": "2.4.2 Sequence Objects",
+          "sha256": "39dd8b4a46b6ebf6bf555a2964bcb873cdd69fd141d3564a11197032cee23118"
+        },
+        {
+          "ordinal": 41,
+          "section": "2.4.2 Sequence Objects",
+          "sha256": "ac6b1fca4cb796524d45a0d3fd3c440ed63472dcfaa3ac17f28c7e9f82ac11af"
+        },
+        {
+          "ordinal": 45,
+          "section": "2.4.2 Sequence Objects",
+          "sha256": "2453192ce77bf0b319516a0525b7527ac6f8dd89081fe1c32066c699a6c57923"
+        },
+        {
+          "ordinal": 47,
+          "section": "2.4.2 Sequence Objects",
+          "sha256": "da1617d70243db2bbaf0ccc5ca9ad7f9ea39908f308f0520ab44951ebe2eaade"
+        },
+        {
+          "ordinal": 62,
+          "section": "2.4.2 Sequence Objects",
+          "sha256": "a211eb544c83fdaf392ed199e56ee8fe5468837dbaae02e651dbbf2d8acd1017"
+        },
+        {
+          "ordinal": 75,
+          "section": "2.4.3 Dictionaries",
+          "sha256": "d8314afc5335883ed6912e9757609ba1a5f5eb0cb0aaf78d1012ce6a4bd32770"
+        },
+        {
+          "ordinal": 97,
+          "section": "2.4.4 Local State",
+          "sha256": "3a4b83423b53847006adfba567646a4d81d363b54c6c2c0bf49cc978f079b3d9"
+        },
+        {
+          "ordinal": 132,
+          "section": "2.4.7 Implementing Lists and Dictionaries",
+          "sha256": "9497c62481a91a6a6e74a94c943e2428922076d4905c8eed91edba5ad501026a"
+        },
+        {
+          "ordinal": 134,
+          "section": "2.4.7 Implementing Lists and Dictionaries",
+          "sha256": "670e3990a909d6ba27883e5de28f0a48bd1a0ca28b0aaff757cf7019070116a6"
+        },
+        {
+          "ordinal": 144,
+          "section": "2.4.7 Implementing Lists and Dictionaries",
+          "sha256": "580d437fdaeaff9c5bd4ad115e3341ec0de1b3006a6bca196bff4a0d72ec0e98"
+        },
+        {
+          "ordinal": 171,
+          "section": "2.4.9 Propagating Constraints",
+          "sha256": "02d4b06079627054c3439f5b171961700b42be8767065100667b0e298361953d"
+        },
+        {
+          "ordinal": 190,
+          "section": "2.4.9 Propagating Constraints",
+          "sha256": "863013257280ba43403c6490ff29d4973a479c4430033f6513c4722e0e52d572"
+        },
+        {
+          "ordinal": 192,
+          "section": "2.4.9 Propagating Constraints",
+          "sha256": "f13b04b81153ab72a40a2f2427d5191c2c35258f585289fd7b47140be3f31f13"
+        },
+        {
+          "ordinal": 197,
+          "section": "2.4.9 Propagating Constraints",
+          "sha256": "eb998111eed9e4045378ebf9151e3d5f36e31481d7720f12d88fdfb47e7edfac"
+        },
+        {
+          "ordinal": 199,
+          "section": "2.4.9 Propagating Constraints",
+          "sha256": "c04555fdeff80ca0e79105f1a537de536ec51cfa71658f98a309681c2d886aa4"
+        },
+        {
+          "ordinal": 203,
+          "section": "2.4.9 Propagating Constraints",
+          "sha256": "8b2ac0c58f6ac8472d75d3a49c20d054277390f7f0e20f0b4b3ca65fb257ac97"
+        },
+        {
+          "ordinal": 206,
+          "section": "2.4.9 Propagating Constraints",
+          "sha256": "483703541c328e4d06d6bd202322d571abffcb3d4d93efc77850fc21678efb25"
+        }
+      ],
+      "image_exact_name_matches": 1,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [
+        {
+          "url": "https://composingprograms.com/img/constraints.png",
+          "section": "2.4.9 Propagating Constraints",
+          "ordinal": 165,
+          "html_line": 1061,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:13.808359+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "22064"
+          }
+        }
+      ],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/2/5.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/25-object-oriented-programming.html",
+      "fetched_at": "2026-12-15T02:00:51.676784+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/25-object-oriented-programming.html",
+      "etag": "\"6af32c3a-10f35\"",
+      "last_modified": "Tue, 10 Nov 2026 14:37:46 GMT",
+      "html_sha256": "11dd35dc4bc3483f399e8ab03ff6c773fc7f75aff1054535f98e4d10fc33212e",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 90,
+        "code": 38,
+        "image": 1,
+        "heading": 9,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 96,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "2.5 Object-Oriented Programming",
+        "2.5.1 Objects and Classes",
+        "2.5.2 Defining Classes",
+        "2.5.3 Message Passing and Dot Expressions",
+        "2.5.4 Class Attributes",
+        "2.5.5 Inheritance",
+        "2.5.6 Using Inheritance",
+        "2.5.7 Multiple Inheritance",
+        "2.5.8 The Role of Objects"
+      ],
+      "code_exact_matches": 29,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 15,
+          "section": "2.5.1 Objects and Classes",
+          "sha256": "49e5a72d1f0d00f93cc50bc41b644f749e9998da37bf5e583b6a5a68d537e039"
+        },
+        {
+          "ordinal": 62,
+          "section": "2.5.3 Message Passing and Dot Expressions",
+          "sha256": "925db2ab6b4cb294d7bae7d7425ee89c9ee81972b6a4214b234f9127192236ca"
+        },
+        {
+          "ordinal": 69,
+          "section": "2.5.4 Class Attributes",
+          "sha256": "949789dcb4a4c23e116aa6f63b6f14e7d6e300be2772f08f74be61addfae08b5"
+        },
+        {
+          "ordinal": 87,
+          "section": "2.5.4 Class Attributes",
+          "sha256": "411ba84e1fbd6a6bcca8ac9ae89beca0faa4a47e1350cfb8f67a30bd970a1b2c"
+        },
+        {
+          "ordinal": 91,
+          "section": "2.5.5 Inheritance",
+          "sha256": "c7f338c6df61f68f692b0af5e6963fccfbb3ab1a6c783b8c49b772be2ea79062"
+        },
+        {
+          "ordinal": 97,
+          "section": "2.5.6 Using Inheritance",
+          "sha256": "ecff4c42c58f8061e265bf40df01cdd3c10d8078910c756264fb79950cec331a"
+        },
+        {
+          "ordinal": 99,
+          "section": "2.5.6 Using Inheritance",
+          "sha256": "0f8646e67cd61c6228a204b3e66930517ff87c76a97b1abbbaecf6a284e4d3da"
+        },
+        {
+          "ordinal": 119,
+          "section": "2.5.7 Multiple Inheritance",
+          "sha256": "e237fbd39d7547111771515c69297997c769f62208d36d78f8ceeef9c15fadd4"
+        },
+        {
+          "ordinal": 121,
+          "section": "2.5.7 Multiple Inheritance",
+          "sha256": "324d2bce0f4457bdfd06bc95e2cc3e2d9a9243355bf21014ce88602a99250a87"
+        }
+      ],
+      "image_exact_name_matches": 1,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [
+        {
+          "url": "https://composingprograms.com/img/multiple_inheritance.png",
+          "section": "2.5.7 Multiple Inheritance",
+          "ordinal": 125,
+          "html_line": 756,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:28.887656+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "25276"
+          }
+        }
+      ],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/2/6.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/26-implementing-classes-and-objects.html",
+      "fetched_at": "2026-12-15T02:00:54.132564+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/26-implementing-classes-and-objects.html",
+      "etag": "\"6af32c3a-8c6b\"",
+      "last_modified": "Tue, 10 Nov 2026 14:37:46 GMT",
+      "html_sha256": "8d8ccef16768940a8de44bfa3adf457db532af6f919e85be31470839512d334c",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 26,
+        "code": 12,
+        "image": 0,
+        "heading": 4,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 25,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "2.6 Implementing Classes and Objects",
+        "2.6.1 Instances",
+        "2.6.2 Classes",
+        "2.6.3 Using Implemented Objects"
+      ],
+      "code_exact_matches": 6,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 9,
+          "section": "2.6.1 Instances",
+          "sha256": "5e0b6b578df32298b2cdceff541bff97ba629041f377476029fc9d56aa1c5ce3"
+        },
+        {
+          "ordinal": 12,
+          "section": "2.6.1 Instances",
+          "sha256": "5d117daee073c331da44320fd2403a30815a00797c1f5bcdd0d5bd21bd3b98ae"
+        },
+        {
+          "ordinal": 16,
+          "section": "2.6.2 Classes",
+          "sha256": "843ba0e618fbac49ea062869f182294ceb2460c214d310af6e74638420395f05"
+        },
+        {
+          "ordinal": 19,
+          "section": "2.6.2 Classes",
+          "sha256": "a77d8f5ff5f9348037405a90fa4fa5fa2a9356224f7c3f9549b00c0ea0564e2b"
+        },
+        {
+          "ordinal": 25,
+          "section": "2.6.3 Using Implemented Objects",
+          "sha256": "0646c709b193204df813fe74e9abf72b3ffec0c87703746c6e1a9a8210393b29"
+        },
+        {
+          "ordinal": 36,
+          "section": "2.6.3 Using Implemented Objects",
+          "sha256": "70d3ec2b86000680286adeef676f302c67b0d2a344a1c16e214250fc412e8ad7"
+        }
+      ],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/2/7.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/27-object-abstraction.html",
+      "fetched_at": "2026-12-15T02:00:56.497620+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/27-object-abstraction.html",
+      "etag": "\"6af32c3a-13ffc\"",
+      "last_modified": "Tue, 10 Nov 2026 14:37:46 GMT",
+      "html_sha256": "4a9e2b968a8f36b5114637ba243c39596785baed5ba7533ffb5ce274d0aca6b3",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 73,
+        "code": 37,
+        "image": 0,
+        "heading": 5,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 75,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "2.7 Object Abstraction",
+        "2.7.1 String Conversion",
+        "2.7.2 Special Methods",
+        "2.7.3 Multiple Representations",
+        "2.7.4 Generic Functions"
+      ],
+      "code_exact_matches": 34,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 8,
+          "section": "2.7.1 String Conversion",
+          "sha256": "1ee81f811c9a7a243c344eae1b414c6510ba9e6a42f01face01d127b2e966049"
+        },
+        {
+          "ordinal": 80,
+          "section": "2.7.4 Generic Functions",
+          "sha256": "67e27fc9f5c6a30daedc814acf11c3d5414cc961f9542720ad95a88055559f89"
+        },
+        {
+          "ordinal": 88,
+          "section": "2.7.4 Generic Functions",
+          "sha256": "ff661df895f17f9bc2a6d2b97d4eed1a882ef3d611583c3f4c7e2b295e452bc3"
+        }
+      ],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/2/8.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/28-efficiency.html",
+      "fetched_at": "2026-12-15T02:00:58.887145+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/28-efficiency.html",
+      "etag": "\"6af32d24-1c212\"",
+      "last_modified": "Tue, 10 Nov 2026 14:41:40 GMT",
+      "html_sha256": "4feee057bd7408b13a413a39c6d51b60ee1fe403056afb09ea75cfbaab5428c9",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 52,
+        "code": 17,
+        "image": 2,
+        "heading": 6,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 55,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "2.8 Efficiency",
+        "2.8.1 Measuring Efficiency",
+        "2.8.2 Memoization",
+        "2.8.3 Orders of Growth",
+        "2.8.4 Example: Exponentiation",
+        "2.8.5 Growth Categories"
+      ],
+      "code_exact_matches": 17,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 2,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [
+        {
+          "url": "https://composingprograms.com/img/fib.png",
+          "section": "2.8.1 Measuring Efficiency",
+          "ordinal": 9,
+          "html_line": 185,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:22.444934+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "84956"
+          }
+        },
+        {
+          "url": "https://composingprograms.com/img/fib_memo.png",
+          "section": "2.8.2 Memoization",
+          "ordinal": 27,
+          "html_line": 307,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:24.049708+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "118059"
+          }
+        }
+      ],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/2/9.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/29-recursive-objects.html",
+      "fetched_at": "2026-12-15T02:01:01.456801+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/29-recursive-objects.html",
+      "etag": "\"6af32d1d-12ff9\"",
+      "last_modified": "Tue, 10 Nov 2026 14:41:33 GMT",
+      "html_sha256": "3f58db2ffb86f5aa1d941714d71ac58bdced2985cdface2ec199431dad286a5e",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 48,
+        "code": 38,
+        "image": 1,
+        "heading": 4,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 54,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "2.9 Recursive Objects",
+        "2.9.1 Linked List Class",
+        "2.9.2 Tree Class",
+        "2.9.3 Sets"
+      ],
+      "code_exact_matches": 28,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 6,
+          "section": "2.9.1 Linked List Class",
+          "sha256": "9a75c46262adb9e051ed4798e025764d5be95864489a51c7a6da9f6682ada4a8"
+        },
+        {
+          "ordinal": 11,
+          "section": "2.9.1 Linked List Class",
+          "sha256": "803af66d70fb92f8bfec0c29c974bed5e3f88433a2eb1227504857636e078be1"
+        },
+        {
+          "ordinal": 31,
+          "section": "2.9.1 Linked List Class",
+          "sha256": "62fa8f65659bbe393bb6eb83fad962c797e5b9575b5f74ef97af8a28932e3035"
+        },
+        {
+          "ordinal": 44,
+          "section": "2.9.2 Tree Class",
+          "sha256": "3f0b9e11601a92db8fbade5872ceea531ca73cef3916e8130f973961404e6ec3"
+        },
+        {
+          "ordinal": 60,
+          "section": "2.9.3 Sets",
+          "sha256": "4b087c4e0a44c20eaec97e8aca3847af94f709cf1cc020e16f23189af8dd1759"
+        },
+        {
+          "ordinal": 63,
+          "section": "2.9.3 Sets",
+          "sha256": "ef902648160e67d34e350a62910452985d52eb5fc77fefea6e6e85913f45f962"
+        },
+        {
+          "ordinal": 66,
+          "section": "2.9.3 Sets",
+          "sha256": "0448688801bad890c02296a54b731c74fcf8387c0cbae62c1f40e9b3693b052f"
+        },
+        {
+          "ordinal": 67,
+          "section": "2.9.3 Sets",
+          "sha256": "b6b2e44174f2b87d5c56b953773d3010ca1f907f4d61f1e40790a851b1c14ca5"
+        },
+        {
+          "ordinal": 69,
+          "section": "2.9.3 Sets",
+          "sha256": "2c9122f0623aeb9cef76f01c2b4781902a70023e0ade01da648d3faf35389c3d"
+        },
+        {
+          "ordinal": 79,
+          "section": "2.9.3 Sets",
+          "sha256": "f382b1a6b77d6ed86402acc72fa5480b60ce311765cb85196c167012a2d99732"
+        }
+      ],
+      "image_exact_name_matches": 1,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [
+        {
+          "url": "https://composingprograms.com/img/set_trees.png",
+          "section": "2.9.3 Sets",
+          "ordinal": 83,
+          "html_line": 643,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:33.753756+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "4443"
+          }
+        }
+      ],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/3/1.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/31-introduction.html",
+      "fetched_at": "2026-12-15T02:01:03.785398+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/31-introduction.html",
+      "etag": "\"6af32c83-24dc\"",
+      "last_modified": "Tue, 10 Nov 2026 14:38:59 GMT",
+      "html_sha256": "87648e7dc6170bf196d4327d23cd1a926124655536fefd99c18e877f1f3b78a3",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 7,
+        "code": 0,
+        "image": 0,
+        "heading": 3,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 6,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "Chapter 3: Interpreting Computer Programs",
+        "3.1 Introduction",
+        "3.1.1 Programming Languages"
+      ],
+      "code_exact_matches": 0,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/3/2.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/32-functional-programming.html",
+      "fetched_at": "2026-12-15T02:01:06.465534+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/32-functional-programming.html",
+      "etag": "\"6af32d1d-6a17\"",
+      "last_modified": "Tue, 10 Nov 2026 14:41:33 GMT",
+      "html_sha256": "83ebc602a42544d8d1b1d8e87a653e5587d75de84f19a2acb605669063e05e04",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 34,
+        "code": 44,
+        "image": 2,
+        "heading": 6,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 38,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "3.2 Functional Programming",
+        "3.2.1 Expressions",
+        "3.2.2 Definitions",
+        "3.2.3 Compound values",
+        "3.2.4 Symbolic Data",
+        "3.2.5 Turtle graphics"
+      ],
+      "code_exact_matches": 44,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 2,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [
+        {
+          "url": "https://composingprograms.com/img/star.png",
+          "section": "3.2.5 Turtle graphics",
+          "ordinal": 83,
+          "html_line": 466,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:36.993979+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "12437"
+          }
+        },
+        {
+          "url": "https://composingprograms.com/img/sier.png",
+          "section": "3.2.5 Turtle graphics",
+          "ordinal": 90,
+          "html_line": 508,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:35.347375+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "19561"
+          }
+        }
+      ],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/3/3.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/33-exceptions.html",
+      "fetched_at": "2026-12-15T02:01:08.750022+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/33-exceptions.html",
+      "etag": "\"6af32d1e-5d6b\"",
+      "last_modified": "Tue, 10 Nov 2026 14:41:34 GMT",
+      "html_sha256": "949e2ceed273b6ba5acfabb0ad17235bcc57d9e3bad714941d382b53ade4ea04",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 19,
+        "code": 10,
+        "image": 0,
+        "heading": 2,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 19,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": ["3.3 Exceptions", "3.3.1 Exception Objects"],
+      "code_exact_matches": 8,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 7,
+          "section": "3.3 Exceptions",
+          "sha256": "38ac97673146da65b0d1a70b4b04ce3453f55d6ef965d8a381ec0123609ec450"
+        },
+        {
+          "ordinal": 15,
+          "section": "3.3 Exceptions",
+          "sha256": "20d02de8bd576dfee76da8742d2b34e71178ec2f302692e82757e5d256e12840"
+        }
+      ],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/3/4.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/34-interpreters-for-languages-with-combination.html",
+      "fetched_at": "2026-12-15T02:01:11.139134+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/34-interpreters-for-languages-with-combination.html",
+      "etag": "\"6af32c83-9bf3\"",
+      "last_modified": "Tue, 10 Nov 2026 14:38:59 GMT",
+      "html_sha256": "9a5a16d374afaebbb4bb909da97b2e90d0181c3184dc7727776cddda0d9fe752",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 40,
+        "code": 16,
+        "image": 0,
+        "heading": 5,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 39,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "3.4 Interpreters for Languages with Combination",
+        "3.4.1 A Scheme-Syntax Calculator",
+        "3.4.2 Expression Trees",
+        "3.4.3 Parsing Expressions",
+        "3.4.4 Calculator Evaluation"
+      ],
+      "code_exact_matches": 12,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 48,
+          "section": "3.4.4 Calculator Evaluation",
+          "sha256": "d9e5ac5d64b40c601afedc0df3ba805d43f40c998c73d177c8544ccf015724ba"
+        },
+        {
+          "ordinal": 51,
+          "section": "3.4.4 Calculator Evaluation",
+          "sha256": "19eb5ce3513520304b78920dad69cb2f28383dcc019f9b9b50138420f551f89f"
+        },
+        {
+          "ordinal": 59,
+          "section": "3.4.4 Calculator Evaluation",
+          "sha256": "9f512e8ba79d87dd1a3dd709d226757610b20544bc473dabc412190f6072d471"
+        },
+        {
+          "ordinal": 63,
+          "section": "3.4.4 Calculator Evaluation",
+          "sha256": "d604f7a11acaf7c3c4b1fa96599fed8b7c5398ba4a82b18e34422c1ca25f8928"
+        }
+      ],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/3/5.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/35-interpreters-for-languages-with-abstraction.html",
+      "fetched_at": "2026-12-15T02:01:13.527680+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/35-interpreters-for-languages-with-abstraction.html",
+      "etag": "\"6af32d1d-5b89\"",
+      "last_modified": "Tue, 10 Nov 2026 14:41:33 GMT",
+      "html_sha256": "2f9c50bc723a6a6f0e9defe6de81b93b0aa5507ee2f070c6ca6309352427ae29",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 25,
+        "code": 8,
+        "image": 1,
+        "heading": 4,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 30,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "3.5 Interpreters for Languages with Abstraction",
+        "3.5.1 Structure",
+        "3.5.2 Environments",
+        "3.5.3 Data as Programs"
+      ],
+      "code_exact_matches": 7,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 15,
+          "section": "3.5.1 Structure",
+          "sha256": "371783507b3918eab2cc541c6a294bffde2d5dfd532d107719dfc52f8aff9514"
+        }
+      ],
+      "image_exact_name_matches": 1,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [
+        {
+          "url": "https://composingprograms.com/img/factorial_machine.png",
+          "section": "3.5.3 Data as Programs",
+          "ordinal": 34,
+          "html_line": 275,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:20.290246+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "20175"
+          }
+        }
+      ],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/4/1.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/41-introduction.html",
+      "fetched_at": "2026-12-15T02:01:15.806053+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/41-introduction.html",
+      "etag": "\"6af32d21-283a\"",
+      "last_modified": "Tue, 10 Nov 2026 14:41:37 GMT",
+      "html_sha256": "92b05dce23adb60f4ef6370937e56b6ccd8020c4592ef4fb57c7959dd2f52c68",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 3,
+        "code": 0,
+        "image": 0,
+        "heading": 2,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 2,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": ["Chapter 4: Data Processing", "4.1 Introduction"],
+      "code_exact_matches": 0,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/4/2.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/42-implicit-sequences.html",
+      "fetched_at": "2026-12-15T02:01:18.201031+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/42-implicit-sequences.html",
+      "etag": "\"6af32c3a-139d5\"",
+      "last_modified": "Tue, 10 Nov 2026 14:37:46 GMT",
+      "html_sha256": "642e107a9849117dbf3ae2b6e8e7ac0a6b187ca293ebf2836f175c430458b93a",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 69,
+        "code": 39,
+        "image": 0,
+        "heading": 11,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 72,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "4.2 Implicit Sequences",
+        "4.2.1 Iterators",
+        "4.2.2 Iterables",
+        "4.2.3 Built-in Iterators",
+        "4.2.4 For Statements",
+        "4.2.5 Generators and Yield Statements",
+        "4.2.6 Iterable Interface",
+        "4.2.7 Creating Iterables with Yield",
+        "4.2.8 Iterator Interface",
+        "4.2.9 Streams",
+        "4.2.10 Python Streams"
+      ],
+      "code_exact_matches": 31,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 9,
+          "section": "4.2.1 Iterators",
+          "sha256": "f82df60044bbd05ee8d2c276bca89b00319134b80026bff29fb5e3bebd7af8ff"
+        },
+        {
+          "ordinal": 13,
+          "section": "4.2.1 Iterators",
+          "sha256": "36f9051f7e7f3e16a022989f6075c7778d2cbd2c6f0d8898f1291afac6374974"
+        },
+        {
+          "ordinal": 17,
+          "section": "4.2.1 Iterators",
+          "sha256": "3911b7083ebbaf59d521c283c989c86c403fe2fd098db5ab12eb248dedb783b1"
+        },
+        {
+          "ordinal": 24,
+          "section": "4.2.2 Iterables",
+          "sha256": "4cfafcb32fe9ea4fd7d1f0222b0f3364924719e4a15015234893ac02b6c17ed6"
+        },
+        {
+          "ordinal": 26,
+          "section": "4.2.2 Iterables",
+          "sha256": "ba9627e40164f07268d123d3ac220cec606da4b8a5e7a886e0e8e8142dce5abb"
+        },
+        {
+          "ordinal": 30,
+          "section": "4.2.3 Built-in Iterators",
+          "sha256": "38dda49e3cdb5c76cc997a03bc5cf69a23c98e9217f6d717f160908f8aee1dda"
+        },
+        {
+          "ordinal": 75,
+          "section": "4.2.8 Iterator Interface",
+          "sha256": "6a8118b745bf26fc78ff764f519c77b4f6da9c8dd8e1fd3d887e13e1e21a9a7a"
+        },
+        {
+          "ordinal": 87,
+          "section": "4.2.10 Python Streams",
+          "sha256": "2eef50dda60fba0da194cf24b56c7e4bdb9476c97b30531a7d0a8ec8f775b518"
+        }
+      ],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/4/3.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/43-declarative-programming.html",
+      "fetched_at": "2026-12-15T02:01:20.517528+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/43-declarative-programming.html",
+      "etag": "\"6af32c83-13884\"",
+      "last_modified": "Tue, 10 Nov 2026 14:38:59 GMT",
+      "html_sha256": "7dc46f4a6bd8da6646d43b91b951b12b6c1e2942645624290916c36439f7b1c7",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 61,
+        "code": 37,
+        "image": 0,
+        "heading": 7,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 61,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "4.3 Declarative Programming",
+        "4.3.1 Tables",
+        "4.3.2 Select Statements",
+        "4.3.3 Joins",
+        "4.3.4 Interpreting SQL",
+        "4.3.5 Recursive Select Statements",
+        "4.3.6 Aggregation and Grouping"
+      ],
+      "code_exact_matches": 34,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 59,
+          "section": "4.3.4 Interpreting SQL",
+          "sha256": "7f7764c0ef79f9a85cd168c9ce61ed6f8753601b37ef94e9ee666acdbb748aac"
+        },
+        {
+          "ordinal": 62,
+          "section": "4.3.4 Interpreting SQL",
+          "sha256": "b5214217489eddf7d6d120b4a9ee105154aad20a1ffc426c6c55b3c67c55dc18"
+        },
+        {
+          "ordinal": 66,
+          "section": "4.3.4 Interpreting SQL",
+          "sha256": "6f2a4a6599368f8df48a8d9a7cb1318b1fb02fe70d2da10d7058b26de8b48628"
+        }
+      ],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/4/4.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/44-logic-programming.html",
+      "fetched_at": "2026-12-15T02:01:22.892117+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/44-logic-programming.html",
+      "etag": "\"6af32c3a-5b44\"",
+      "last_modified": "Tue, 10 Nov 2026 14:37:46 GMT",
+      "html_sha256": "9974de7e83e15a7eea7cef6ad2f9e2afa8b84a914f3d39a426e4a06ff9eb4132",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 30,
+        "code": 25,
+        "image": 0,
+        "heading": 3,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 29,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "4.4 Logic Programming",
+        "4.4.1 Facts and Queries",
+        "4.4.2 Recursive Facts"
+      ],
+      "code_exact_matches": 24,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 40,
+          "section": "4.4.2 Recursive Facts",
+          "sha256": "8c9f1632f2a19bd18e0a8ad21e3237c14bfea9aed87e5bb3e528dcd511cf7037"
+        }
+      ],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/4/5.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/45-unification.html",
+      "fetched_at": "2026-12-15T02:01:25.252671+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/45-unification.html",
+      "etag": "\"6af32c85-91b9\"",
+      "last_modified": "Tue, 10 Nov 2026 14:39:01 GMT",
+      "html_sha256": "8cf1db07e81b947c675b326a7dda65975d03142ddd88988a5ec08ca789af0022",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 27,
+        "code": 10,
+        "image": 0,
+        "heading": 6,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 35,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "4.5 Unification",
+        "4.5.1 Pattern Matching",
+        "4.5.2 Representing Facts and Queries",
+        "4.5.3 The Unification Algorithm",
+        "4.5.4 Proofs",
+        "4.5.5 Search"
+      ],
+      "code_exact_matches": 6,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 26,
+          "section": "4.5.3 The Unification Algorithm",
+          "sha256": "7fc3300f3fec348ab420ee3b5c7554372dd66832af342279c3fa654600afce39"
+        },
+        {
+          "ordinal": 30,
+          "section": "4.5.4 Proofs",
+          "sha256": "6a78119a8e50d0098080599f9423194cb550685c68b955b8586052c551ca4f87"
+        },
+        {
+          "ordinal": 36,
+          "section": "4.5.5 Search",
+          "sha256": "7f6b62f578b21bf63be002c4e1e6dffa6d3de0bceae6c5a282b13c91bd06d4bb"
+        },
+        {
+          "ordinal": 42,
+          "section": "4.5.5 Search",
+          "sha256": "13f7aee33e5d75868bbd07a0945d8e0e4ca910890c5d9d6e5e087dd76eb265be"
+        }
+      ],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/4/6.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/46-distributed-computing.html",
+      "fetched_at": "2026-12-15T02:01:27.520335+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/46-distributed-computing.html",
+      "etag": "\"6af32d23-6201\"",
+      "last_modified": "Tue, 10 Nov 2026 14:41:39 GMT",
+      "html_sha256": "55119e98c3ba46dc7f188fdf15455df876582181d7f2308d3375d62027cc0b08",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 34,
+        "code": 5,
+        "image": 1,
+        "heading": 4,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 37,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "4.6 Distributed Computing",
+        "4.6.1 Messages",
+        "4.6.2 Client/Server Architecture",
+        "4.6.3 Peer-to-Peer Systems"
+      ],
+      "code_exact_matches": 5,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 1,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [
+        {
+          "url": "https://composingprograms.com/img/clientserver.png",
+          "section": "4.6.2 Client/Server Architecture",
+          "ordinal": 18,
+          "html_line": 222,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:12.166067+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "6366"
+          }
+        }
+      ],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/4/7.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/47-distributed-data-processing.html",
+      "fetched_at": "2026-12-15T02:01:29.751402+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/47-distributed-data-processing.html",
+      "etag": "\"6af32d21-5332\"",
+      "last_modified": "Tue, 10 Nov 2026 14:41:37 GMT",
+      "html_sha256": "e91ab3666341185cb810030df63a6c3ac7554ac7eb240844fea7d6d7b2f2b360",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 29,
+        "code": 11,
+        "image": 0,
+        "heading": 4,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 33,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "4.7 Distributed Data Processing",
+        "4.7.1 MapReduce",
+        "4.7.2 Local Implementation",
+        "4.7.3 Distributed Implementation"
+      ],
+      "code_exact_matches": 9,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 14,
+          "section": "4.7.1 MapReduce",
+          "sha256": "fb76b3835f9bd009c224fce8adf74e209390802b3f3beff8e3f8538ead7e66f8"
+        },
+        {
+          "ordinal": 31,
+          "section": "4.7.2 Local Implementation",
+          "sha256": "1d19a29f2a013a7766966c877f845dd702cd76a54f50658800330dbba65af6dd"
+        }
+      ],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/classic/4/8.md",
+      "edition": "classic",
+      "kind": "body",
+      "source_url": "https://www.composingprograms.com/pages/48-parallel-computing.html",
+      "fetched_at": "2026-12-15T02:01:32.006940+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/48-parallel-computing.html",
+      "etag": "\"6af32c84-965b\"",
+      "last_modified": "Tue, 10 Nov 2026 14:39:00 GMT",
+      "html_sha256": "5d228192f1ee22d360edb90f3dc63d171ea315612a05ee11855faa88716b0219",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 56,
+        "code": 15,
+        "image": 1,
+        "heading": 10,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 57,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "4.8 Parallel Computing",
+        "4.8.1 Parallelism in Python",
+        "4.8.2 The Problem with Shared State",
+        "4.8.3 When No Synchronization is Necessary",
+        "4.8.4 Synchronized Data Structures",
+        "4.8.5 Locks",
+        "4.8.6 Barriers",
+        "4.8.7 Message Passing",
+        "4.8.8 Synchronization Pitfalls",
+        "4.8.9 Conclusion"
+      ],
+      "code_exact_matches": 6,
+      "upstream_nonmatching_code_candidates": [
+        {
+          "ordinal": 15,
+          "section": "4.8.1 Parallelism in Python",
+          "sha256": "932a5161a3a7d987687a96d4fae75a322a94b4d12de474596e4620596b8a58fe"
+        },
+        {
+          "ordinal": 16,
+          "section": "4.8.1 Parallelism in Python",
+          "sha256": "156808705d16feb085a02e8f9fb8f160f86957ba2bed6c2cc737dc29b863cfe3"
+        },
+        {
+          "ordinal": 17,
+          "section": "4.8.1 Parallelism in Python",
+          "sha256": "ab4fbd211bbfdb91b64cdb27e2b7442f9422595542d0a62fe85fc74293a9a86a"
+        },
+        {
+          "ordinal": 22,
+          "section": "4.8.1 Parallelism in Python",
+          "sha256": "c3ddf6ef70f946810e1c35bcd68744587049dc6c4f6d3967f4bbf0f8cf997fb0"
+        },
+        {
+          "ordinal": 23,
+          "section": "4.8.1 Parallelism in Python",
+          "sha256": "9b390271b26ac11c21eb04f3faeb5523f7e96e789363c8dc7c91d7e966ad42fe"
+        },
+        {
+          "ordinal": 24,
+          "section": "4.8.1 Parallelism in Python",
+          "sha256": "f870caa88541b9a6183732ef90075051bb09f710dd53e8582d9d27d209bb012a"
+        },
+        {
+          "ordinal": 28,
+          "section": "4.8.2 The Problem with Shared State",
+          "sha256": "c9fd4c66ac67119cedc22a746c59f67d0b35098ada4df9a1abdfdff73d8819bf"
+        },
+        {
+          "ordinal": 62,
+          "section": "4.8.6 Barriers",
+          "sha256": "79d68b67f978e2fbdcc5596c5185705f2ca0ecc8ba74293caf496e48b3c7620f"
+        },
+        {
+          "ordinal": 71,
+          "section": "4.8.7 Message Passing",
+          "sha256": "03dc71a866147a1ddc87680508683ff346e2a72770c591e57b4bc976fdd28501"
+        }
+      ],
+      "image_exact_name_matches": 1,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [
+        {
+          "url": "https://composingprograms.com/img/deadlock.png",
+          "section": "4.8.8 Synchronization Pitfalls",
+          "ordinal": 83,
+          "html_line": 579,
+          "head_check": {
+            "method": "HEAD",
+            "checked_at": "2026-12-15T02:06:17.010035+00:00",
+            "status": 200,
+            "content_type": "image/png",
+            "content_length": "5647"
+          }
+        }
+      ],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    },
+    {
+      "local_path": "docs/index.md",
+      "edition": "classic",
+      "kind": "preface",
+      "source_url": "https://composingprograms.com/pages/",
+      "fetched_at": "2026-12-15T02:00:22.370831+00:00",
+      "status": 200,
+      "effective_url": "https://composingprograms.com/pages/",
+      "etag": "\"6af32c85-12bf\"",
+      "last_modified": "Tue, 10 Nov 2026 14:39:01 GMT",
+      "html_sha256": "f861c463043e16c8ff577bf3deeda7cad48a5dc659c3e409c9b479fcb48da80d",
+      "previous_html_sha256": null,
+      "comparison": "signals_only",
+      "upstream_counts": {
+        "paragraph": 2,
+        "code": 0,
+        "image": 0,
+        "heading": 4,
+        "myst_notebook_block": 0
+      },
+      "paragraph_exact_matches": 0,
+      "paragraph_review_basis": "Same-language normalized exact matches only; translation and layout affect counts.",
+      "local_paragraph_count": 6,
+      "upstream_nonmatching_paragraph_candidates": [],
+      "upstream_headings": [
+        "Chapter 1: Building Abstractions with Functions",
+        "Chapter 2: Building Abstractions with Data",
+        "Chapter 3: Interpreting Computer Programs",
+        "Chapter 4: Data Processing"
+      ],
+      "code_exact_matches": 0,
+      "upstream_nonmatching_code_candidates": [],
+      "image_exact_name_matches": 0,
+      "upstream_image_name_candidates": [],
+      "upstream_images": [],
+      "upstream_videos": [],
+      "missing_video_ids": [],
+      "unresolved_upstream_links": [],
+      "upstream_html_image_bytes": "not_fetched"
+    }
+  ]
+}

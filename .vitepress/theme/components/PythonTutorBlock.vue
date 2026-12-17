@@ -67,11 +67,15 @@ const props = withDefaults(
     step?: number
     height?: number
     cumulative?: boolean
+    originalTraceKey?: string
+    showOutput?: boolean
+    showAllFrameLabels?: boolean
   }>(),
   {
     step: 0,
     height: 420,
     cumulative: true,
+    showAllFrameLabels: true,
   },
 )
 
@@ -93,7 +97,7 @@ let pendingRaf: number | null = null
 const codeHash = computed(() => hashTutorCode(props.code))
 const trace = computed<TutorTrace | null>(() => {
   if (!traces.value) return null
-  return traces.value[codeHash.value] ?? null
+  return traces.value[props.originalTraceKey ?? codeHash.value] ?? null
 })
 
 const totalSteps = computed(() => trace.value?.steps.length ?? 0)
@@ -550,6 +554,20 @@ onMounted(() => {
   window.addEventListener('resize', scheduleArrowUpdate, { passive: true })
   attachResizeObserver()
 
+  if (props.originalTraceKey) {
+    void import('../../data/classic-en-traces.json')
+      .then((module) => {
+        traces.value = module.default as unknown as TutorTraceMap
+      })
+      .catch(() => {
+        traces.value = null
+      })
+      .finally(() => {
+        tracesLoaded.value = true
+      })
+    return
+  }
+
   if (cachedTraces) {
     traces.value = cachedTraces
     tracesLoaded.value = true
@@ -594,6 +612,10 @@ onUnmounted(() => {
         在 Python Tutor 打开 ↗
       </a>
     </div>
+
+    <pre v-if="showOutput && currentStep?.stdout" aria-label="Program output">{{
+      currentStep.stdout
+    }}</pre>
 
     <iframe
       v-if="showFallbackIframe"
@@ -772,7 +794,9 @@ onUnmounted(() => {
               }"
             >
               <div class="pytutor-frame-card__header">
-                <span class="pytutor-frame-card__title">{{ formatFrameLabel(frame) }}</span>
+                <span class="pytutor-frame-card__title">{{
+                  showAllFrameLabels || frame.id === 0 ? formatFrameLabel(frame) : frame.name
+                }}</span>
                 <span v-if="getParentLabel(frame.parentId)" class="pytutor-parent-tag">
                   {{ getParentLabel(frame.parentId) }}
                 </span>

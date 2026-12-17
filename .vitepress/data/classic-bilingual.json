@@ -1,0 +1,384 @@
+[
+  {
+    "id": "1.1",
+    "title": "1.1 Getting Started",
+    "zh": "/1/1",
+    "en": "/en/1/1",
+    "shared": [
+      "section-1-1",
+      "section-1-1-1",
+      "section-1-1-2",
+      "section-1-1-3",
+      "section-1-1-4",
+      "section-1-1-5",
+      "addition-python-install",
+      "addition-vscode"
+    ]
+  },
+  {
+    "id": "1.2",
+    "title": "1.2 Elements of Programming",
+    "zh": "/1/2",
+    "en": "/en/1/2",
+    "shared": [
+      "section-1-2",
+      "section-1-2-1",
+      "section-1-2-2",
+      "section-1-2-3",
+      "section-1-2-4",
+      "section-1-2-5",
+      "section-1-2-6"
+    ]
+  },
+  {
+    "id": "1.3",
+    "title": "1.3 Defining New Functions",
+    "zh": "/1/3",
+    "en": "/en/1/3",
+    "shared": [
+      "section-1-3",
+      "section-1-3-1",
+      "section-1-3-2",
+      "section-1-3-3",
+      "section-1-3-4",
+      "section-1-3-5",
+      "section-1-3-6",
+      "section-1-3-7"
+    ]
+  },
+  {
+    "id": "1.4",
+    "title": "1.4 Designing Functions",
+    "zh": "/1/4",
+    "en": "/en/1/4",
+    "shared": ["section-1-4", "section-1-4-1", "section-1-4-2"]
+  },
+  {
+    "id": "1.5",
+    "title": "1.5 Control",
+    "zh": "/1/5",
+    "en": "/en/1/5",
+    "shared": [
+      "section-1-5",
+      "section-1-5-1",
+      "section-1-5-2",
+      "section-1-5-3",
+      "section-1-5-4",
+      "section-1-5-5",
+      "section-1-5-6",
+      "addition-ai-assisted"
+    ]
+  },
+  {
+    "id": "1.6",
+    "title": "1.6 Higher-Order Functions",
+    "zh": "/1/6",
+    "en": "/en/1/6",
+    "shared": [
+      "section-1-6",
+      "section-1-6-1",
+      "section-1-6-2",
+      "section-1-6-3",
+      "section-1-6-4",
+      "section-1-6-5",
+      "section-1-6-6",
+      "section-1-6-7",
+      "section-1-6-8",
+      "section-1-6-9"
+    ]
+  },
+  {
+    "id": "1.7",
+    "title": "1.7 Recursive Functions",
+    "zh": "/1/7",
+    "en": "/en/1/7",
+    "shared": [
+      "section-1-7",
+      "section-1-7-1",
+      "section-1-7-2",
+      "section-1-7-3",
+      "section-1-7-4",
+      "section-1-7-5",
+      "addition-functions-reference"
+    ]
+  },
+  {
+    "id": "2.1",
+    "title": "2.1 Introduction",
+    "zh": "/2/1",
+    "en": "/en/2/1",
+    "shared": [
+      "section-2-1",
+      "section-2-1-1",
+      "addition-type-inspection",
+      "addition-type-coercion",
+      "addition-type-hints"
+    ]
+  },
+  {
+    "id": "2.2",
+    "title": "2.2 Data Abstraction",
+    "zh": "/2/2",
+    "en": "/en/2/2",
+    "shared": ["section-2-2", "section-2-2-1", "section-2-2-2", "section-2-2-3", "section-2-2-4"]
+  },
+  {
+    "id": "2.3",
+    "title": "2.3 Sequences",
+    "zh": "/2/3",
+    "en": "/en/2/3",
+    "shared": [
+      "section-2-3",
+      "section-2-3-1",
+      "section-2-3-2",
+      "section-2-3-3",
+      "section-2-3-4",
+      "section-2-3-5",
+      "section-2-3-6",
+      "section-2-3-7",
+      "addition-perfect-number-erratum"
+    ]
+  },
+  {
+    "id": "2.4",
+    "title": "2.4 Mutable Data",
+    "zh": "/2/4",
+    "en": "/en/2/4",
+    "shared": [
+      "section-2-4",
+      "section-2-4-1",
+      "section-2-4-2",
+      "section-2-4-3",
+      "section-2-4-4",
+      "section-2-4-5",
+      "section-2-4-6",
+      "section-2-4-7",
+      "section-2-4-8",
+      "section-2-4-9",
+      "addition-hog-state-passing"
+    ]
+  },
+  {
+    "id": "2.5",
+    "title": "2.5 Object-Oriented Programming",
+    "zh": "/2/5",
+    "en": "/en/2/5",
+    "shared": [
+      "section-2-5",
+      "section-2-5-1",
+      "section-2-5-2",
+      "section-2-5-3",
+      "section-2-5-4",
+      "section-2-5-5",
+      "section-2-5-6",
+      "section-2-5-7",
+      "section-2-5-8",
+      "addition-data-classes"
+    ]
+  },
+  {
+    "id": "2.6",
+    "title": "2.6 Implementing Classes and Objects",
+    "zh": "/2/6",
+    "en": "/en/2/6",
+    "shared": ["section-2-6", "section-2-6-1", "section-2-6-2", "section-2-6-3"]
+  },
+  {
+    "id": "2.7",
+    "title": "2.7 Object Abstraction",
+    "zh": "/2/7",
+    "en": "/en/2/7",
+    "shared": ["section-2-7", "section-2-7-1", "section-2-7-2", "section-2-7-3", "section-2-7-4"]
+  },
+  {
+    "id": "2.8",
+    "title": "2.8 Efficiency",
+    "zh": "/2/8",
+    "en": "/en/2/8",
+    "shared": [
+      "section-2-8",
+      "section-2-8-1",
+      "section-2-8-2",
+      "section-2-8-3",
+      "section-2-8-4",
+      "section-2-8-5",
+      "addition-theta-threshold",
+      "addition-growth-experiment"
+    ]
+  },
+  {
+    "id": "2.9",
+    "title": "2.9 Recursive Objects",
+    "zh": "/2/9",
+    "en": "/en/2/9",
+    "shared": ["section-2-9", "section-2-9-1", "section-2-9-2", "section-2-9-3"]
+  },
+  {
+    "id": "3.1",
+    "title": "3.1 Introduction",
+    "zh": "/3/1",
+    "en": "/en/3/1",
+    "shared": ["section-3-1", "section-3-1-1"]
+  },
+  {
+    "id": "3.2",
+    "title": "3.2 Functional Programming",
+    "zh": "/3/2",
+    "en": "/en/3/2",
+    "shared": [
+      "section-3-2",
+      "section-3-2-1",
+      "section-3-2-2",
+      "section-3-2-3",
+      "section-3-2-4",
+      "section-3-2-5"
+    ]
+  },
+  {
+    "id": "3.3",
+    "title": "3.3 Exceptions",
+    "zh": "/3/3",
+    "en": "/en/3/3",
+    "shared": ["section-3-3", "section-3-3-1"]
+  },
+  {
+    "id": "3.4",
+    "title": "3.4 Interpreters for Languages with Combination",
+    "zh": "/3/4",
+    "en": "/en/3/4",
+    "shared": ["section-3-4", "section-3-4-1", "section-3-4-2", "section-3-4-3", "section-3-4-4"]
+  },
+  {
+    "id": "3.5",
+    "title": "3.5 Interpreters for Languages with Abstraction",
+    "zh": "/3/5",
+    "en": "/en/3/5",
+    "shared": [
+      "section-3-5",
+      "section-3-5-1",
+      "section-3-5-2",
+      "section-3-5-3",
+      "addition-gleam-appendix-link",
+      "addition-animator"
+    ]
+  },
+  {
+    "id": "4.1",
+    "title": "4.1 Introduction",
+    "zh": "/4/1",
+    "en": "/en/4/1",
+    "shared": ["section-4-1"]
+  },
+  {
+    "id": "4.2",
+    "title": "4.2 Implicit Sequences",
+    "zh": "/4/2",
+    "en": "/en/4/2",
+    "shared": [
+      "section-4-2",
+      "section-4-2-1",
+      "section-4-2-2",
+      "section-4-2-3",
+      "section-4-2-4",
+      "section-4-2-5",
+      "section-4-2-6",
+      "section-4-2-7",
+      "section-4-2-8",
+      "section-4-2-9",
+      "section-4-2-10",
+      "addition-iterators-todo",
+      "addition-recursive-generators",
+      "addition-streams-todo"
+    ]
+  },
+  {
+    "id": "4.3",
+    "title": "4.3 Declarative Programming",
+    "zh": "/4/3",
+    "en": "/en/4/3",
+    "shared": [
+      "section-4-3",
+      "section-4-3-1",
+      "section-4-3-2",
+      "section-4-3-3",
+      "section-4-3-4",
+      "section-4-3-5",
+      "section-4-3-6"
+    ]
+  },
+  {
+    "id": "4.4",
+    "title": "4.4 Logic Programming",
+    "zh": "/4/4",
+    "en": "/en/4/4",
+    "shared": ["section-4-4", "section-4-4-1", "section-4-4-2"]
+  },
+  {
+    "id": "4.5",
+    "title": "4.5 Unification",
+    "zh": "/4/5",
+    "en": "/en/4/5",
+    "shared": [
+      "section-4-5",
+      "section-4-5-1",
+      "section-4-5-2",
+      "section-4-5-3",
+      "section-4-5-4",
+      "section-4-5-5"
+    ]
+  },
+  {
+    "id": "4.6",
+    "title": "4.6 Distributed Computing",
+    "zh": "/4/6",
+    "en": "/en/4/6",
+    "shared": [
+      "section-4-6",
+      "section-4-6-1",
+      "section-4-6-2",
+      "section-4-6-3",
+      "addition-application-design"
+    ]
+  },
+  {
+    "id": "4.7",
+    "title": "4.7 Distributed Data Processing",
+    "zh": "/4/7",
+    "en": "/en/4/7",
+    "shared": ["section-4-7", "section-4-7-1", "section-4-7-2", "section-4-7-3"]
+  },
+  {
+    "id": "4.8",
+    "title": "4.8 Parallel Computing",
+    "zh": "/4/8",
+    "en": "/en/4/8",
+    "shared": [
+      "section-4-8",
+      "section-4-8-1",
+      "section-4-8-2",
+      "section-4-8-3",
+      "section-4-8-4",
+      "section-4-8-5",
+      "section-4-8-6",
+      "section-4-8-7",
+      "section-4-8-8",
+      "section-4-8-9",
+      "addition-lock-ownership"
+    ]
+  },
+  {
+    "id": "gleam",
+    "title": "Optional Appendix: Gleam",
+    "zh": "/appendices/gleam",
+    "en": "/en/appendices/gleam",
+    "shared": [
+      "addition-gleam-tour-intro",
+      "addition-static-typing",
+      "addition-pattern-matching",
+      "addition-algebraic-data-types",
+      "addition-value-errors",
+      "addition-gleam-functions-reference",
+      "addition-gleam-data-reference"
+    ]
+  }
+]

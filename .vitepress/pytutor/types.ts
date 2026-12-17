@@ -24,6 +24,7 @@ export interface TutorStep {
   frames: TutorFrame[]
   heap: Record<string, TutorHeapObject>
   exception?: { type: string; message: string }
+  stdout?: string
 }
 
 export interface TutorTrace {

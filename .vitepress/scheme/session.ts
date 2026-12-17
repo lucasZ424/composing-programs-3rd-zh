@@ -3,6 +3,7 @@ import { extractExecutableSource } from './parse'
 
 export type SchemeBlockHandle = {
   index: number
+  prerequisiteIndices?: number[]
   getSource: () => string
   setOutput: (text: string, isError?: boolean) => void
   setRunning: (running: boolean) => void
@@ -83,6 +84,23 @@ export class SchemeSessionRegistry {
     page.session.reset()
     for (const block of [...page.blocks.values()].sort(byIndex)) {
       block.setRunning(true)
+      if (block.prerequisiteIndices) {
+        page.session.reset()
+        const dependencies = new Set<number>()
+        const visit = (index: number) => {
+          if (index === block.index || dependencies.has(index)) return
+          dependencies.add(index)
+          page.blocks.get(index)?.prerequisiteIndices?.forEach(visit)
+        }
+        block.prerequisiteIndices.forEach(visit)
+        const prerequisites = [...dependencies]
+          .map((index) => page.blocks.get(index))
+          .filter((item) => item !== undefined)
+          .sort(byIndex)
+        for (const item of prerequisites) {
+          page.session.run(extractExecutableSource(item.getSource()))
+        }
+      }
       const result = page.session.run(extractExecutableSource(block.getSource()))
       block.setOutput(formatSchemeOutput(result), Boolean(result.error))
       block.setRunning(false)

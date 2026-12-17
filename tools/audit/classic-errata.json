@@ -1,0 +1,38 @@
+{
+  "2.3": [
+    {
+      "issue": "A41-10",
+      "before": "(1 is typically considered to be a perfect number as well, but it does not qualify under our definition of <code class=\"docutils literal\">divisors</code>.)",
+      "after": "The result below is the actual output of the original code."
+    },
+    {
+      "issue": "A41-10",
+      "before": "<span class=\"go\">[6, 28, 496]</span>&#10;</pre></div>",
+      "after": "<span class=\"go\">[1, 6, 28, 496]</span>&#10;</pre></div><div data-classic-addition=\"perfect-number-erratum\"></div>"
+    },
+    {
+      "issue": "A41-10",
+      "before": "We can find perfect numbers using these higher-order functions as well.",
+      "after": "We can find perfect numbers using these higher-order functions as well. In the original implementation below, <code>divisors_of(1)</code> returns <code>[1]</code>, so <code>sum_of_divisors(1)</code> is <code>1</code> and <code>perfect(1)</code> returns <code>True</code>. The output of <code>keep_if</code> therefore includes <code>1</code> for the same boundary reason."
+    }
+  ],
+  "2.8": [
+    {
+      "issue": "A41-11",
+      "before": "then the steps required is always smaller than <span class=\"rawlatex\">$k_2 \\cdot \\sqrt&#123;n}$</span>. Our argument is complete.</p>",
+      "after": "the strict upper estimate applies for sufficiently large inputs.</p><div data-classic-addition=\"theta-threshold\"></div>"
+    }
+  ],
+  "4.8": [
+    {
+      "issue": "A41-12",
+      "before": "after which no other thread may acquire it until it is <em>released</em> by the thread that previously acquired it.",
+      "after": "after which no acquisition of the primitive lock can succeed until it is <em>released</em>."
+    },
+    {
+      "issue": "A41-12",
+      "before": "wait until it is released.</p>",
+      "after": "wait until it is released.</p><div data-classic-addition=\"lock-ownership\"></div>"
+    }
+  ]
+}

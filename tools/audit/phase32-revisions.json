@@ -1,0 +1,65 @@
+[
+  {
+    "id": "type-coercion",
+    "locale": "zh",
+    "prefix": "将一种类型",
+    "before": "将一种类型的值转换为另一种类型的等价值，这个过程称为**类型转换**（type coercion）。在某些情况下，一种原生类型的值可以转换为另一种类型。所有值都可以转换为 `str`。只包含数字的字符串可以转换为 `float`；如果它采用整数写法，也可以转换为 `int`。要进行转换，可以像调用函数一样调用目标类型，并将待转换的值作为参数。",
+    "editor_note": false
+  },
+  {
+    "id": "type-hints",
+    "locale": "zh",
+    "prefix": "大多数函数",
+    "before": "大多数函数都是为处理特定类型的值而设计的。可以给函数的形式参数（实参所绑定的名称）标注预期类型，也可以在 `->` 后标注返回值的类型。在 Python 中，这些标注称为**类型注解**（type hints）。下例将形式参数 `x` 和返回值都标注为 `int`。",
+    "editor_note": false
+  },
+  {
+    "id": "hog-state-passing",
+    "locale": "zh",
+    "prefix": "[Hog Two Ways]",
+    "before": "[Hog Two Ways](https://composingprograms.com/3ed/dice-example) 将 Python Hog 游戏中的可变骰子函数改写为显式处理和传递状态的版本。前面的取款示例由闭包在两次调用之间保存余额；显式传递状态的骰子由调用者传入状态，并和掷骰结果一起取回下一状态。",
+    "editor_note": false
+  },
+  {
+    "id": "growth-experiment",
+    "locale": "en",
+    "prefix": "**Nested processes.**",
+    "before": "**Nested processes.** When an inner computational process is repeated for each step of an outer process, the time required by the entire process is proportional to the product of the number of steps in the outer and inner processes. For example, the function `overlap` below counts the pairs of an item in list `a` and an item in list `b` that are equal.",
+    "editor_note": true
+  },
+  {
+    "id": "growth-experiment",
+    "locale": "zh",
+    "prefix": "**嵌套过程**。",
+    "before": "**嵌套过程**。如果外层过程的每一步都要执行一次内层过程，总耗时与两层过程的步数之积成正比。下面的 `overlap` 函数计算相等的元素对数，其中一个元素取自列表 `a`，另一个取自列表 `b`。",
+    "editor_note": true
+  },
+  {
+    "id": "recursive-generators",
+    "locale": "en",
+    "prefix": "**Yielding from an iterable.**",
+    "before": "**Yielding from an iterable.** A `yield from` statement yields all items in an iterable. It is equivalent to iterating over the iterable and yielding each one. The following two implementations of `range_twice` are equivalent.",
+    "editor_note": true
+  },
+  {
+    "id": "recursive-generators",
+    "locale": "zh",
+    "prefix": "**从可迭代对象产出元素**。",
+    "before": "**从可迭代对象产出元素**。`yield from` 语句产出一个可迭代对象中的所有元素，效果等同于遍历该对象并逐项执行 `yield`。下列两种 `range_twice` 的实现等价。",
+    "editor_note": true
+  },
+  {
+    "id": "recursive-generators",
+    "locale": "en",
+    "prefix": "The `partitions_gen` function",
+    "before": "The `partitions_gen` function is both shorter and more efficient. Even when all partitions are needed, the generator function is more efficient because it does not copy the contents of shorter lists into longer lists (which is done in `partitions` using the expression `with_m + without_m`). However, the main efficiency advantage arises when only a subset of the partitions are needed. Instead of creating every possible partition, `partitions_gen` only creates the partitions needed.",
+    "editor_note": true
+  },
+  {
+    "id": "recursive-generators",
+    "locale": "zh",
+    "prefix": "`partitions_gen` 更短",
+    "before": "`partitions_gen` 更短，也更高效。即使需要全部分拆，生成器函数也更高效，因为它不会把短列表的内容复制到长列表中；`partitions` 中的 `with_m + without_m` 则会进行这样的复制。不过，主要的效率优势体现在只需要一部分分拆时：`partitions_gen` 只生成所需的结果。",
+    "editor_note": true
+  }
+]

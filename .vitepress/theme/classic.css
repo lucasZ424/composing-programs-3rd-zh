@@ -1,0 +1,51 @@
+.classic-location {
+  scroll-margin-top: calc(var(--vp-nav-height) + var(--vp-local-nav-height, 0px) + 56px);
+}
+
+.vp-doc .classic-addition > .classic-addition-source {
+  margin: 1.25rem 0 0.15rem;
+  font-size: 0.8em;
+}
+
+.vp-doc .classic-addition-source + h3 {
+  margin-top: 0;
+}
+
+.classic-source img {
+  max-width: 100%;
+  height: auto;
+}
+
+.classic-source .classic-code {
+  overflow: auto;
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+  background: var(--vp-code-block-bg);
+  font-family: var(--vp-font-family-mono);
+  font-size: var(--vp-code-font-size);
+  line-height: 1.6;
+}
+
+.classic-source .classic-code :is(.k, .kn, .kd, .ow) {
+  color: var(--cp-code-keyword);
+}
+
+.classic-source .classic-code :is(.c, .c1, .cm, .gp) {
+  color: var(--cp-code-comment);
+}
+
+.classic-source .classic-code :is(.s, .s1, .s2, .sd) {
+  color: var(--cp-code-string);
+}
+
+.classic-source .classic-code :is(.mi, .mf, .kc) {
+  color: var(--cp-code-number);
+}
+
+.classic-source footer {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--vp-c-divider);
+  color: var(--vp-c-text-2);
+  font-size: 0.875rem;
+}

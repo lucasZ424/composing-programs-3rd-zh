@@ -13,6 +13,4 @@
 
 ## 贡献者列表
 
-<a href="https://github.com/csfive/composing-programs-zh/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=csfive/composing-programs-zh" alt="贡献者列表" />
-</a>
+[查看上游译者和贡献者](https://github.com/csfive/composing-programs-zh/graphs/contributors)。

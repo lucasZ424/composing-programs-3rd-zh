@@ -12,6 +12,7 @@ import type { SchemeBlockHandle } from '../../scheme/session'
 const props = defineProps<{
   index: number
   code: string
+  prerequisiteIndices?: number[]
 }>()
 
 const session = useSchemePageSession()
@@ -52,7 +53,13 @@ const setEditable = (editable: boolean) => {
   view?.dispatch({ effects: readOnly.reconfigure(EditorState.readOnly.of(!editable)) })
 }
 
-const handle: SchemeBlockHandle = { index: props.index, getSource, setOutput, setRunning }
+const handle: SchemeBlockHandle = {
+  index: props.index,
+  prerequisiteIndices: props.prerequisiteIndices,
+  getSource,
+  setOutput,
+  setRunning,
+}
 
 const editorExtensions = () => [
   keymap.of([...defaultKeymap]),

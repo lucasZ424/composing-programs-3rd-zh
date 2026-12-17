@@ -17,7 +17,7 @@ To try out examples as you read more, use the [Gleam Playground](https://playgro
 
 This section gives an overview of Gleam functions. For a more comprehensive description of Gleam functions, read each section of this appendix on [Gleam functions and control](/3ed/gleam-functions-and-control). This appendix is a subset of the full [Gleam language tour](https://tour.gleam.run), which also covers features of the language that do not appear in this text.
 
-Each Gleam function definition appears in a `.gleam` [module](/3ed/gleam-functions-and-control#modules) file such as this [`examples.gleam`](https://composingprograms.com/3ed/examples/functional-programming/examples.gleam) which contains all of the examples from this section. [Functions](/3ed/gleam-functions-and-control#functions) are introduced using `fn` and can be marked `pub` to indicate that they are _public_, which means that they can be imported by other modules. Comments in Gleam begin with `//` and docstrings for functions begin with `///`.
+Each Gleam function definition appears in a `.gleam` [module](/en/appendices/gleam#addition-gleam-tour-intro) file such as this [`examples.gleam`](https://composingprograms.com/3ed/examples/functional-programming/examples.gleam) which contains all of the examples from this section. [Functions](/en/appendices/gleam#addition-gleam-tour-intro) are introduced using `fn` and can be marked `pub` to indicate that they are _public_, which means that they can be imported by other modules. Comments in Gleam begin with `//` and docstrings for functions begin with `///`.
 
 ```gleam
 /// Triple an integer
@@ -26,13 +26,13 @@ pub fn triple(x: Int) -> Int {
 }
 ```
 
-As with Python type hints, each formal parameter and the return value can be [annotated with a type](/3ed/gleam-functions-and-control#type-annotations). Specific types are always capitalized, and `Int` is Gleam’s built-in [integer type](/3ed/gleam-functions-and-control#ints).
+As with Python type hints, each formal parameter and the return value can be [annotated with a type](/en/appendices/gleam#addition-static-typing). Specific types are always capitalized, and `Int` is Gleam’s built-in [integer type](https://tour.gleam.run/basics/ints/).
 
 Unlike Python, there is no `return` keyword or equivalent statement. Instead, function bodies end with an expression that determines the return value.
 
-Also unlike Python, this `triple` function can only be called on an `Int` value and must return an `Int`. A Gleam program cannot run without first confirming that all implicit and explicit [type annotations are respected](/3ed/gleam-functions-and-control#type-checking).
+Also unlike Python, this `triple` function can only be called on an `Int` value and must return an `Int`. A Gleam program cannot run without first confirming that all implicit and explicit [type annotations are respected](/en/appendices/gleam#addition-static-typing).
 
-**Let.** A [`let`](/3ed/gleam-functions-and-control#assignments) binds a name to the value of an expression, much like Python’s assignment statement.
+**Let.** A [`let`](https://tour.gleam.run/basics/assignments/) binds a name to the value of an expression, much like Python’s assignment statement.
 
 ```gleam
 /// Sum the squares of x and y.
@@ -43,7 +43,7 @@ pub fn sum_squares(x: Int, y: Int) -> Int {
 }
 ```
 
-**Blocks.** Gleam uses braces to create [_blocks_](/3ed/gleam-functions-and-control#blocks) of code, which end in an expression that provides the value of the block.
+**Blocks.** Gleam uses braces to create [_blocks_](/en/appendices/gleam#addition-gleam-tour-intro) of code, which end in an expression that provides the value of the block.
 
 ```gleam
 /// Compute a*x*x + b*x + c
@@ -107,7 +107,7 @@ pub fn combine(x: Int, y: Int, z: Int, f: fn(Int, Int) -> Int) -> Int {
 }
 ```
 
-[Anonymous functions](/3ed/gleam-functions-and-control#anonymous-functions) also use the `fn` keyword and behave similarly to Python’s `lambda` expressions. For example, `fn(x, y) { x + y }` defines a function that adds two integers. The `twelve` function uses `combine` to add 3, 4, and 5.
+[Anonymous functions](https://tour.gleam.run/functions/anonymous-functions/) also use the `fn` keyword and behave similarly to Python’s `lambda` expressions. For example, `fn(x, y) { x + y }` defines a function that adds two integers. The `twelve` function uses `combine` to add 3, 4, and 5.
 
 ```gleam
 /// 3 + 4 + 5
@@ -128,7 +128,7 @@ pub fn three() -> Int {
 }
 ```
 
-**Generic functions.** A lowercase type name is used to express that the same type appears multiple times in a function’s signature but can be any type, which makes the function [generic](/3ed/gleam-functions-and-control#generic-functions). For example, this `twice` function can take any function that takes and returns the same type. The name `t` refers to that type each time it appears. It returns a value of that same type. It can be used on functions that take and return integers or strings.
+**Generic functions.** A lowercase type name is used to express that the same type appears multiple times in a function’s signature but can be any type, which makes the function [generic](/en/appendices/gleam#addition-static-typing). For example, this `twice` function can take any function that takes and returns the same type. The name `t` refers to that type each time it appears. It returns a value of that same type. It can be used on functions that take and return integers or strings.
 
 ```gleam
 /// Call a function f twice on x.
@@ -148,9 +148,9 @@ pub fn test_twice() {
 
 ### Control
 
-A means of control in a programming language determines what expressions are evaluated and when. Defining and calling functions is the most common way to control the flow of execution of a program, and some sort of `if` statement or expression, called a _conditional_, is the second most common means of control. Gleam has the [`case` expression](/3ed/gleam-functions-and-control#case-expressions), which matches the value of a header expression against patterns and evaluates to the value of one of several alternatives: the one for the first pattern that matches the value of the header expression.
+A means of control in a programming language determines what expressions are evaluated and when. Defining and calling functions is the most common way to control the flow of execution of a program, and some sort of `if` statement or expression, called a _conditional_, is the second most common means of control. Gleam has the [`case` expression](/en/appendices/gleam#addition-pattern-matching), which matches the value of a header expression against patterns and evaluates to the value of one of several alternatives: the one for the first pattern that matches the value of the header expression.
 
-The simplest `case` has a header that evaluates to [`True` or `False`](/3ed/gleam-functions-and-control#bools).
+The simplest `case` has a header that evaluates to [`True` or `False`](https://tour.gleam.run/basics/bools/).
 
 ```gleam
 /// Divide n by d if d evenly divides n, and otherwise return n.
@@ -162,7 +162,7 @@ pub fn attempt_to_divide(n: Int, d: Int) -> Int {
 }
 ```
 
-The header can evaluate to any type of value, and the patterns can match specific values or [alternatives](/3ed/gleam-functions-and-control#alternative-patterns). The `_` [discard pattern](/3ed/gleam-functions-and-control#discard-patterns) matches any value. In this example, `"Few"` is returned for inputs 2, 3, and 4.
+The header can evaluate to any type of value, and the patterns can match specific values or [alternatives](/en/appendices/gleam#addition-pattern-matching). The `_` [discard pattern](/en/appendices/gleam#addition-pattern-matching) matches any value. In this example, `"Few"` is returned for inputs 2, 3, and 4.
 
 ```gleam
 pub fn describe_positive(n: Int) -> String {
@@ -174,7 +174,7 @@ pub fn describe_positive(n: Int) -> String {
 }
 ```
 
-A [guard](/3ed/gleam-lists-and-data#guards) is an `if` following a pattern that specifies a condition under which the pattern is matched. If a guard condition is not met, then evaluation continues to the next pattern in search of a match. For example, `"Negative"` is returned only for negative inputs even though the pattern `_` matches any number.
+A [guard](/en/appendices/gleam#addition-pattern-matching) is an `if` following a pattern that specifies a condition under which the pattern is matched. If a guard condition is not met, then evaluation continues to the next pattern in search of a match. For example, `"Negative"` is returned only for negative inputs even though the pattern `_` matches any number.
 
 ```gleam
 pub fn describe(n: Int) -> String {
@@ -188,7 +188,7 @@ pub fn describe(n: Int) -> String {
 }
 ```
 
-Two or more expressions, separated by commas, can appear in the header of a `case` expression. These are called [multiple subjects](/3ed/gleam-functions-and-control#multiple-subjects). Each pattern then has one comma-separated part for each subject, and each part is matched against the value of the corresponding subject.
+Two or more expressions, separated by commas, can appear in the header of a `case` expression. These are called [multiple subjects](https://tour.gleam.run/flow-control/multiple-subjects/). Each pattern then has one comma-separated part for each subject, and each part is matched against the value of the corresponding subject.
 
 ```gleam
 /// Return True if either a or b is True but not both, and False otherwise.
@@ -205,7 +205,7 @@ Boolean values `a` and `b` can be combined using `a && b`, which is `True` if bo
 
 ### Iteration
 
-Gleam has no `for` or `while`, and so iteration must be expressed using [recursion](/3ed/gleam-functions-and-control#recursion).
+Gleam has no `for` or `while`, and so iteration must be expressed using [recursion](https://tour.gleam.run/flow-control/recursion/).
 For example, here’s a function that computes `n` factorial for nonnegative `n`.
 
 ```gleam
@@ -239,7 +239,7 @@ fn count_partitions(n: Int, m: Int) -> Int {
 
 ## Data
 
-Like Python, Gleam has container types for sequences and dictionaries and also allows for [user-defined types](/3ed/gleam-lists-and-data#custom-types). Unlike Python, Gleam does not include any value mutation operations for any of its types, and user-defined types are also immutable.
+Like Python, Gleam has container types for sequences and dictionaries and also allows for [user-defined types](/en/appendices/gleam#addition-algebraic-data-types). Unlike Python, Gleam does not include any value mutation operations for any of its types, and user-defined types are also immutable.
 
 ### Lists
 
@@ -260,7 +260,7 @@ assert u == [6, 7, 4, 5, 1, 2, 3]
 
 The items of a list cannot be accessed without first checking that they exist, typically using a `case` expression. The patterns of the `case` expression must together describe all possible lists. As a result, any program that attempts to access an item at a particular index must also describe what to do in the event that the list does not contain enough elements to have an item at that index.
 
-[List patterns](/3ed/gleam-lists-and-data#list-patterns) use the same syntax as list literals. However, they have an opposite purpose: a list literal creates a list out of items and (optionally) the rest of the list, while a list pattern gives names to the items and (optionally) the rest of existing lists. In the `last_two` example below, `[a, b]` matches any list with exactly two items and gives the name `a` to the first item and `b` to the second. The pattern `[a]` matches lists with exactly one item and gives the name `a` to the first (and only) item. The pattern `[_, ..rest]` gives the name `rest` to the rest of the list following the first item, which is not named.
+[List patterns](/en/appendices/gleam#addition-pattern-matching) use the same syntax as list literals. However, they have an opposite purpose: a list literal creates a list out of items and (optionally) the rest of the list, while a list pattern gives names to the items and (optionally) the rest of existing lists. In the `last_two` example below, `[a, b]` matches any list with exactly two items and gives the name `a` to the first item and `b` to the second. The pattern `[a]` matches lists with exactly one item and gives the name `a` to the first (and only) item. The pattern `[_, ..rest]` gives the name `rest` to the rest of the list following the first item, which is not named.
 
 ```gleam
 /// Return the sum of the last two items of a list of integers.
@@ -301,7 +301,7 @@ fn double_each_odd(s: List(Int)) -> List(Int) {
 ```
 
 **Pipe operator.** Functions in the Gleam standard library typically take as their first argument the kind of data with which they are associated, so list functions take a list first.
-The [pipe operator](/3ed/gleam-lists-and-data#pipelines) `|>` is designed to allow a sequence of such operations to be written in the order that they are applied.
+The [pipe operator](https://tour.gleam.run/functions/pipelines/) `|>` is designed to allow a sequence of such operations to be written in the order that they are applied.
 A pipe expression evaluates the expression to the right of the pipe after inserting the expression to the left of the pipe as the first operand.[^pipe] The [`drop`](https://hexdocs.pm/gleam_stdlib/gleam/list.html#drop) function returns a list that is the given list with up to the given number of elements removed from the front of the list.
 
 ```gleam
@@ -316,7 +316,7 @@ fn triple_each_even_after(s: List(Int), k: Int) -> List(Int) {
 }
 ```
 
-**Generic lists.** Using a lowercase [type variable](/3ed/gleam-functions-and-control#generic-functions) for the item type of a list allows for functions that can operate on any type of list. For example, the `alternating` function below returns whether a list contains just two values alternating: `[x, y, x, y, x, y, x, ...]` for some values `x` and `y`.
+**Generic lists.** Using a lowercase [type variable](/en/appendices/gleam#addition-static-typing) for the item type of a list allows for functions that can operate on any type of list. For example, the `alternating` function below returns whether a list contains just two values alternating: `[x, y, x, y, x, y, x, ...]` for some values `x` and `y`.
 
 ```gleam
 fn alternating(s: List(a)) -> Bool {
@@ -372,7 +372,7 @@ pub fn show_example() {
 
 ### Results
 
-The built-in [`Result` type](/3ed/gleam-lists-and-data#results) has two variants: `Ok` and `Error`. It is used to represent the result of a process that might produce a value (the `Ok` variant) or might fail to produce a value (the `Error` variant). The `Ok` and `Error` variants each have a field: the value that resulted, or a value representing the error that occurred. If there is no data associated with the error, then its field has type [`Nil`](/3ed/gleam-lists-and-data#nil).
+The built-in [`Result` type](/en/appendices/gleam#addition-value-errors) has two variants: `Ok` and `Error`. It is used to represent the result of a process that might produce a value (the `Ok` variant) or might fail to produce a value (the `Error` variant). The `Ok` and `Error` variants each have a field: the value that resulted, or a value representing the error that occurred. If there is no data associated with the error, then its field has type [`Nil`](/en/appendices/gleam#addition-value-errors).
 
 Many standard library functions return a result. For example, the [`list.first`](https://hexdocs.pm/gleam_stdlib/gleam/list.html#first) function returns the first item in a list, but since the list may be empty, it returns a `Result`.
 
@@ -442,7 +442,7 @@ pub fn invert_example() {
 
 A _product type_ builds a new type by combining values of other types. A tuple type such as `#(Int, Int)` is a product type: each of its values contains an integer and another integer. A _sum type_ builds a new type by choosing among alternatives. `Result` is a sum type: each of its values is either an `Ok` or an `Error`. An _algebraic data type_ is a type formed using these two methods.
 
-A [user-defined type](/3ed/gleam-lists-and-data#custom-types) is created by a `type` statement that lists one or more variants. Each variant has a capitalized name and (optionally) fields, each with a type and optionally a name. A _field_ in Gleam is similar to an _instance attribute_ in Python. The name of a variant is also a constructor: a function that takes the fields as arguments and returns a value of the type. Each value of a user-defined type is called a [record](/3ed/gleam-lists-and-data#records).
+A [user-defined type](/en/appendices/gleam#addition-algebraic-data-types) is created by a `type` statement that lists one or more variants. Each variant has a capitalized name and (optionally) fields, each with a type and optionally a name. A _field_ in Gleam is similar to an _instance attribute_ in Python. The name of a variant is also a constructor: a function that takes the fields as arguments and returns a value of the type. Each value of a user-defined type is called a [record](/en/appendices/gleam#addition-algebraic-data-types).
 
 For example, let’s say a user of a system needs either an email address or a phone number (or both). The `User` type below describes a user with a name, an email address, and a phone number. The [`Option` type](https://hexdocs.pm/gleam_stdlib/gleam/option.html) from the standard library is a sum type with two variants: `Some(value)` when there is a value and `None` when there is not.
 
@@ -470,7 +470,7 @@ pub type User {
 }
 ```
 
-The fields of a type with only one variant can be accessed using [dot expressions](/3ed/gleam-lists-and-data#record-accessors). For example, `user.contact` is the `Contact` of a `User` named `user`. A case pattern [gives local names](/3ed/gleam-lists-and-data#record-pattern-matching) to the fields (similar to Python _attributes_) of each variant. In the `contact` function below, the [alternative pattern](/3ed/gleam-functions-and-control#alternative-patterns) `EmailOnly(e) | Both(e, _)` gives the name `e` to the email address of either an `EmailOnly` or a `Both` contact.
+The fields of a type with only one variant can be accessed using [dot expressions](/en/appendices/gleam#addition-algebraic-data-types). For example, `user.contact` is the `Contact` of a `User` named `user`. A case pattern [gives local names](/en/appendices/gleam#addition-algebraic-data-types) to the fields (similar to Python _attributes_) of each variant. In the `contact` function below, the [alternative pattern](/en/appendices/gleam#addition-pattern-matching) `EmailOnly(e) | Both(e, _)` gives the name `e` to the email address of either an `EmailOnly` or a `Both` contact.
 
 ```gleam
 import gleam/int
@@ -489,7 +489,7 @@ pub fn contact_example() {
 }
 ```
 
-Fields can also be accessed through dot expressions. If the field exists for all variants, it can be accessed on any record of that type. However, if a field only exists for some variants (such as `email: String` in this example), the dot expression must be within a `case` that matches the variant that has that field. The pattern `EmailOnly(..)` matches any `EmailOnly` value without naming its fields, and [`as c`](/3ed/gleam-lists-and-data#pattern-aliases) gives the name `c` to the whole value that was matched. Within the `EmailOnly` and `Both` branches, `c.email` is an email address. Within the `PhoneOnly` branch, `c.phone` is a phone number, but `c.email` would be a type checking violation.
+Fields can also be accessed through dot expressions. If the field exists for all variants, it can be accessed on any record of that type. However, if a field only exists for some variants (such as `email: String` in this example), the dot expression must be within a `case` that matches the variant that has that field. The pattern `EmailOnly(..)` matches any `EmailOnly` value without naming its fields, and [`as c`](https://tour.gleam.run/flow-control/pattern-aliases/) gives the name `c` to the whole value that was matched. Within the `EmailOnly` and `Both` branches, `c.email` is an email address. Within the `PhoneOnly` branch, `c.phone` is a phone number, but `c.email` would be a type checking violation.
 
 ```gleam
 pub fn contact(user: User) -> String {
